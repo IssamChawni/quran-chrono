@@ -40,6 +40,8 @@ Le [guide de contribution](CONTRIBUTING.md) décrit les contrôles à exécuter.
 
 `npm ci` installe notamment esbuild. `python3 build.py`, `npm run build` et `make build` produisent la même édition dans `dist/`. Le générateur remplace ce répertoire lors de chaque génération. Pour obtenir une sortie séparée, utilisez `python3 build.py --out chemin-vers-un-dossier-dedie`.
 
+La version publique est en ligne sur **[issamchawni.github.io/quran-chrono](https://issamchawni.github.io/quran-chrono/)**. Elle est régénérée et publiée par GitHub Pages à chaque push sur `main`, une fois `make check` réussi.
+
 Un hébergeur statique peut servir le contenu de `dist/` en HTTPS. Conservez l’arborescence et les notices de licence. Seuls les fichiers générés sont nécessaires sur le serveur. Le dépôt contient les sources pour permettre aux contributeurs de reconstruire le site.
 
 ## Synchronisation de Warsh
