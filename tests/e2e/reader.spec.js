@@ -71,6 +71,19 @@ test.describe("Quran Chrono E2E critical journeys", () => {
     expect(errors).toEqual([]);
   });
 
+  test("English translation omits repeated Hafs labels in Warsh", async ({ page }) => {
+    await page.goto("/index.html");
+    const settings = page.locator("details[data-settings]");
+    await settings.locator("summary").click();
+    await page.locator('[data-riwaya-choice="warsh"]').click();
+    await page.locator('[data-tr-mode-choice="only"]').click();
+    await page.locator("[data-tr-lang-select]").selectOption("en");
+    const translation = page.locator('.tr-translation[lang="en"]').first();
+    await expect(translation).toBeVisible();
+    await expect(translation.locator(".tr-translation-num")).toBeHidden();
+    await expect(translation).not.toContainText("Hafs");
+  });
+
   test("3. switches UI language AR -> FR -> EN and RTL <-> LTR", async ({ page }) => {
     const errors = trackErrors(page);
 

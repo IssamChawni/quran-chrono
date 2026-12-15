@@ -105,6 +105,8 @@
     font-weight: 700;
     font-variant-numeric: tabular-nums;
   }
+  /* English prose reads continuously without repeated Hafs reference labels. */
+  :root[data-translation] .tr-translation[lang="en"] .tr-translation-num { display: none; }
   :root[data-translation] button.verse-number[aria-pressed="true"] + .tr-translation {
     background: var(--verse-highlight);
     border-radius: 5px;

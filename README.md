@@ -73,6 +73,8 @@ Si le résultat change, contrôler les différences avant de mettre à jour `TAJ
 
 Sur ordinateur, les couleurs s’appuient sur CSS Custom Highlight pour préserver les liaisons entre les lettres arabes. Sur écran tactile ou sans cette fonction, le lecteur colore des segments de lettres liées. Le Tajwid Warsh reste disponible dans les réglages en tant que fonctionnalité bêta.
 
+La traduction anglaise masque les repères de versets dans le texte affiché. Les références restent disponibles pour la navigation et la sélection.
+
 ## Polices de lecture
 
 Le choix de la lecture détermine la police. Hafs utilise **Scheherazade New**, en lecture classique et en lecture facilitée. Warsh utilise **KFGQPC Warsh V3**. Le lecteur conserve la taille du texte en passant de l’une à l’autre. Les anciens choix de police sont ignorés.

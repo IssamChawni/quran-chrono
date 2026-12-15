@@ -105,7 +105,7 @@
     font-family: "Amiri", "Geeza Pro", "Noto Naskh Arabic", serif;
   }
   .aya[data-warsh-opening] { display: block; text-align: center; cursor: auto; }
-  :root[data-riwaya="warsh"] .tr-translation-num::before { content: "Hafs "; }
+  :root[data-riwaya="warsh"] .tr-translation:not([lang="en"]) .tr-translation-num::before { content: "Hafs "; }
   .settings-panel [data-warsh-info] { margin-block-start: .5rem; }
   :root[data-riwaya="warsh"] .leaf:not([data-edition]) .verses,
   :root[data-riwaya="warsh"] .leaf:not([data-edition]) .basmala { visibility: hidden; }
