@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+dist/
+.dist-build-*/
+.dist.old.*/
+*.json.tmp
+node_modules/
+playwright-report/
+test-results/
+.ruff_cache/
+.venv/
+.env
+.env.*
+.openai/
+exports/
+source/ordered-hadiths.json

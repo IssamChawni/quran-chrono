@@ -1,0 +1,174 @@
+@layer components {
+  .autoscroll-toggle { gap: 0.35rem; }
+  .autoscroll-toggle::before {
+    content: "▶";
+    font-size: 0.72em;
+    line-height: 1;
+  }
+  .autoscroll-hud {
+    position: fixed;
+    inset-block-start: 3.15rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 25;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 0.55rem 0.95rem 0.5rem;
+    border-radius: 14px;
+    background: rgba(18, 22, 26, 0.84);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    color: #f7f8f9;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+    pointer-events: none;
+    user-select: none;
+    transition: opacity 240ms ease, transform 240ms ease;
+  }
+  .autoscroll-hud[hidden] { display: none; }
+  .autoscroll-hud[data-ui-hidden] {
+    opacity: 0;
+    transform: translate(-50%, -8px);
+    pointer-events: none;
+  }
+  .autoscroll-hud[data-state="paused"] {
+    background: rgba(24, 29, 34, 0.92);
+    border-color: rgba(255, 255, 255, 0.24);
+  }
+  .autoscroll-ring {
+    display: block;
+    flex: none;
+    color: #ffffff;
+  }
+  .autoscroll-hud[data-state="paused"] .autoscroll-ring { opacity: 0.7; }
+  .autoscroll-countdown {
+    font: 600 0.82rem/1.2 system-ui, -apple-system, sans-serif;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+    letter-spacing: 0.01em;
+  }
+  .autoscroll-dock {
+    position: fixed;
+    inset-block-end: max(1rem, env(safe-area-inset-bottom));
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 30;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.36rem 0.5rem;
+    border-radius: 999px;
+    background: rgba(34, 41, 48, 0.78);
+    -webkit-backdrop-filter: blur(16px);
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.34);
+    max-inline-size: calc(100vw - 1.5rem);
+    user-select: none;
+    touch-action: manipulation;
+    transition: opacity 240ms ease, transform 240ms ease;
+  }
+  .autoscroll-dock[hidden] { display: none; }
+  .autoscroll-dock[data-ui-hidden] {
+    opacity: 0;
+    transform: translate(-50%, 14px);
+    pointer-events: none;
+  }
+  .autoscroll-btn {
+    display: inline-flex;
+    flex: none;
+    align-items: center;
+    justify-content: center;
+    inline-size: 40px;
+    block-size: 40px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.14);
+    color: #ffffff;
+    cursor: pointer;
+    transition: background-color 140ms ease, transform 100ms ease;
+  }
+  .autoscroll-btn:hover { background: rgba(255, 255, 255, 0.24); }
+  .autoscroll-btn:active { transform: scale(0.94); }
+  .autoscroll-playpause[data-state="playing"] .icon-play { display: none; }
+  .autoscroll-playpause[data-state="paused"] .icon-pause { display: none; }
+  .autoscroll-playpause[data-state="paused"] {
+    background: var(--green);
+    color: #ffffff;
+    box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.28);
+  }
+  .autoscroll-stepper {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.14);
+    overflow: hidden;
+  }
+  .autoscroll-step {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    inline-size: 38px;
+    block-size: 38px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #ffffff;
+    font: 500 1.2rem/1 system-ui, sans-serif;
+    cursor: pointer;
+    transition: background-color 140ms ease, opacity 140ms ease;
+  }
+  .autoscroll-step:hover:not(:disabled) { background: rgba(255, 255, 255, 0.2); }
+  .autoscroll-step:disabled { opacity: 0.35; cursor: not-allowed; }
+  .autoscroll-step-sep {
+    inline-size: 1px;
+    block-size: 18px;
+    background: rgba(255, 255, 255, 0.22);
+  }
+  .autoscroll-pace {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-block-size: 36px;
+    padding-inline: 0.72rem;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.16);
+    color: #ffffff;
+    font: 600 0.84rem/1 system-ui, -apple-system, sans-serif;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  @media (max-width: 420px) {
+    .autoscroll-dock { gap: 0.32rem; padding: 0.3rem 0.42rem; }
+    .autoscroll-btn { inline-size: 36px; block-size: 36px; }
+    .autoscroll-step { inline-size: 34px; block-size: 36px; }
+    .autoscroll-pace { padding-inline: 0.55rem; font-size: 0.78rem; }
+  }
+  .resume { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; }
+  .leaf {
+    --marker-rail: 0px;
+    --leaf-start: clamp(0.85rem, 4.5vw, 2.8rem);
+    --leaf-end: clamp(0.85rem, 4.5vw, 2.8rem);
+    --center-offset: calc((var(--leaf-end) - var(--leaf-start)) / 2);
+    --wall-pad: clamp(0.6rem, 1.8vw, 1.05rem);
+    container: reading-leaf / inline-size;
+    display: flex;
+    flex-direction: column;
+    min-height: 35rem;
+    padding-block: 1.75rem 1.35rem;
+    padding-inline: var(--leaf-start) var(--leaf-end);
+    border: 1px solid var(--rule);
+    background: var(--paper);
+    box-shadow: 0 2px 4px var(--shadow-color), 0 12px 32px var(--shadow-color);
+  }
+}
+
+@layer utilities {
+  .mushaf-paged [data-autoscroll-start],
+  html[data-autoscroll-active] [data-autoscroll-start] { display: none; }
+  html[data-autoscroll-active] .pagination { display: none; }
+}

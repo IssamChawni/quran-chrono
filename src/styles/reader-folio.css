@@ -1,0 +1,340 @@
+@layer components {
+  .leaf-heading {
+    margin-inline: var(--center-offset) calc(-1 * var(--center-offset));
+    padding-block-end: 0.55rem;
+    border-block-end: 1px solid var(--green);
+  }
+  .leaf-heading.sura-cartouche {
+    margin-inline: calc(-1 * var(--wall-pad));
+    padding-inline: var(--wall-pad);
+    padding-block: 0.72rem 0.45rem;
+    border-inline: 2px solid var(--green);
+    border-block-start: 2px solid var(--green);
+    border-block-end: 0;
+    border-start-start-radius: 10px;
+    border-start-end-radius: 10px;
+    box-shadow:
+      inset 4px 0 0 -3px var(--wall-inner),
+      inset -4px 0 0 -3px var(--wall-inner),
+      inset 0 4px 0 -3px var(--wall-inner);
+  }
+  .revelation-progress {
+    --revelation-duration: 23;
+    margin-inline: var(--center-offset) calc(-1 * var(--center-offset));
+    margin-block-end: 1.15rem;
+  }
+  .revelation-progress-caption {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.5rem;
+    margin-block-end: 0.25rem;
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.3;
+  }
+  .revelation-progress-caption bdi {
+    font: 0.8rem/1.3 system-ui, sans-serif;
+    font-variant-numeric: tabular-nums;
+  }
+  .revelation-info {
+    display: inline-grid;
+    place-items: center;
+    inline-size: 1.25rem;
+    block-size: 1.25rem;
+    margin-inline-start: 0.25rem;
+    border: 1px solid var(--rule);
+    border-radius: 50%;
+    color: var(--green);
+    font: 0.75rem/1 system-ui, sans-serif;
+    vertical-align: middle;
+  }
+  .revelation-info:hover { background: var(--surface-hover); }
+  .revelation-progress-track {
+    position: relative;
+    block-size: 0.5rem;
+    overflow: hidden;
+    border-radius: 999px;
+    background: var(--progress-track);
+  }
+  .revelation-progress-track::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to left, var(--progress-start), var(--progress-mid) 55%, var(--progress-end));
+    clip-path: inset(0 0 0 calc(100% - 100% * var(--revelation-position) / var(--revelation-duration)));
+    transition: clip-path 300ms ease-out;
+  }
+  :root[dir="ltr"] .revelation-progress {
+    direction: ltr;
+  }
+  :root[dir="ltr"] .revelation-progress-caption {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 0.86rem;
+  }
+  :root[dir="ltr"] .revelation-progress-track::before {
+    background: linear-gradient(to right, var(--progress-start), var(--progress-mid) 55%, var(--progress-end));
+    clip-path: inset(0 calc(100% - 100% * var(--revelation-position) / var(--revelation-duration)) 0 0);
+  }
+  :root[dir="ltr"] .thematic-title,
+  :root[data-translation="only"] .thematic-title {
+    font: 500 0.82rem/1.38 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    direction: ltr;
+    word-spacing: normal;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .revelation-progress-track::before,
+    .reading-status-bar::before { transition: none; }
+  }
+  .leaf-title, .sura-title { margin: 0; font-size: clamp(1.45rem, 3.2vw, 2.05rem); font-weight: 400; line-height: 1.3; text-align: center; }
+  .sura { margin-block-start: 1.05rem; }
+  .sura + .sura { margin-block-start: 1.65rem; }
+  .sura:first-of-type .sura-title { display: none; }
+  /* Proposition A · L'Enceinte Continue (السُّور): double-filet architectural surah wall */
+  .sura-wall {
+    position: relative;
+    padding-inline: var(--wall-pad);
+    padding-block: 0.48rem;
+    margin-inline: calc(-1 * var(--wall-pad));
+    border-inline: 2px solid var(--green);
+    box-shadow:
+      inset 4px 0 0 -3px var(--wall-inner),
+      inset -4px 0 0 -3px var(--wall-inner);
+  }
+  .sura-wall.sura-opens {
+    border-block-start: 2px solid var(--green);
+    border-start-start-radius: 10px;
+    border-start-end-radius: 10px;
+    padding-block-start: 0.72rem;
+    box-shadow:
+      inset 4px 0 0 -3px var(--wall-inner),
+      inset -4px 0 0 -3px var(--wall-inner),
+      inset 0 4px 0 -3px var(--wall-inner);
+  }
+  .sura-wall.sura-closes {
+    border-block-end: 2px solid var(--green);
+    border-end-start-radius: 10px;
+    border-end-end-radius: 10px;
+    padding-block-end: 0.65rem;
+    box-shadow:
+      inset 4px 0 0 -3px var(--wall-inner),
+      inset -4px 0 0 -3px var(--wall-inner),
+      inset 0 -4px 0 -3px var(--wall-inner);
+  }
+  .sura-wall.sura-opens.sura-closes {
+    box-shadow:
+      inset 4px 0 0 -3px var(--wall-inner),
+      inset -4px 0 0 -3px var(--wall-inner),
+      inset 0 4px 0 -3px var(--wall-inner),
+      inset 0 -4px 0 -3px var(--wall-inner);
+  }
+  .leaf-heading.sura-cartouche + .sura-wall.sura-opens {
+    margin-block-start: 0;
+    border-block-start: 0;
+    border-start-start-radius: 0;
+    border-start-end-radius: 0;
+    padding-block-start: 0.3rem;
+    box-shadow:
+      inset 4px 0 0 -3px var(--wall-inner),
+      inset -4px 0 0 -3px var(--wall-inner);
+  }
+  .leaf-heading.sura-cartouche + .sura-wall.sura-opens.sura-closes {
+    box-shadow:
+      inset 4px 0 0 -3px var(--wall-inner),
+      inset -4px 0 0 -3px var(--wall-inner),
+      inset 0 -4px 0 -3px var(--wall-inner);
+  }
+  .sura-wall > .sura-heading {
+    margin-inline: 0;
+  }
+  :root[data-thematic] .sura-wall .thematic-rail {
+    padding-inline-end: calc(var(--wall-pad) + 0.55rem);
+  }
+  .sura-close-seal {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    margin: 0.85rem 0 0.1rem;
+    color: var(--muted);
+    font-family: var(--arabic-font);
+    font-size: 0.92rem;
+    line-height: 1.3;
+  }
+  .sura-close-seal[dir="ltr"] {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 0.8rem;
+    letter-spacing: 0.02em;
+  }
+  .sura-close-seal::before,
+  .sura-close-seal::after {
+    content: "";
+    flex: 0 1 3.4rem;
+    block-size: 1px;
+    background: var(--ornament-gold);
+    opacity: 0.72;
+  }
+  .sura-close-diamond {
+    color: var(--ornament-gold);
+    font-size: 0.68em;
+  }
+  .sura-title, .sura-heading {
+    margin-inline: var(--center-offset) calc(-1 * var(--center-offset));
+    padding-block: 0.35rem;
+    border-block: 1px solid var(--rule);
+  }
+  .sura-heading.sura-cartouche {
+    padding-block: 0;
+    border-block: 0;
+  }
+  .revelation-heading {
+    display: grid;
+    align-items: center;
+    justify-items: stretch;
+    gap: 0.35rem;
+    scroll-margin-block-start: 3.6rem;
+  }
+  .sura-context {
+    justify-self: center;
+    width: min(100%, 38rem);
+    margin-block: 0.25rem 0.1rem;
+    text-align: center;
+  }
+  .sura-context > summary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.38rem;
+    padding: 0.24rem 0.78rem;
+    border: 1px solid var(--rule);
+    border-radius: 999px;
+    background: var(--desk);
+    color: var(--green);
+    font: 600 0.84rem/1.35 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    cursor: pointer;
+    list-style: none;
+  }
+  .sura-context > summary::-webkit-details-marker { display: none; }
+  .sura-context > summary::before {
+    content: "▸";
+    font-size: 0.78em;
+    color: var(--ornament-gold);
+    transition: transform 140ms ease;
+  }
+  :root[dir="rtl"] .sura-context > summary::before { content: "◂"; }
+  .sura-context[open] > summary::before { transform: rotate(90deg); }
+  :root[dir="rtl"] .sura-context[open] > summary::before { transform: rotate(-90deg); }
+  .sura-context > summary:hover {
+    background: var(--surface-subtle);
+    border-color: var(--accent-border);
+  }
+  .sura-context-body {
+    margin: 0.45rem 0 0;
+    padding: 0.65rem 0.9rem;
+    border: 1px solid var(--rule);
+    border-inline-start: 3px solid var(--ornament-gold);
+    border-radius: 6px;
+    background: var(--desk);
+    color: var(--ink);
+    font: 400 0.96rem/1.68 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    text-align: start;
+  }
+  .sura-context-body[lang="ar"] {
+    font-family: var(--arabic-font);
+    font-size: 1.06rem;
+    line-height: 1.8;
+  }
+  .sura-cartouche-bar {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.25rem 0.2rem 0.5rem;
+    border-block-end: 1px solid var(--rule);
+  }
+  .sura-cartouche-bar .leaf-title,
+  .sura-cartouche-bar .sura-title {
+    justify-self: center;
+    margin: 0;
+    color: var(--green);
+    white-space: nowrap;
+  }
+  .sura-medallion {
+    display: grid;
+    justify-items: center;
+    align-content: center;
+    min-inline-size: 3.4rem;
+    padding: 0.18rem 0.45rem;
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    background: var(--desk);
+    line-height: 1.25;
+  }
+  .sura-medallion-label {
+    color: var(--muted);
+    font-size: 0.72rem;
+  }
+  .sura-medallion-val {
+    color: var(--ink);
+    font: 700 0.78rem/1.2 system-ui, sans-serif;
+    font-variant-numeric: tabular-nums;
+  }
+  .revelation-year {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.94rem;
+    line-height: 1.4;
+    text-align: center;
+    text-wrap: balance;
+  }
+  .marked-passage {
+    display: flow-root;
+    margin-inline-start: 0;
+  }
+  .marked-passage > div:not(.division-rail) {
+    display: contents;
+  }
+  .division-rail {
+    float: inline-start;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.24rem;
+    margin-inline: 0 0.7rem;
+    margin-block: 0.3rem 0.2rem;
+    padding: 0.16rem 0.48rem;
+    border: 1px solid var(--rule);
+    border-inline-end: 2px solid var(--ornament-gold);
+    border-radius: 6px;
+    background: var(--desk);
+    text-align: center;
+  }
+  .division-rail:has(> .division-sajda:only-child) {
+    padding: 0;
+    border: 0;
+    background: transparent;
+  }
+  .division { margin: 0; color: var(--muted); font-size: 0.78rem; line-height: 1.3; }
+  .division > span { display: block; white-space: nowrap; }
+  .division-sajda {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.24rem;
+    padding: 0.16rem 0.44rem;
+    border: 1px solid var(--ornament-gold);
+    border-radius: 6px;
+    background: var(--surface-subtle);
+    color: var(--green);
+    font-size: 0.8rem;
+    font-weight: 700;
+    line-height: 1.3;
+    white-space: nowrap;
+  }
+  .division-sajda > span { display: inline; }
+  .division-sajda[dir="ltr"] {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 0.76rem;
+  }
+  .sajda-icon { flex: none; color: var(--ornament-gold); }
+  .basmala { margin: 0.72rem 0 0.45rem; font-size: calc(var(--verse-size) * 0.98); text-align: center; line-height: 1.9; }
+  .tr-translation, .tr-basmala, .tr-sura-heading, .tr-revelation-year { display: none; }
+}

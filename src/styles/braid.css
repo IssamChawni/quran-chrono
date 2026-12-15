@@ -1,0 +1,389 @@
+@layer components {
+  /* === Concept 2: La Tresse du Temps SVG (Al-Jadîla) === */
+  .braid-panel {
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-top: 3px solid var(--ornament-gold);
+    border-radius: 0.9rem;
+    padding: 0.95rem 1.1rem 0.85rem;
+    margin-block-end: 0.95rem;
+    box-shadow: 0 2px 10px var(--shadow-color);
+  }
+  .braid-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 0.55rem 1rem;
+    margin-block-end: 0.55rem;
+  }
+  .braid-title {
+    margin: 0 0 0.2rem;
+    font-size: 1.02rem;
+    color: var(--green);
+  }
+  .braid-hint {
+    margin: 0;
+    font-size: 0.82rem;
+    color: var(--muted);
+  }
+  .braid-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--muted);
+  }
+  .braid-leg-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+  }
+  .braid-swatch {
+    display: inline-block;
+    inline-size: 1.15rem;
+    block-size: 4px;
+    border-radius: 999px;
+  }
+  .braid-swatch-quran { background: var(--green); }
+  .braid-swatch-sunnah { background: var(--ornament-gold); }
+  .braid-scroll {
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-block: 0.4rem 0.35rem;
+    cursor: grab;
+    user-select: none;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .braid-scroll::-webkit-scrollbar { display: none; }
+  .braid-scroll.is-dragging { cursor: grabbing; }
+  .braid-svg {
+    display: block;
+    flex: none;
+    max-width: none;
+    margin-inline: auto;
+    overflow: visible;
+  }
+  .braid-ribbon {
+    fill: none;
+    stroke-width: 4.8;
+    stroke-linecap: round;
+    opacity: 0.86;
+  }
+  .braid-ribbon-quran { stroke: var(--green); }
+  .braid-ribbon-sunnah { stroke: var(--ornament-gold); }
+  .braid-node {
+    cursor: pointer;
+    outline: none;
+  }
+  .braid-node-halo {
+    fill: color-mix(in srgb, var(--ornament-gold) 24%, transparent);
+    stroke: var(--ornament-gold);
+    stroke-width: 1.8;
+  }
+  .braid-node-dot {
+    fill: var(--paper);
+    stroke: var(--green);
+    stroke-width: 2.8;
+    transition: fill 0.15s ease, stroke 0.15s ease;
+  }
+  .braid-node:hover .braid-node-dot,
+  .braid-node:focus-visible .braid-node-dot {
+    fill: var(--surface-subtle);
+    stroke: var(--ornament-gold);
+  }
+  .braid-node.is-active .braid-node-dot {
+    fill: var(--green);
+    stroke: var(--ornament-gold);
+    stroke-width: 3;
+  }
+  .braid-node-year {
+    fill: var(--muted);
+    font-size: 13px;
+    font-weight: 700;
+    font-family: inherit;
+  }
+  .braid-node-cnt {
+    fill: var(--green);
+    font-size: 13px;
+    font-weight: 800;
+    font-family: inherit;
+    pointer-events: none;
+  }
+  .braid-node.is-active .braid-node-cnt { fill: #fff; }
+  .braid-node-label {
+    fill: var(--ink);
+    font-size: 14.5px;
+    font-weight: 700;
+    font-family: inherit;
+  }
+  .braid-node.is-active .braid-node-label {
+    fill: var(--green);
+    font-weight: 800;
+  }
+  .braid-nav-bar {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-block-start: 0.55rem;
+    padding: 0.45rem 0.65rem;
+    border: 1px solid var(--rule);
+    border-radius: 999px;
+    background: var(--desk);
+  }
+  .braid-nav-bar[hidden] { display: none; }
+  .braid-step-btn {
+    flex: none;
+    inline-size: 2rem;
+    block-size: 2rem;
+    border: 1px solid var(--rule);
+    border-radius: 999px;
+    background: var(--paper);
+    color: var(--green);
+    font-size: 1.15rem;
+    font-weight: 800;
+    line-height: 1;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.14s ease, border-color 0.14s ease;
+  }
+  .braid-step-btn:hover:not(:disabled) {
+    background: var(--surface-subtle);
+    border-color: var(--ornament-gold);
+  }
+  .braid-step-btn:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+  }
+  .braid-scrubber {
+    flex: 1 1 auto;
+    min-inline-size: 6rem;
+    block-size: 6px;
+    appearance: none;
+    -webkit-appearance: none;
+    border-radius: 999px;
+    background: linear-gradient(
+      to left,
+      color-mix(in srgb, var(--green) 42%, var(--rule)),
+      color-mix(in srgb, var(--ornament-gold) 58%, var(--rule))
+    );
+    outline: none;
+    cursor: pointer;
+  }
+  .braid-scrubber::-webkit-slider-thumb {
+    appearance: none;
+    -webkit-appearance: none;
+    inline-size: 22px;
+    block-size: 22px;
+    border-radius: 999px;
+    background: var(--green);
+    border: 2.5px solid var(--ornament-gold);
+    box-shadow: 0 2px 6px var(--shadow-color);
+    cursor: grab;
+    transition: transform 0.14s ease;
+  }
+  .braid-scrubber::-webkit-slider-thumb:hover,
+  .braid-scrubber:focus-visible::-webkit-slider-thumb {
+    transform: scale(1.14);
+  }
+  .braid-scrubber:active::-webkit-slider-thumb { cursor: grabbing; }
+  .braid-scrubber::-moz-range-thumb {
+    inline-size: 20px;
+    block-size: 20px;
+    border-radius: 999px;
+    background: var(--green);
+    border: 2.5px solid var(--ornament-gold);
+    box-shadow: 0 2px 6px var(--shadow-color);
+    cursor: grab;
+  }
+  .braid-pos-pill {
+    flex: none;
+    font-size: 0.78rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    color: var(--muted);
+    padding-inline: 0.45rem;
+  }
+  .braid-reset-row {
+    margin-block-start: 0.45rem;
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  /* === Concept 4: L'Entrelacement Narratif (3 Interwoven Voices) === */
+  .braid-voices-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem;
+    margin-block-end: 0.75rem;
+  }
+  .braid-voices-lbl {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--muted);
+  }
+  .braid-voice-btn {
+    border: 1px solid var(--rule);
+    border-radius: 999px;
+    background: var(--paper);
+    color: var(--muted);
+    padding: 0.34rem 0.85rem;
+    font-family: inherit;
+    font-size: 0.82rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+  }
+  .braid-vbtn-sira[aria-pressed="true"] {
+    background: color-mix(in srgb, var(--editorial-tone) 15%, var(--paper));
+    border-color: var(--editorial-tone);
+    color: var(--ink);
+  }
+  .braid-vbtn-quran[aria-pressed="true"] {
+    background: var(--green);
+    border-color: var(--green);
+    color: #fff;
+  }
+  .braid-vbtn-sunnah[aria-pressed="true"] {
+    background: color-mix(in srgb, var(--ornament-gold) 24%, var(--paper));
+    border-color: var(--ornament-gold);
+    color: var(--ink);
+  }
+  .braid-stream {
+    display: flex;
+    flex-direction: column;
+    gap: 0.95rem;
+    border-inline-start: 3px solid color-mix(in srgb, var(--ornament-gold) 58%, var(--green));
+    padding-inline-start: 1rem;
+  }
+  .braid-voices-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+  }
+  .braid-voice {
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-radius: 0.85rem;
+    padding: 0.95rem 1.15rem;
+    box-shadow: 0 1px 6px var(--shadow-color);
+  }
+  .braid-voice-sira {
+    border-inline-start: 4px solid var(--editorial-tone);
+  }
+  .braid-voice-quran {
+    border-inline-start: 4px solid var(--green);
+  }
+  .braid-voice-sunnah {
+    border-inline-start: 4px solid var(--ornament-gold);
+  }
+  .braid-voice-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.4rem;
+    margin-block-end: 0.4rem;
+  }
+  .braid-voice-tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.14rem 0.6rem;
+    border-radius: 999px;
+    background: var(--surface-subtle);
+    color: var(--green);
+    font-size: 0.76rem;
+    font-weight: 800;
+  }
+  .braid-voice-sira .braid-voice-tag {
+    background: color-mix(in srgb, var(--editorial-tone) 14%, transparent);
+    color: var(--editorial-tone);
+  }
+  .braid-voice-meta {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--muted);
+  }
+  .braid-voice-title {
+    margin: 0.15rem 0 0.35rem;
+    font-size: 1.08rem;
+    color: var(--ink);
+  }
+  .braid-voice-body {
+    margin: 0;
+    font-size: 0.92rem;
+    line-height: 1.65;
+    color: var(--ink);
+  }
+  .braid-suras-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(15.5rem, 1fr));
+    gap: 0.7rem;
+    margin-block-start: 0.6rem;
+  }
+  .braid-sura-tile {
+    background: var(--desk);
+    border: 1px solid var(--rule);
+    border-radius: 0.7rem;
+    padding: 0.75rem 0.9rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+  }
+  .braid-sura-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.45rem;
+  }
+  .braid-sura-name {
+    font-size: 0.96rem;
+    color: var(--green);
+  }
+  .braid-sura-rank {
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: var(--muted);
+  }
+  .braid-sura-ctx {
+    margin: 0;
+    font-size: 0.84rem;
+    line-height: 1.55;
+    color: var(--ink);
+    flex: 1 1 auto;
+  }
+  .braid-sura-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem;
+    margin-block-start: 0.15rem;
+  }
+  .braid-mushaf-link {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.24rem 0.62rem;
+    border: 1px solid var(--rule);
+    border-radius: 0.5rem;
+    background: var(--paper);
+    color: var(--muted);
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .braid-mushaf-link:hover {
+    border-color: var(--green);
+    color: var(--green);
+  }
+
+  @media (max-width: 600px) {
+    .braid-stream {
+      padding-inline-start: 0.65rem;
+    }
+  }
+}

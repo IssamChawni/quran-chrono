@@ -1,0 +1,19 @@
+@layer base, layout, components, modes, utilities;
+
+@import "./tokens.css";
+@import "./base.css";
+@import "./header.css";
+@import "./autoscroll.css";
+@import "./reader-folio.css";
+@import "./reader-verses.css";
+@import "./pagination.css";
+@import "./timeline.css";
+@import "./khatma.css";
+@import "./menu.css";
+@import "./sunnah-drawer.css";
+@import "./sunnah.css";
+@import "./hashiya.css";
+@import "./braid.css";
+@import "./modes.css";
+@import "./responsive.css";
+@import "./print.css";

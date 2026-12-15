@@ -1,0 +1,106 @@
+@layer components {
+  .thematic-timeline { margin-block: 1.5rem; }
+  .thematic-timeline h3 { margin-block: 1rem 0.25rem; font-size: 1.2rem; }
+  .thematic-timeline p { margin-block: 0 0.6rem; }
+  .thematic-timeline-scroll {
+    overflow-x: auto;
+    overflow-y: hidden;
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+    background: var(--paper);
+    cursor: grab;
+    user-select: none;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .thematic-timeline-scroll::-webkit-scrollbar { display: none; }
+  .thematic-timeline-scroll.is-dragging { cursor: grabbing; }
+  .thematic-timeline-canvas {
+    display: block;
+    flex: none;
+    max-width: none;
+    width: 6236px;
+    height: 136px;
+    cursor: pointer;
+  }
+  .thematic-timeline-readout {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem 0.65rem;
+    margin-block-start: 0.5rem;
+    padding: 0.55rem 0.75rem;
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    background: var(--desk);
+    color: var(--ink);
+    font-size: 0.95rem;
+  }
+  .thematic-timeline-readout a { margin-inline-start: auto; color: var(--green); text-decoration: underline; white-space: nowrap; }
+  .thematic-timeline figcaption { margin-block-start: 0.35rem; color: var(--muted); font-size: 0.9rem; text-align: center; }
+  .contents { background: var(--paper); border: 1px solid var(--rule); padding: clamp(1rem, 5vw, 3rem); margin-block-end: 2rem; }
+  .contents h1 { margin-block-start: 0; }
+  .contents details { border-block-start: 1px solid var(--rule); margin-block-start: 1rem; }
+  .contents summary { min-height: 44px; padding-block: 0.55rem; font-size: 1.25rem; cursor: pointer; }
+  .contents ul { padding: 0; margin: 0; list-style: none; }
+  .contents li a { display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; min-height: 44px; padding: 0.35rem 0.5rem; border-block-start: 1px solid var(--rule); }
+  .contents li a:hover { background: var(--surface-row-hover); }
+  .sura-controls { display: grid; gap: 0.45rem; margin-block: 0.4rem 0.75rem; }
+  .sura-search-label { color: var(--muted); font-size: 0.92rem; }
+  .sura-controls-row { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+  .sura-controls input[type="search"] {
+    flex: 1 1 13rem;
+    min-height: 44px;
+    padding-inline: 0.65rem;
+    border: 1px solid var(--rule);
+    border-radius: 5px;
+    background: var(--surface-input);
+    color: var(--ink);
+  }
+  .sura-sort { display: inline-flex; padding: 0.16rem; border-radius: 6px; background: var(--surface-subtle); }
+  .sura-sort button {
+    min-height: 40px;
+    padding-inline: 0.65rem;
+    border: 0;
+    border-radius: 5px;
+    background: transparent;
+    color: var(--green);
+    cursor: pointer;
+  }
+  .sura-sort button[aria-pressed="true"] { background: var(--paper); color: var(--ink); box-shadow: 0 1px 2px var(--shadow-color); }
+  .sura-empty { margin: 0.25rem 0 0; color: var(--muted); font-size: 0.95rem; }
+  .sura-item-main { display: flex; align-items: center; gap: 0.65rem; min-inline-size: 0; }
+  .sura-rank {
+    display: inline-grid;
+    place-items: center;
+    flex: none;
+    min-inline-size: 2.1rem;
+    block-size: 2.1rem;
+    border: 1px solid var(--rule);
+    border-radius: 50%;
+    color: var(--green);
+    font: 0.85rem/1 system-ui, sans-serif;
+  }
+  .sura-item-text { display: grid; gap: 0.05rem; }
+  .sura-item-name { font-size: 1.08rem; }
+  .sura-item-meta { color: var(--muted); font-size: 0.85rem; }
+  .sura-item-page { flex: none; color: var(--muted); }
+  .contents-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem 1rem;
+    margin-block-end: 1rem;
+  }
+  .pwa-ios-hint {
+    margin: 0 0 0.85rem;
+    padding: 0.55rem 0.75rem;
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    background: var(--desk);
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+  .offline-status { color: var(--muted); font-size: 0.9rem; }
+}

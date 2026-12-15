@@ -1,0 +1,135 @@
+{
+  "tajweed_palette": {
+    "madd": {
+      "code": "m",
+      "label_ar": "المد الطبيعي واللين",
+      "label_fr": "Allongement naturel (Madd tabî'î)",
+      "label_en": "Natural elongation (Madd tabi'i)",
+      "light": "#875E17",
+      "dark": "#e5b55c"
+    },
+    "long-madd": {
+      "code": "d",
+      "label_ar": "المد الفرعي",
+      "label_fr": "Allongement secondaire (Madd far'î)",
+      "label_en": "Secondary elongation (Madd far'i)",
+      "light": "#A33E35",
+      "dark": "#f08a7e"
+    },
+    "ghunna": {
+      "code": "g",
+      "label_ar": "الغنّة وأحكام النون والميم",
+      "label_fr": "Nasalisation & règles du Nûn / Mîm (Ghunna)",
+      "label_en": "Nasalization & Nun / Mim rules (Ghunnah)",
+      "light": "#426C37",
+      "dark": "#7fd17a"
+    },
+    "qalqalah": {
+      "code": "q",
+      "label_ar": "القلقلة",
+      "label_fr": "Rebond consonantique (Qalqala)",
+      "label_en": "Echoing / bouncing sound (Qalqalah)",
+      "light": "#266D91",
+      "dark": "#6cc4e8"
+    },
+    "weight": {
+      "code": "w",
+      "label_ar": "التفخيم والترقيق",
+      "label_fr": "Emphase & amincissement (Tafkhîm / Tarqîq)",
+      "label_en": "Heavy & light letters (Tafkhim / Tarqiq)",
+      "light": "#465A79",
+      "dark": "#9fb9e0"
+    },
+    "relations": {
+      "code": "r",
+      "label_ar": "علاقات الحروف",
+      "label_fr": "Relations entre lettres",
+      "label_en": "Letter relations",
+      "light": "#655E67",
+      "dark": "#c6b7cc"
+    },
+    "special": {
+      "code": "s",
+      "label_ar": "ورش · النقل والتقليل والتسهيل والإبدال",
+      "label_fr": "Warsh · naql, taqlīl, tashīl, ibdāl",
+      "label_en": "Warsh · naql, taqlīl, tashīl, ibdāl",
+      "light": "#006667",
+      "dark": "#62d4cf"
+    }
+  },
+  "thematic_palette": {
+    "signs": {
+      "label_ar": "دلائل القدرة ونعم الله",
+      "label_fr": "Signes & bienfaits d'Allah",
+      "label_en": "Signs & Blessings of Allah",
+      "light": "#e3edf4",
+      "dark": "#253445"
+    },
+    "believers": {
+      "label_ar": "النبي والمؤمنون والجنة",
+      "label_fr": "Le Prophète, les croyants & le Paradis",
+      "label_en": "The Prophet, Believers & Paradise",
+      "light": "#e5eddd",
+      "dark": "#24352f"
+    },
+    "rulings": {
+      "label_ar": "الأحكام",
+      "label_fr": "Prescriptions & lois",
+      "label_en": "Rulings & Laws",
+      "light": "#ece5d9",
+      "dark": "#312f2a"
+    },
+    "stories": {
+      "label_ar": "قصص الأنبياء والأمم",
+      "label_fr": "Récits des prophètes & nations",
+      "label_en": "Stories of Prophets & Nations",
+      "light": "#faf0d1",
+      "dark": "#343125"
+    },
+    "revelation": {
+      "label_ar": "القرآن ومواقف الناس",
+      "label_fr": "Le Coran & les réactions",
+      "label_en": "The Qur'an & People's Responses",
+      "light": "#eee7f4",
+      "dark": "#2f2a3b"
+    },
+    "judgment": {
+      "label_ar": "الموت والبعث والحساب",
+      "label_fr": "Mort, Résurrection & Jugement",
+      "label_en": "Death, Resurrection & Judgment",
+      "light": "#fae5d6",
+      "dark": "#372c27"
+    },
+    "punishment": {
+      "label_ar": "جهنم والعذاب",
+      "label_fr": "L'Enfer & le châtiment",
+      "label_en": "Hellfire & Punishment",
+      "light": "#f6e0e4",
+      "dark": "#38282d"
+    }
+  },
+  "storage_keys": {
+    "lang": "quran-chrono-lang",
+    "riwaya": "quran-chrono-riwaya",
+    "theme": "quran-chrono-theme",
+    "dark_palette": "quran-chrono-dark-palette",
+    "size": "quran-chrono-size",
+    "easy_reading": "quran-chrono-easy-reading",
+    "verse_numbers": "quran-chrono-verse-numbers",
+    "tajweed": "quran-chrono-tajweed",
+    "warsh_tajweed": "quran-chrono-warsh-tajweed",
+    "thematic": "quran-chrono-thematic",
+    "tr_mode": "quran-chrono-tr-mode",
+    "tr_lang": "quran-chrono-tr-lang",
+    "legacy_fr_tr": "quran-chrono-tr-fr",
+    "position": "quran-chrono-position",
+    "mushaf_position": "quran-chrono-mushaf-position",
+    "mushaf_view": "quran-chrono-mushaf-view",
+    "autoscroll_pace": "quran-chrono-autoscroll-pace",
+    "order": "quran-chrono-order",
+    "bookmarks": "quran-chrono-bookmarks",
+    "khatma": "quran-chrono-khatma",
+    "khatma_progress": "quran-chrono-khatma-progress",
+    "mushaf_progress": "quran-chrono-mushaf-progress"
+  }
+}

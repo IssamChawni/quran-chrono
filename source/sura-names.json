@@ -1,0 +1,918 @@
+{
+  "fr": {
+    "1": [
+      "Al-Fâtiha",
+      "L'Ouverture"
+    ],
+    "2": [
+      "Al-Baqara",
+      "La Vache"
+    ],
+    "3": [
+      "Âl 'Imrân",
+      "La Famille d'Imran"
+    ],
+    "4": [
+      "An-Nisâ'",
+      "Les Femmes"
+    ],
+    "5": [
+      "Al-Mâ'ida",
+      "La Table servie"
+    ],
+    "6": [
+      "Al-An'âm",
+      "Les Bestiaux"
+    ],
+    "7": [
+      "Al-A'râf",
+      "Les Murailles"
+    ],
+    "8": [
+      "Al-Anfâl",
+      "Le Butin"
+    ],
+    "9": [
+      "At-Tawba",
+      "Le Repentir"
+    ],
+    "10": [
+      "Yûnus",
+      "Jonas"
+    ],
+    "11": [
+      "Hûd",
+      "Houd"
+    ],
+    "12": [
+      "Yûsuf",
+      "Joseph"
+    ],
+    "13": [
+      "Ar-Ra'd",
+      "Le Tonnerre"
+    ],
+    "14": [
+      "Ibrâhîm",
+      "Abraham"
+    ],
+    "15": [
+      "Al-Hijr",
+      "Al-Hijr"
+    ],
+    "16": [
+      "An-Nahl",
+      "Les Abeilles"
+    ],
+    "17": [
+      "Al-Isrâ'",
+      "Le Voyage nocturne"
+    ],
+    "18": [
+      "Al-Kahf",
+      "La Caverne"
+    ],
+    "19": [
+      "Maryam",
+      "Marie"
+    ],
+    "20": [
+      "Tâ-Hâ",
+      "Ta-Ha"
+    ],
+    "21": [
+      "Al-Anbiyâ'",
+      "Les Prophètes"
+    ],
+    "22": [
+      "Al-Hajj",
+      "Le Pèlerinage"
+    ],
+    "23": [
+      "Al-Mu'minûn",
+      "Les Croyants"
+    ],
+    "24": [
+      "An-Nûr",
+      "La Lumière"
+    ],
+    "25": [
+      "Al-Furqân",
+      "Le Discernement"
+    ],
+    "26": [
+      "Ash-Shu'arâ'",
+      "Les Poètes"
+    ],
+    "27": [
+      "An-Naml",
+      "Les Fourmis"
+    ],
+    "28": [
+      "Al-Qasas",
+      "Le Récit"
+    ],
+    "29": [
+      "Al-'Ankabût",
+      "L'Araignée"
+    ],
+    "30": [
+      "Ar-Rûm",
+      "Les Romains"
+    ],
+    "31": [
+      "Luqmân",
+      "Louqman"
+    ],
+    "32": [
+      "As-Sajda",
+      "La Prosternation"
+    ],
+    "33": [
+      "Al-Ahzâb",
+      "Les Coalisés"
+    ],
+    "34": [
+      "Saba'",
+      "Saba"
+    ],
+    "35": [
+      "Fâtir",
+      "Le Créateur"
+    ],
+    "36": [
+      "Yâ-Sîn",
+      "Ya-Sin"
+    ],
+    "37": [
+      "As-Sâffât",
+      "Les Rangés"
+    ],
+    "38": [
+      "Sâd",
+      "Sad"
+    ],
+    "39": [
+      "Az-Zumar",
+      "Les Groupes"
+    ],
+    "40": [
+      "Ghâfir",
+      "Le Pardonneur"
+    ],
+    "41": [
+      "Fussilat",
+      "Les Versets détaillés"
+    ],
+    "42": [
+      "Ash-Shûrâ",
+      "La Consultation"
+    ],
+    "43": [
+      "Az-Zukhruf",
+      "L'Ornement"
+    ],
+    "44": [
+      "Ad-Dukhân",
+      "La Fumée"
+    ],
+    "45": [
+      "Al-Jâthiya",
+      "L'Agenouillée"
+    ],
+    "46": [
+      "Al-Ahqâf",
+      "Al-Ahqaf"
+    ],
+    "47": [
+      "Muhammad",
+      "Mohammed"
+    ],
+    "48": [
+      "Al-Fath",
+      "La Victoire éclatante"
+    ],
+    "49": [
+      "Al-Hujurât",
+      "Les Appartements"
+    ],
+    "50": [
+      "Qâf",
+      "Qaf"
+    ],
+    "51": [
+      "Adh-Dhâriyât",
+      "Qui éparpillent"
+    ],
+    "52": [
+      "At-Tûr",
+      "Le Mont"
+    ],
+    "53": [
+      "An-Najm",
+      "L'Étoile"
+    ],
+    "54": [
+      "Al-Qamar",
+      "La Lune"
+    ],
+    "55": [
+      "Ar-Rahmân",
+      "Le Tout Miséricordieux"
+    ],
+    "56": [
+      "Al-Wâqi'a",
+      "L'Événement"
+    ],
+    "57": [
+      "Al-Hadîd",
+      "Le Fer"
+    ],
+    "58": [
+      "Al-Mujâdala",
+      "La Discussion"
+    ],
+    "59": [
+      "Al-Hashr",
+      "L'Exode"
+    ],
+    "60": [
+      "Al-Mumtahana",
+      "L'Éprouvée"
+    ],
+    "61": [
+      "As-Saff",
+      "Le Rang"
+    ],
+    "62": [
+      "Al-Jumu'a",
+      "Le Vendredi"
+    ],
+    "63": [
+      "Al-Munâfiqûn",
+      "Les Hypocrites"
+    ],
+    "64": [
+      "At-Taghâbun",
+      "La Grande Perte"
+    ],
+    "65": [
+      "At-Talâq",
+      "Le Divorce"
+    ],
+    "66": [
+      "At-Tahrîm",
+      "L'Interdiction"
+    ],
+    "67": [
+      "Al-Mulk",
+      "La Royauté"
+    ],
+    "68": [
+      "Al-Qalam",
+      "La Plume"
+    ],
+    "69": [
+      "Al-Hâqqa",
+      "Celle qui montre la vérité"
+    ],
+    "70": [
+      "Al-Ma'ârij",
+      "Les Voies d'ascension"
+    ],
+    "71": [
+      "Nûh",
+      "Noé"
+    ],
+    "72": [
+      "Al-Jinn",
+      "Les Djinns"
+    ],
+    "73": [
+      "Al-Muzzammil",
+      "L'Enveloppé"
+    ],
+    "74": [
+      "Al-Muddaththir",
+      "Le Revêtu d'un manteau"
+    ],
+    "75": [
+      "Al-Qiyâma",
+      "La Résurrection"
+    ],
+    "76": [
+      "Al-Insân",
+      "L'Homme"
+    ],
+    "77": [
+      "Al-Mursalât",
+      "Les Envoyés"
+    ],
+    "78": [
+      "An-Naba'",
+      "La Nouvelle"
+    ],
+    "79": [
+      "An-Nâzi'ât",
+      "Les Anges qui arrachent"
+    ],
+    "80": [
+      "'Abasa",
+      "Il s'est renfrogné"
+    ],
+    "81": [
+      "At-Takwîr",
+      "L'Obscurcissement"
+    ],
+    "82": [
+      "Al-Infitâr",
+      "La Rupture"
+    ],
+    "83": [
+      "Al-Mutaffifîn",
+      "Les Fraudeurs"
+    ],
+    "84": [
+      "Al-Inshiqâq",
+      "La Déchirure"
+    ],
+    "85": [
+      "Al-Burûj",
+      "Les Constellations"
+    ],
+    "86": [
+      "At-Târiq",
+      "L'Astre nocturne"
+    ],
+    "87": [
+      "Al-A'lâ",
+      "Le Très-Haut"
+    ],
+    "88": [
+      "Al-Ghâshiya",
+      "L'Enveloppante"
+    ],
+    "89": [
+      "Al-Fajr",
+      "L'Aube"
+    ],
+    "90": [
+      "Al-Balad",
+      "La Cité"
+    ],
+    "91": [
+      "Ash-Shams",
+      "Le Soleil"
+    ],
+    "92": [
+      "Al-Layl",
+      "La Nuit"
+    ],
+    "93": [
+      "Ad-Duhâ",
+      "Le Jour montant"
+    ],
+    "94": [
+      "Ash-Sharh",
+      "L'Ouverture de la poitrine"
+    ],
+    "95": [
+      "At-Tîn",
+      "Le Figuier"
+    ],
+    "96": [
+      "Al-'Alaq",
+      "L'Adhérence"
+    ],
+    "97": [
+      "Al-Qadr",
+      "La Destinée"
+    ],
+    "98": [
+      "Al-Bayyina",
+      "La Preuve"
+    ],
+    "99": [
+      "Az-Zalzala",
+      "La Secousse"
+    ],
+    "100": [
+      "Al-'Âdiyât",
+      "Les Coursiers"
+    ],
+    "101": [
+      "Al-Qâri'a",
+      "Le Fracas"
+    ],
+    "102": [
+      "At-Takâthur",
+      "La Course aux richesses"
+    ],
+    "103": [
+      "Al-'Asr",
+      "Le Temps"
+    ],
+    "104": [
+      "Al-Humaza",
+      "Les Calomniateurs"
+    ],
+    "105": [
+      "Al-Fîl",
+      "L'Éléphant"
+    ],
+    "106": [
+      "Quraysh",
+      "Qoraïch"
+    ],
+    "107": [
+      "Al-Mâ'ûn",
+      "L'Ustensile"
+    ],
+    "108": [
+      "Al-Kawthar",
+      "L'Abondance"
+    ],
+    "109": [
+      "Al-Kâfirûn",
+      "Les Mécréants"
+    ],
+    "110": [
+      "An-Nasr",
+      "Les Secours"
+    ],
+    "111": [
+      "Al-Masad",
+      "Les Fibres"
+    ],
+    "112": [
+      "Al-Ikhlâs",
+      "Le Monothéisme pur"
+    ],
+    "113": [
+      "Al-Falaq",
+      "L'Aube naissante"
+    ],
+    "114": [
+      "An-Nâs",
+      "Les Hommes"
+    ]
+  },
+  "en": {
+    "1": [
+      "Al-Fatihah",
+      "The Opening"
+    ],
+    "2": [
+      "Al-Baqarah",
+      "The Cow"
+    ],
+    "3": [
+      "Ali 'Imran",
+      "Family of Imran"
+    ],
+    "4": [
+      "An-Nisa",
+      "The Women"
+    ],
+    "5": [
+      "Al-Ma'idah",
+      "The Table Spread"
+    ],
+    "6": [
+      "Al-An'am",
+      "The Cattle"
+    ],
+    "7": [
+      "Al-A'raf",
+      "The Heights"
+    ],
+    "8": [
+      "Al-Anfal",
+      "The Spoils of War"
+    ],
+    "9": [
+      "At-Tawbah",
+      "The Repentance"
+    ],
+    "10": [
+      "Yunus",
+      "Jonah"
+    ],
+    "11": [
+      "Hud",
+      "Hud"
+    ],
+    "12": [
+      "Yusuf",
+      "Joseph"
+    ],
+    "13": [
+      "Ar-Ra'd",
+      "The Thunder"
+    ],
+    "14": [
+      "Ibrahim",
+      "Abraham"
+    ],
+    "15": [
+      "Al-Hijr",
+      "The Rocky Tract"
+    ],
+    "16": [
+      "An-Nahl",
+      "The Bee"
+    ],
+    "17": [
+      "Al-Isra",
+      "The Night Journey"
+    ],
+    "18": [
+      "Al-Kahf",
+      "The Cave"
+    ],
+    "19": [
+      "Maryam",
+      "Mary"
+    ],
+    "20": [
+      "Taha",
+      "Ta-Ha"
+    ],
+    "21": [
+      "Al-Anbya",
+      "The Prophets"
+    ],
+    "22": [
+      "Al-Hajj",
+      "The Pilgrimage"
+    ],
+    "23": [
+      "Al-Mu'minun",
+      "The Believers"
+    ],
+    "24": [
+      "An-Nur",
+      "The Light"
+    ],
+    "25": [
+      "Al-Furqan",
+      "The Criterion"
+    ],
+    "26": [
+      "Ash-Shu'ara",
+      "The Poets"
+    ],
+    "27": [
+      "An-Naml",
+      "The Ant"
+    ],
+    "28": [
+      "Al-Qasas",
+      "The Stories"
+    ],
+    "29": [
+      "Al-'Ankabut",
+      "The Spider"
+    ],
+    "30": [
+      "Ar-Rum",
+      "The Romans"
+    ],
+    "31": [
+      "Luqman",
+      "Luqman"
+    ],
+    "32": [
+      "As-Sajdah",
+      "The Prostration"
+    ],
+    "33": [
+      "Al-Ahzab",
+      "The Combined Forces"
+    ],
+    "34": [
+      "Saba",
+      "Sheba"
+    ],
+    "35": [
+      "Fatir",
+      "Originator"
+    ],
+    "36": [
+      "Ya-Sin",
+      "Ya-Sin"
+    ],
+    "37": [
+      "As-Saffat",
+      "Those Who Set the Ranks"
+    ],
+    "38": [
+      "Sad",
+      "The Letter Sad"
+    ],
+    "39": [
+      "Az-Zumar",
+      "The Troops"
+    ],
+    "40": [
+      "Ghafir",
+      "The Forgiver"
+    ],
+    "41": [
+      "Fussilat",
+      "Explained in Detail"
+    ],
+    "42": [
+      "Ash-Shuraa",
+      "The Consultation"
+    ],
+    "43": [
+      "Az-Zukhruf",
+      "The Ornaments of Gold"
+    ],
+    "44": [
+      "Ad-Dukhan",
+      "The Smoke"
+    ],
+    "45": [
+      "Al-Jathiyah",
+      "The Crouching"
+    ],
+    "46": [
+      "Al-Ahqaf",
+      "The Wind-Curved Sandhills"
+    ],
+    "47": [
+      "Muhammad",
+      "Muhammad"
+    ],
+    "48": [
+      "Al-Fath",
+      "The Victory"
+    ],
+    "49": [
+      "Al-Hujurat",
+      "The Rooms"
+    ],
+    "50": [
+      "Qaf",
+      "The Letter Qaf"
+    ],
+    "51": [
+      "Adh-Dhariyat",
+      "The Winnowing Winds"
+    ],
+    "52": [
+      "At-Tur",
+      "The Mount"
+    ],
+    "53": [
+      "An-Najm",
+      "The Star"
+    ],
+    "54": [
+      "Al-Qamar",
+      "The Moon"
+    ],
+    "55": [
+      "Ar-Rahman",
+      "The Beneficent"
+    ],
+    "56": [
+      "Al-Waqi'ah",
+      "The Inevitable"
+    ],
+    "57": [
+      "Al-Hadid",
+      "The Iron"
+    ],
+    "58": [
+      "Al-Mujadila",
+      "The Pleading Woman"
+    ],
+    "59": [
+      "Al-Hashr",
+      "The Exile"
+    ],
+    "60": [
+      "Al-Mumtahanah",
+      "She That Is to Be Examined"
+    ],
+    "61": [
+      "As-Saf",
+      "The Ranks"
+    ],
+    "62": [
+      "Al-Jumu'ah",
+      "The Congregation"
+    ],
+    "63": [
+      "Al-Munafiqun",
+      "The Hypocrites"
+    ],
+    "64": [
+      "At-Taghabun",
+      "The Mutual Disillusion"
+    ],
+    "65": [
+      "At-Talaq",
+      "The Divorce"
+    ],
+    "66": [
+      "At-Tahrim",
+      "The Prohibition"
+    ],
+    "67": [
+      "Al-Mulk",
+      "The Sovereignty"
+    ],
+    "68": [
+      "Al-Qalam",
+      "The Pen"
+    ],
+    "69": [
+      "Al-Haqqah",
+      "The Reality"
+    ],
+    "70": [
+      "Al-Ma'arij",
+      "The Ascending Stairways"
+    ],
+    "71": [
+      "Nuh",
+      "Noah"
+    ],
+    "72": [
+      "Al-Jinn",
+      "The Jinn"
+    ],
+    "73": [
+      "Al-Muzzammil",
+      "The Enshrouded One"
+    ],
+    "74": [
+      "Al-Muddaththir",
+      "The Cloaked One"
+    ],
+    "75": [
+      "Al-Qiyamah",
+      "The Resurrection"
+    ],
+    "76": [
+      "Al-Insan",
+      "The Man"
+    ],
+    "77": [
+      "Al-Mursalat",
+      "The Emissaries"
+    ],
+    "78": [
+      "An-Naba",
+      "The Tidings"
+    ],
+    "79": [
+      "An-Nazi'at",
+      "Those Who Drag Forth"
+    ],
+    "80": [
+      "'Abasa",
+      "He Frowned"
+    ],
+    "81": [
+      "At-Takwir",
+      "The Overthrowing"
+    ],
+    "82": [
+      "Al-Infitar",
+      "The Cleaving"
+    ],
+    "83": [
+      "Al-Mutaffifin",
+      "The Defrauding"
+    ],
+    "84": [
+      "Al-Inshiqaq",
+      "The Sundering"
+    ],
+    "85": [
+      "Al-Buruj",
+      "The Mansions of the Stars"
+    ],
+    "86": [
+      "At-Tariq",
+      "The Nightcomer"
+    ],
+    "87": [
+      "Al-A'la",
+      "The Most High"
+    ],
+    "88": [
+      "Al-Ghashiyah",
+      "The Overwhelming"
+    ],
+    "89": [
+      "Al-Fajr",
+      "The Dawn"
+    ],
+    "90": [
+      "Al-Balad",
+      "The City"
+    ],
+    "91": [
+      "Ash-Shams",
+      "The Sun"
+    ],
+    "92": [
+      "Al-Layl",
+      "The Night"
+    ],
+    "93": [
+      "Ad-Duhaa",
+      "The Morning Hours"
+    ],
+    "94": [
+      "Ash-Sharh",
+      "The Relief"
+    ],
+    "95": [
+      "At-Tin",
+      "The Fig"
+    ],
+    "96": [
+      "Al-'Alaq",
+      "The Clot"
+    ],
+    "97": [
+      "Al-Qadr",
+      "The Power"
+    ],
+    "98": [
+      "Al-Bayyinah",
+      "The Clear Proof"
+    ],
+    "99": [
+      "Az-Zalzalah",
+      "The Earthquake"
+    ],
+    "100": [
+      "Al-'Adiyat",
+      "The Courser"
+    ],
+    "101": [
+      "Al-Qari'ah",
+      "The Calamity"
+    ],
+    "102": [
+      "At-Takathur",
+      "The Rivalry in World Increase"
+    ],
+    "103": [
+      "Al-'Asr",
+      "The Declining Day"
+    ],
+    "104": [
+      "Al-Humazah",
+      "The Traducer"
+    ],
+    "105": [
+      "Al-Fil",
+      "The Elephant"
+    ],
+    "106": [
+      "Quraysh",
+      "Quraysh"
+    ],
+    "107": [
+      "Al-Ma'un",
+      "The Small Kindnesses"
+    ],
+    "108": [
+      "Al-Kawthar",
+      "The Abundance"
+    ],
+    "109": [
+      "Al-Kafirun",
+      "The Disbelievers"
+    ],
+    "110": [
+      "An-Nasr",
+      "The Divine Support"
+    ],
+    "111": [
+      "Al-Masad",
+      "The Palm Fiber"
+    ],
+    "112": [
+      "Al-Ikhlas",
+      "The Sincerity"
+    ],
+    "113": [
+      "Al-Falaq",
+      "The Daybreak"
+    ],
+    "114": [
+      "An-Nas",
+      "Mankind"
+    ]
+  }
+}

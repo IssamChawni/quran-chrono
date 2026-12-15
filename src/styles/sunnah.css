@@ -1,0 +1,327 @@
+@layer components {
+  /* Sunnah Companion Page (sunnah.html) */
+  .sunnah-page {
+    max-inline-size: 62rem;
+    margin-inline: auto;
+    padding: 1.25rem 1.15rem 3.5rem;
+  }
+  .sunnah-hero {
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-radius: 0.9rem;
+    padding: 1.2rem 1.35rem;
+    margin-block-end: 1.1rem;
+    box-shadow: 0 2px 10px var(--shadow-color);
+  }
+  .sunnah-hero h1 {
+    margin: 0 0 0.4rem;
+    font-size: clamp(1.4rem, 2.6vw, 1.85rem);
+    color: var(--green);
+  }
+  .sunnah-hero p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.96rem;
+    line-height: 1.65;
+  }
+  .sunnah-depth-bar {
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-radius: 0.85rem;
+    padding: 0.9rem 1.1rem;
+    margin-block-end: 0.9rem;
+  }
+  .sunnah-bar-label {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--muted);
+    margin-block-end: 0.45rem;
+  }
+  .sunnah-depth-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+  }
+  .sunnah-depth-btn,
+  .sunnah-event-pill,
+  .sunnah-grad-toggle,
+  .sunnah-page-btn,
+  .sunnah-clear-btn {
+    border: 1px solid var(--rule);
+    background: var(--surface-input);
+    color: var(--ink);
+    border-radius: 999px;
+    padding: 0.42rem 0.9rem;
+    font-family: inherit;
+    font-size: 0.86rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s ease, border-color 0.15s ease;
+  }
+  .sunnah-depth-btn[aria-pressed="true"],
+  .sunnah-event-pill[aria-pressed="true"],
+  .sunnah-grad-toggle[aria-pressed="true"] {
+    background: var(--green);
+    border-color: var(--green);
+    color: #fff;
+  }
+  .sunnah-depth-btn:hover,
+  .sunnah-event-pill:hover,
+  .sunnah-grad-toggle:hover,
+  .sunnah-page-btn:hover {
+    border-color: var(--green);
+  }
+  .sunnah-depth-hint {
+    margin: 0.45rem 0 0;
+    font-size: 0.84rem;
+    color: var(--muted);
+  }
+  .sunnah-phase-tabs {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(11.5rem, 1fr));
+    gap: 0.55rem;
+    margin-block-end: 0.9rem;
+  }
+  .sunnah-phase-tab {
+    text-align: start;
+    border: 1px solid var(--rule);
+    background: var(--paper);
+    color: var(--ink);
+    border-radius: 0.75rem;
+    padding: 0.65rem 0.85rem;
+    cursor: pointer;
+    font-family: inherit;
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    transition: border-color 0.15s ease, background 0.15s ease;
+  }
+  .sunnah-phase-tab[aria-pressed="true"] {
+    border-color: var(--green);
+    background: var(--surface-subtle);
+    box-shadow: inset 0 0 0 1px var(--green);
+  }
+  .sunnah-phase-title { font-weight: 700; font-size: 0.92rem; color: var(--ink); }
+  .sunnah-phase-count { font-size: 0.78rem; color: var(--muted); }
+  .sunnah-phase-summary {
+    background: var(--surface-subtle);
+    border: 1px solid var(--rule);
+    border-radius: 0.7rem;
+    padding: 0.65rem 1rem;
+    margin-block-end: 0.9rem;
+    font-size: 0.9rem;
+    color: var(--ink);
+  }
+  .sunnah-phase-summary p { margin: 0; }
+  .sunnah-sura-banner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.6rem;
+  }
+  .sunnah-banner-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+  .sunnah-sira-ribbon {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-block-end: 0.9rem;
+  }
+  .sunnah-event-pill { font-size: 0.8rem; padding: 0.32rem 0.75rem; }
+  .sunnah-event-spotlight {
+    background: var(--paper);
+    border: 1px solid var(--ornament-gold);
+    border-radius: 0.8rem;
+    padding: 0.9rem 1.1rem;
+    margin-block-end: 1rem;
+  }
+  .sunnah-event-title { margin: 0 0 0.35rem; font-size: 1.05rem; color: var(--green); }
+  .sunnah-event-desc { margin: 0 0 0.6rem; font-size: 0.9rem; color: var(--ink); line-height: 1.6; }
+  .sunnah-event-suras {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem;
+  }
+  .sunnah-event-suras-lbl { font-size: 0.82rem; font-weight: 700; color: var(--muted); }
+  .sunnah-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    align-items: center;
+    margin-block-end: 0.8rem;
+  }
+  .sunnah-search {
+    flex: 1 1 16rem;
+    padding: 0.55rem 0.85rem;
+    border: 1px solid var(--rule);
+    border-radius: 0.6rem;
+    background: var(--surface-input);
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 0.92rem;
+  }
+  .sunnah-select {
+    padding: 0.52rem 0.75rem;
+    border: 1px solid var(--rule);
+    border-radius: 0.6rem;
+    background: var(--surface-input);
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 0.86rem;
+  }
+  .sunnah-status-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: 0.84rem;
+    color: var(--muted);
+    margin-block-end: 0.7rem;
+  }
+  .sunnah-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+  }
+  .sunnah-card {
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-radius: 0.85rem;
+    padding: 1rem 1.2rem;
+    box-shadow: 0 1px 6px var(--shadow-color);
+  }
+  .sunnah-card-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 0.5rem;
+    padding-block-end: 0.55rem;
+    border-bottom: 1px dashed var(--rule);
+  }
+  .sunnah-id-group { display: flex; flex-wrap: wrap; align-items: center; gap: 0.45rem; }
+  .sunnah-id-badge {
+    background: var(--surface-subtle);
+    color: var(--green);
+    font-weight: 800;
+    font-size: 0.84rem;
+    padding: 0.12rem 0.55rem;
+    border-radius: 0.45rem;
+  }
+  .sunnah-crumb { font-size: 0.86rem; color: var(--muted); }
+  .sunnah-badges { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+  .sunnah-badge {
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.15rem 0.55rem;
+    border-radius: 999px;
+  }
+  .sunnah-cert-high { background: var(--surface-subtle); color: var(--green); }
+  .sunnah-cert-medium { background: color-mix(in srgb, var(--ornament-gold) 20%, transparent); color: var(--ink); }
+  .sunnah-cert-low { background: var(--surface-hover); color: var(--muted); }
+  .sunnah-type-badge { background: var(--desk); color: var(--ink); }
+  .sunnah-grad-badge { background: color-mix(in srgb, var(--editorial-tone) 15%, transparent); color: var(--editorial-tone); }
+  .sunnah-matn {
+    margin: 0.8rem 0 0.65rem;
+    font-family: var(--arabic-font);
+    font-size: clamp(1.18rem, 2.2vw, 1.38rem);
+    line-height: 2;
+    color: var(--ink);
+  }
+  .sunnah-meta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+  .sunnah-meta-chip {
+    background: var(--desk);
+    border-radius: 0.4rem;
+    padding: 0.16rem 0.5rem;
+  }
+  .sunnah-grade-chip { color: var(--green); font-weight: 700; }
+  .sunnah-links-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    align-items: center;
+    margin-block-start: 0.65rem;
+  }
+  .sunnah-quran-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    background: var(--surface-subtle);
+    color: var(--green);
+    border: 1px solid var(--accent-border);
+    border-radius: 0.5rem;
+    padding: 0.25rem 0.65rem;
+    font-size: 0.84rem;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .sunnah-quran-link:hover { background: var(--surface-subtle-hover); text-decoration: underline; }
+  .sunnah-event-chip {
+    border: 1px solid var(--ornament-gold);
+    background: transparent;
+    color: var(--ink);
+    border-radius: 0.5rem;
+    padding: 0.24rem 0.6rem;
+    font-family: inherit;
+    font-size: 0.8rem;
+    cursor: pointer;
+  }
+  .sunnah-inc-note { font-size: 0.8rem; color: var(--editorial-tone); font-weight: 600; }
+  .sunnah-audit {
+    margin-block-start: 0.7rem;
+    padding-block-start: 0.55rem;
+    border-top: 1px solid var(--rule);
+    font-size: 0.84rem;
+  }
+  .sunnah-audit > summary { cursor: pointer; color: var(--muted); font-weight: 600; }
+  .sunnah-audit > summary:hover { color: var(--green); }
+  .sunnah-audit-body { margin-block-start: 0.45rem; }
+  .sunnah-reasoning { margin: 0 0 0.45rem; color: var(--ink); font-size: 0.84rem; }
+  .sunnah-audit-list {
+    margin: 0;
+    padding-inline-start: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    color: var(--muted);
+  }
+  .sunnah-audit-val { color: var(--ink); }
+  .sunnah-empty {
+    text-align: center;
+    padding: 2rem 1rem;
+    color: var(--muted);
+    background: var(--paper);
+    border: 1px dashed var(--rule);
+    border-radius: 0.8rem;
+  }
+  .sunnah-pager {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.75rem;
+    margin-block-start: 1.2rem;
+  }
+  .sunnah-page-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .sunnah-page-info { font-size: 0.86rem; color: var(--muted); }
+  .sunnah-sommaire-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.5rem 0.95rem;
+    border-radius: 0.65rem;
+    background: var(--green);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.92rem;
+  }
+  .sunnah-sommaire-link:hover { background: var(--green-hover); }
+}

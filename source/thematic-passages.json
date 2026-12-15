@@ -1,0 +1,5717 @@
+{
+  "source": "https://qarrirapp.com/ar/mushaf/qiyam",
+  "suras": {
+    "مريم": [
+      {
+        "start": 1,
+        "end": 15,
+        "theme": "stories",
+        "title": "زكريا والبشارة بيحيى"
+      },
+      {
+        "start": 16,
+        "end": 40,
+        "theme": "stories",
+        "title": "قصة مريم وعيسى"
+      },
+      {
+        "start": 41,
+        "end": 50,
+        "theme": "stories",
+        "title": "قصة إبراهيم"
+      },
+      {
+        "start": 51,
+        "end": 53,
+        "theme": "stories",
+        "title": "موسى وهارون"
+      },
+      {
+        "start": 54,
+        "end": 55,
+        "theme": "stories",
+        "title": "إسماعيل وصدق الوعد"
+      },
+      {
+        "start": 56,
+        "end": 57,
+        "theme": "stories",
+        "title": "إدريس"
+      },
+      {
+        "start": 58,
+        "end": 58,
+        "theme": "stories",
+        "title": "سجود الأنبياء"
+      },
+      {
+        "start": 59,
+        "end": 59,
+        "theme": "revelation",
+        "title": "إضاعة الصلاة واتباع الشهوات"
+      },
+      {
+        "start": 60,
+        "end": 63,
+        "theme": "believers",
+        "title": "التوبة وجزاء المتقين"
+      },
+      {
+        "start": 64,
+        "end": 65,
+        "theme": "signs",
+        "title": "ربوبية الله وعبادته"
+      },
+      {
+        "start": 66,
+        "end": 75,
+        "theme": "judgment",
+        "title": "إنكار البعث وعاقبته"
+      },
+      {
+        "start": 76,
+        "end": 76,
+        "theme": "believers",
+        "title": "زيادة الهدى وثواب الصالحات"
+      },
+      {
+        "start": 77,
+        "end": 95,
+        "theme": "revelation",
+        "title": "الرد على دعاوى المشركين"
+      },
+      {
+        "start": 96,
+        "end": 98,
+        "theme": "revelation",
+        "title": "البشارة والإنذار"
+      }
+    ],
+    "العلق": [
+      {
+        "start": 1,
+        "end": 5,
+        "theme": "revelation",
+        "title": "بدء الوحي والتعليم"
+      },
+      {
+        "start": 6,
+        "end": 8,
+        "theme": "judgment",
+        "title": "طغيان الإنسان والرجوع"
+      },
+      {
+        "start": 9,
+        "end": 14,
+        "theme": "revelation",
+        "title": "الصد عن الصلاة"
+      },
+      {
+        "start": 15,
+        "end": 18,
+        "theme": "punishment",
+        "title": "وعيد أبي جهل"
+      },
+      {
+        "start": 19,
+        "end": 19,
+        "theme": "believers",
+        "title": "السجود والقرب من الله"
+      }
+    ],
+    "القلم": [
+      {
+        "start": 1,
+        "end": 7,
+        "theme": "revelation",
+        "title": "تثبيت النبي وخلقه"
+      },
+      {
+        "start": 8,
+        "end": 16,
+        "theme": "revelation",
+        "title": "صفات المكذبين"
+      },
+      {
+        "start": 17,
+        "end": 33,
+        "theme": "stories",
+        "title": "أصحاب الجنة"
+      },
+      {
+        "start": 34,
+        "end": 34,
+        "theme": "believers",
+        "title": "جزاء المتقين"
+      },
+      {
+        "start": 35,
+        "end": 47,
+        "theme": "judgment",
+        "title": "الحساب وموقف المكذبين"
+      },
+      {
+        "start": 48,
+        "end": 52,
+        "theme": "stories",
+        "title": "يونس والصبر"
+      }
+    ],
+    "المزمل": [
+      {
+        "start": 1,
+        "end": 10,
+        "theme": "believers",
+        "title": "قيام الليل والاستعداد للوحي"
+      },
+      {
+        "start": 11,
+        "end": 19,
+        "theme": "punishment",
+        "title": "وعيد المكذبين"
+      },
+      {
+        "start": 20,
+        "end": 20,
+        "theme": "rulings",
+        "title": "التيسير وعبادات المؤمنين"
+      }
+    ],
+    "المدثر": [
+      {
+        "start": 1,
+        "end": 7,
+        "theme": "revelation",
+        "title": "التهيؤ للدعوة"
+      },
+      {
+        "start": 8,
+        "end": 10,
+        "theme": "judgment",
+        "title": "يوم القيامة"
+      },
+      {
+        "start": 11,
+        "end": 26,
+        "theme": "punishment",
+        "title": "وعيد المكذب وسقر"
+      },
+      {
+        "start": 27,
+        "end": 37,
+        "theme": "punishment",
+        "title": "سقر وأصحابها"
+      },
+      {
+        "start": 38,
+        "end": 48,
+        "theme": "judgment",
+        "title": "مصير النفوس والمجرمين"
+      },
+      {
+        "start": 49,
+        "end": 56,
+        "theme": "revelation",
+        "title": "الإعراض عن التذكرة"
+      }
+    ],
+    "الفاتحة": [
+      {
+        "start": 1,
+        "end": 4,
+        "theme": "signs",
+        "title": "الثناء على الله"
+      },
+      {
+        "start": 5,
+        "end": 5,
+        "theme": "believers",
+        "title": "العبادة والاستعانة"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "theme": "believers",
+        "title": "الهداية والصراط المستقيم"
+      }
+    ],
+    "المسد": [
+      {
+        "start": 1,
+        "end": 5,
+        "theme": "punishment",
+        "title": "مصير أبي لهب"
+      }
+    ],
+    "التكوير": [
+      {
+        "start": 1,
+        "end": 14,
+        "theme": "judgment",
+        "title": "أهوال يوم القيامة"
+      },
+      {
+        "start": 15,
+        "end": 25,
+        "theme": "revelation",
+        "title": "صدق الوحي والرسول"
+      },
+      {
+        "start": 26,
+        "end": 29,
+        "theme": "revelation",
+        "title": "القرآن وذكر العالمين"
+      }
+    ],
+    "الأعلى": [
+      {
+        "start": 1,
+        "end": 5,
+        "theme": "signs",
+        "title": "التسبيح ومظاهر الخلق"
+      },
+      {
+        "start": 6,
+        "end": 8,
+        "theme": "revelation",
+        "title": "حفظ الوحي وتيسيره"
+      },
+      {
+        "start": 9,
+        "end": 13,
+        "theme": "judgment",
+        "title": "التذكرة ومصير الأشقى"
+      },
+      {
+        "start": 14,
+        "end": 17,
+        "theme": "believers",
+        "title": "تزكية النفس والآخرة"
+      },
+      {
+        "start": 18,
+        "end": 19,
+        "theme": "revelation",
+        "title": "صحف إبراهيم وموسى"
+      }
+    ],
+    "الليل": [
+      {
+        "start": 1,
+        "end": 4,
+        "theme": "signs",
+        "title": "اختلاف السعي"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "theme": "believers",
+        "title": "العطاء وطريق اليسر"
+      },
+      {
+        "start": 8,
+        "end": 11,
+        "theme": "punishment",
+        "title": "البخل وطريق العسر"
+      },
+      {
+        "start": 12,
+        "end": 16,
+        "theme": "punishment",
+        "title": "الهداية ووعيد النار"
+      },
+      {
+        "start": 17,
+        "end": 21,
+        "theme": "believers",
+        "title": "نجاة الأتقى ورضا الله"
+      }
+    ],
+    "الفجر": [
+      {
+        "start": 1,
+        "end": 5,
+        "theme": "signs",
+        "title": "القسم ومظاهر الزمن"
+      },
+      {
+        "start": 6,
+        "end": 14,
+        "theme": "stories",
+        "title": "مصير عاد وثمود وفرعون"
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "theme": "believers",
+        "title": "ابتلاء الإنسان وحقوق المحتاجين"
+      },
+      {
+        "start": 21,
+        "end": 26,
+        "theme": "judgment",
+        "title": "مشاهد القيامة والندم"
+      },
+      {
+        "start": 27,
+        "end": 30,
+        "theme": "believers",
+        "title": "النفس المطمئنة"
+      }
+    ],
+    "الضحى": [
+      {
+        "start": 1,
+        "end": 5,
+        "theme": "revelation",
+        "title": "عناية الله برسوله"
+      },
+      {
+        "start": 6,
+        "end": 8,
+        "theme": "signs",
+        "title": "نعم الله على النبي"
+      },
+      {
+        "start": 9,
+        "end": 11,
+        "theme": "believers",
+        "title": "الإحسان والتحدث بالنعمة"
+      }
+    ],
+    "الشرح": [
+      {
+        "start": 1,
+        "end": 4,
+        "theme": "signs",
+        "title": "شرح الصدر ورفع الذكر"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "theme": "believers",
+        "title": "مع العسر يسر"
+      },
+      {
+        "start": 7,
+        "end": 8,
+        "theme": "believers",
+        "title": "الجد في العبادة"
+      }
+    ],
+    "العصر": [
+      {
+        "start": 1,
+        "end": 3,
+        "theme": "believers",
+        "title": "صفات الناجين من الخسران"
+      }
+    ],
+    "العاديات": [
+      {
+        "start": 1,
+        "end": 5,
+        "theme": "signs",
+        "title": "القسم بالخيل وعدوها"
+      },
+      {
+        "start": 6,
+        "end": 8,
+        "theme": "revelation",
+        "title": "جحود الإنسان وحب المال"
+      },
+      {
+        "start": 9,
+        "end": 11,
+        "theme": "judgment",
+        "title": "البعث وحساب الأعمال"
+      }
+    ],
+    "الكوثر": [
+      {
+        "start": 1,
+        "end": 3,
+        "theme": "believers",
+        "title": "الكوثر والصلاة ومآل المبغض"
+      }
+    ],
+    "التكاثر": [
+      {
+        "start": 1,
+        "end": 2,
+        "theme": "judgment",
+        "title": "التكاثر حتى المقابر"
+      },
+      {
+        "start": 3,
+        "end": 8,
+        "theme": "judgment",
+        "title": "الحساب عن النعيم"
+      }
+    ],
+    "الماعون": [
+      {
+        "start": 1,
+        "end": 3,
+        "theme": "judgment",
+        "title": "تكذيب الدين وإهمال اليتيم"
+      },
+      {
+        "start": 4,
+        "end": 7,
+        "theme": "rulings",
+        "title": "الصلاة والرياء ومنع الماعون"
+      }
+    ],
+    "الكافرون": [
+      {
+        "start": 1,
+        "end": 6,
+        "theme": "believers",
+        "title": "إخلاص العبادة لله"
+      }
+    ],
+    "الفيل": [
+      {
+        "start": 1,
+        "end": 5,
+        "theme": "stories",
+        "title": "قصة أصحاب الفيل"
+      }
+    ],
+    "الفلق": [
+      {
+        "start": 1,
+        "end": 5,
+        "theme": "believers",
+        "title": "الاستعاذة بالله من الشرور"
+      }
+    ],
+    "الناس": [
+      {
+        "start": 1,
+        "end": 6,
+        "theme": "believers",
+        "title": "الاستعاذة من وسوسة الشياطين"
+      }
+    ],
+    "الإخلاص": [
+      {
+        "start": 1,
+        "end": 4,
+        "theme": "signs",
+        "title": "توحيد الله وتنزيهه"
+      }
+    ],
+    "النجم": [
+      {
+        "start": 1,
+        "end": 18,
+        "theme": "revelation",
+        "title": "الوحي ورؤية جبريل وآيات الله"
+      },
+      {
+        "start": 19,
+        "end": 30,
+        "theme": "revelation",
+        "title": "الأصنام ودعاوى المشركين"
+      },
+      {
+        "start": 31,
+        "end": 32,
+        "theme": "believers",
+        "title": "جزاء المحسنين والمسيئين"
+      },
+      {
+        "start": 33,
+        "end": 41,
+        "theme": "judgment",
+        "title": "الإنسان ومسؤوليته عن عمله"
+      },
+      {
+        "start": 42,
+        "end": 62,
+        "theme": "signs",
+        "title": "قدرة الله والبعث والحساب"
+      }
+    ],
+    "عبس": [
+      {
+        "start": 1,
+        "end": 10,
+        "theme": "revelation",
+        "title": "التوجيه في الدعوة"
+      },
+      {
+        "start": 11,
+        "end": 16,
+        "theme": "revelation",
+        "title": "مكانة القرآن الكريم"
+      },
+      {
+        "start": 17,
+        "end": 23,
+        "theme": "signs",
+        "title": "خلق الإنسان ومصيره"
+      },
+      {
+        "start": 24,
+        "end": 32,
+        "theme": "signs",
+        "title": "نعم الله في الطعام"
+      },
+      {
+        "start": 33,
+        "end": 42,
+        "theme": "judgment",
+        "title": "القيامة ومصير الناس"
+      }
+    ],
+    "القدر": [
+      {
+        "start": 1,
+        "end": 5,
+        "theme": "revelation",
+        "title": "نزول القرآن وفضل ليلة القدر"
+      }
+    ],
+    "الشمس": [
+      {
+        "start": 1,
+        "end": 10,
+        "theme": "believers",
+        "title": "تزكية النفس وعاقبة إهمالها"
+      },
+      {
+        "start": 11,
+        "end": 15,
+        "theme": "stories",
+        "title": "ثمود والناقة وعاقبة التكذيب"
+      }
+    ],
+    "البروج": [
+      {
+        "start": 1,
+        "end": 9,
+        "theme": "stories",
+        "title": "أصحاب الأخدود وثبات المؤمنين"
+      },
+      {
+        "start": 10,
+        "end": 10,
+        "theme": "punishment",
+        "title": "وعيد معذبي المؤمنين"
+      },
+      {
+        "start": 11,
+        "end": 11,
+        "theme": "believers",
+        "title": "ثواب المؤمنين"
+      },
+      {
+        "start": 12,
+        "end": 16,
+        "theme": "signs",
+        "title": "بطش الله وقدرته"
+      },
+      {
+        "start": 17,
+        "end": 20,
+        "theme": "stories",
+        "title": "فرعون وثمود ومصير المكذبين"
+      },
+      {
+        "start": 21,
+        "end": 22,
+        "theme": "revelation",
+        "title": "القرآن المحفوظ"
+      }
+    ],
+    "التين": [
+      {
+        "start": 1,
+        "end": 8,
+        "theme": "signs",
+        "title": "تكريم الإنسان ومآله"
+      }
+    ],
+    "قريش": [
+      {
+        "start": 1,
+        "end": 4,
+        "theme": "signs",
+        "title": "نعم الله على قريش وعبادته"
+      }
+    ],
+    "القارعة": [
+      {
+        "start": 1,
+        "end": 11,
+        "theme": "judgment",
+        "title": "أهوال القيامة وميزان الأعمال"
+      }
+    ],
+    "القيامة": [
+      {
+        "start": 1,
+        "end": 15,
+        "theme": "judgment",
+        "title": "البعث وحساب الإنسان"
+      },
+      {
+        "start": 16,
+        "end": 19,
+        "theme": "revelation",
+        "title": "حفظ الوحي وتبليغه"
+      },
+      {
+        "start": 20,
+        "end": 40,
+        "theme": "judgment",
+        "title": "أحوال الناس يوم القيامة"
+      }
+    ],
+    "الهمزة": [
+      {
+        "start": 1,
+        "end": 9,
+        "theme": "punishment",
+        "title": "وعيد الهمّاز وجزاء جمع المال"
+      }
+    ],
+    "المرسلات": [
+      {
+        "start": 1,
+        "end": 15,
+        "theme": "judgment",
+        "title": "القيامة وأهوالها"
+      },
+      {
+        "start": 16,
+        "end": 19,
+        "theme": "stories",
+        "title": "عاقبة المكذبين السابقين"
+      },
+      {
+        "start": 20,
+        "end": 28,
+        "theme": "signs",
+        "title": "الخلق ودلائل القدرة"
+      },
+      {
+        "start": 29,
+        "end": 40,
+        "theme": "judgment",
+        "title": "مشاهد الحساب ووعيد المكذبين"
+      },
+      {
+        "start": 41,
+        "end": 44,
+        "theme": "believers",
+        "title": "نعيم المتقين"
+      },
+      {
+        "start": 45,
+        "end": 50,
+        "theme": "punishment",
+        "title": "مصير المجرمين"
+      }
+    ],
+    "ق": [
+      {
+        "start": 1,
+        "end": 11,
+        "theme": "judgment",
+        "title": "إنكار البعث وأدلته"
+      },
+      {
+        "start": 12,
+        "end": 15,
+        "theme": "stories",
+        "title": "الأمم المكذبة وعاقبتها"
+      },
+      {
+        "start": 16,
+        "end": 18,
+        "theme": "signs",
+        "title": "علم الله بالإنسان وأعماله"
+      },
+      {
+        "start": 19,
+        "end": 30,
+        "theme": "judgment",
+        "title": "الموت والبعث ومشهد النار"
+      },
+      {
+        "start": 31,
+        "end": 35,
+        "theme": "believers",
+        "title": "جزاء المتقين في الجنة"
+      },
+      {
+        "start": 36,
+        "end": 45,
+        "theme": "judgment",
+        "title": "العبرة بالماضين وحقيقة البعث"
+      }
+    ],
+    "البلد": [
+      {
+        "start": 1,
+        "end": 7,
+        "theme": "believers",
+        "title": "اغترار الإنسان بقوته"
+      },
+      {
+        "start": 8,
+        "end": 16,
+        "theme": "signs",
+        "title": "نعم الله واقتحام العقبة"
+      },
+      {
+        "start": 17,
+        "end": 18,
+        "theme": "believers",
+        "title": "صفات أصحاب الميمنة"
+      },
+      {
+        "start": 19,
+        "end": 20,
+        "theme": "punishment",
+        "title": "مصير أصحاب المشأمة"
+      }
+    ],
+    "الطارق": [
+      {
+        "start": 1,
+        "end": 10,
+        "theme": "judgment",
+        "title": "الحفظ والبعث والحساب"
+      },
+      {
+        "start": 11,
+        "end": 14,
+        "theme": "revelation",
+        "title": "صدق القرآن وفصله"
+      },
+      {
+        "start": 15,
+        "end": 17,
+        "theme": "punishment",
+        "title": "كيد المكذبين ومآلهم"
+      }
+    ],
+    "القمر": [
+      {
+        "start": 1,
+        "end": 8,
+        "theme": "judgment",
+        "title": "انشقاق القمر وموقف المكذبين"
+      },
+      {
+        "start": 9,
+        "end": 17,
+        "theme": "stories",
+        "title": "نوح وقومه"
+      },
+      {
+        "start": 18,
+        "end": 22,
+        "theme": "stories",
+        "title": "عاد وعاقبتهم"
+      },
+      {
+        "start": 23,
+        "end": 32,
+        "theme": "stories",
+        "title": "ثمود والناقة"
+      },
+      {
+        "start": 33,
+        "end": 40,
+        "theme": "stories",
+        "title": "لوط وقومه"
+      },
+      {
+        "start": 41,
+        "end": 42,
+        "theme": "stories",
+        "title": "آل فرعون وعقابهم"
+      },
+      {
+        "start": 43,
+        "end": 53,
+        "theme": "judgment",
+        "title": "وعيد قريش وحساب الأعمال"
+      },
+      {
+        "start": 54,
+        "end": 55,
+        "theme": "believers",
+        "title": "جزاء المتقين"
+      }
+    ],
+    "ص": [
+      {
+        "start": 1,
+        "end": 11,
+        "theme": "revelation",
+        "title": "موقف المشركين من الوحي"
+      },
+      {
+        "start": 12,
+        "end": 16,
+        "theme": "stories",
+        "title": "الأمم المكذبة ووعيدها"
+      },
+      {
+        "start": 17,
+        "end": 26,
+        "theme": "stories",
+        "title": "داود والعدل في الحكم"
+      },
+      {
+        "start": 27,
+        "end": 29,
+        "theme": "judgment",
+        "title": "الحساب ومهمة القرآن"
+      },
+      {
+        "start": 30,
+        "end": 40,
+        "theme": "stories",
+        "title": "سليمان ونعمة الملك"
+      },
+      {
+        "start": 41,
+        "end": 44,
+        "theme": "stories",
+        "title": "أيوب والصبر"
+      },
+      {
+        "start": 45,
+        "end": 48,
+        "theme": "stories",
+        "title": "إبراهيم وذريته من الأنبياء"
+      },
+      {
+        "start": 49,
+        "end": 54,
+        "theme": "believers",
+        "title": "نعيم المتقين"
+      },
+      {
+        "start": 55,
+        "end": 64,
+        "theme": "punishment",
+        "title": "عذاب الطاغين وخصامهم"
+      },
+      {
+        "start": 65,
+        "end": 70,
+        "theme": "revelation",
+        "title": "رسالة النبي ومصدر الخبر"
+      },
+      {
+        "start": 71,
+        "end": 85,
+        "theme": "stories",
+        "title": "خلق آدم وعداوة إبليس"
+      },
+      {
+        "start": 86,
+        "end": 88,
+        "theme": "revelation",
+        "title": "القرآن تذكرة للعالمين"
+      }
+    ],
+    "الأعراف": [
+      {
+        "start": 1,
+        "end": 3,
+        "theme": "revelation",
+        "title": "القرآن هدى وإنذار"
+      },
+      {
+        "start": 4,
+        "end": 10,
+        "theme": "judgment",
+        "title": "هلاك الأمم ووزن الأعمال"
+      },
+      {
+        "start": 11,
+        "end": 27,
+        "theme": "stories",
+        "title": "آدم وإبليس وبداية العداوة"
+      },
+      {
+        "start": 28,
+        "end": 39,
+        "theme": "believers",
+        "title": "العبادة والتقوى ومصير الفريقين"
+      },
+      {
+        "start": 40,
+        "end": 53,
+        "theme": "judgment",
+        "title": "أهل الجنة والنار والأعراف"
+      },
+      {
+        "start": 54,
+        "end": 58,
+        "theme": "signs",
+        "title": "خلق الله وإنزال المطر"
+      },
+      {
+        "start": 59,
+        "end": 64,
+        "theme": "stories",
+        "title": "نوح ودعوته لقومه"
+      },
+      {
+        "start": 65,
+        "end": 72,
+        "theme": "stories",
+        "title": "هود وعاد"
+      },
+      {
+        "start": 73,
+        "end": 79,
+        "theme": "stories",
+        "title": "صالح وثمود"
+      },
+      {
+        "start": 80,
+        "end": 84,
+        "theme": "stories",
+        "title": "لوط وقومه"
+      },
+      {
+        "start": 85,
+        "end": 93,
+        "theme": "stories",
+        "title": "شعيب ومدين"
+      },
+      {
+        "start": 94,
+        "end": 102,
+        "theme": "judgment",
+        "title": "ابتلاء الأمم وعاقبة التكذيب"
+      },
+      {
+        "start": 103,
+        "end": 126,
+        "theme": "stories",
+        "title": "موسى وفرعون ومواجهة السحرة"
+      },
+      {
+        "start": 127,
+        "end": 137,
+        "theme": "stories",
+        "title": "نجاة بني إسرائيل وهلاك فرعون"
+      },
+      {
+        "start": 138,
+        "end": 156,
+        "theme": "stories",
+        "title": "بنو إسرائيل وميقات موسى"
+      },
+      {
+        "start": 157,
+        "end": 171,
+        "theme": "believers",
+        "title": "اتباع الرسول والميثاق"
+      },
+      {
+        "start": 172,
+        "end": 188,
+        "theme": "signs",
+        "title": "الميثاق وآيات الله في الخلق"
+      },
+      {
+        "start": 189,
+        "end": 206,
+        "theme": "revelation",
+        "title": "التوحيد والذكر والاستعاذة"
+      }
+    ],
+    "الجن": [
+      {
+        "start": 1,
+        "end": 17,
+        "theme": "revelation",
+        "title": "استماع الجن للقرآن وإيمانهم"
+      },
+      {
+        "start": 18,
+        "end": 25,
+        "theme": "believers",
+        "title": "إخلاص العبادة ومهمة الرسول"
+      },
+      {
+        "start": 26,
+        "end": 28,
+        "theme": "signs",
+        "title": "علم الغيب لله وحده"
+      }
+    ],
+    "يس": [
+      {
+        "start": 1,
+        "end": 12,
+        "theme": "revelation",
+        "title": "القرآن والإنذار والبشارة"
+      },
+      {
+        "start": 13,
+        "end": 13,
+        "theme": "stories",
+        "title": "مثل أصحاب القرية"
+      },
+      {
+        "start": 14,
+        "end": 32,
+        "theme": "stories",
+        "title": "رسل القرية ومصير المكذبين"
+      },
+      {
+        "start": 33,
+        "end": 44,
+        "theme": "signs",
+        "title": "آيات الله في الأرض والسماء"
+      },
+      {
+        "start": 45,
+        "end": 48,
+        "theme": "believers",
+        "title": "الإعراض عن الإنفاق والتقوى"
+      },
+      {
+        "start": 49,
+        "end": 54,
+        "theme": "judgment",
+        "title": "البعث والحساب"
+      },
+      {
+        "start": 55,
+        "end": 58,
+        "theme": "believers",
+        "title": "نعيم أهل الجنة"
+      },
+      {
+        "start": 59,
+        "end": 68,
+        "theme": "punishment",
+        "title": "عقاب المكذبين"
+      },
+      {
+        "start": 69,
+        "end": 70,
+        "theme": "revelation",
+        "title": "القرآن ومهمة الرسول"
+      },
+      {
+        "start": 71,
+        "end": 73,
+        "theme": "signs",
+        "title": "الأنعام وتسخيرها للناس"
+      },
+      {
+        "start": 74,
+        "end": 76,
+        "theme": "revelation",
+        "title": "عجز المعبودات الباطلة"
+      },
+      {
+        "start": 77,
+        "end": 83,
+        "theme": "signs",
+        "title": "خلق الإنسان والبعث"
+      }
+    ],
+    "الفرقان": [
+      {
+        "start": 1,
+        "end": 1,
+        "theme": "revelation",
+        "title": "القرآن والإنذار"
+      },
+      {
+        "start": 2,
+        "end": 10,
+        "theme": "revelation",
+        "title": "توحيد الله والرد على الطاعنين"
+      },
+      {
+        "start": 11,
+        "end": 14,
+        "theme": "punishment",
+        "title": "إنكار البعث وعاقبته"
+      },
+      {
+        "start": 15,
+        "end": 16,
+        "theme": "believers",
+        "title": "جزاء المتقين"
+      },
+      {
+        "start": 17,
+        "end": 20,
+        "theme": "judgment",
+        "title": "حوار العابدين ومعبوديهم"
+      },
+      {
+        "start": 21,
+        "end": 24,
+        "theme": "judgment",
+        "title": "مصير المكذبين والمؤمنين"
+      },
+      {
+        "start": 25,
+        "end": 34,
+        "theme": "judgment",
+        "title": "مشاهد القيامة وموقفهم من القرآن"
+      },
+      {
+        "start": 35,
+        "end": 40,
+        "theme": "stories",
+        "title": "عبرة الأمم المكذبة"
+      },
+      {
+        "start": 41,
+        "end": 44,
+        "theme": "revelation",
+        "title": "الاستهزاء بالرسول والحق"
+      },
+      {
+        "start": 45,
+        "end": 62,
+        "theme": "signs",
+        "title": "آيات الله في الكون"
+      },
+      {
+        "start": 63,
+        "end": 77,
+        "theme": "believers",
+        "title": "صفات عباد الرحمن"
+      }
+    ],
+    "فاطر": [
+      {
+        "start": 1,
+        "end": 4,
+        "theme": "signs",
+        "title": "حمد الله والخالق المنعم"
+      },
+      {
+        "start": 5,
+        "end": 8,
+        "theme": "believers",
+        "title": "التحذير من الدنيا والشيطان"
+      },
+      {
+        "start": 9,
+        "end": 10,
+        "theme": "judgment",
+        "title": "البعث والحساب"
+      },
+      {
+        "start": 11,
+        "end": 14,
+        "theme": "signs",
+        "title": "دلائل القدرة والتوحيد"
+      },
+      {
+        "start": 15,
+        "end": 18,
+        "theme": "judgment",
+        "title": "افتقار الإنسان ومسؤوليته"
+      },
+      {
+        "start": 19,
+        "end": 26,
+        "theme": "revelation",
+        "title": "الرسول والإنذار والتكذيب"
+      },
+      {
+        "start": 27,
+        "end": 28,
+        "theme": "signs",
+        "title": "تنوع الخلق ودلالته"
+      },
+      {
+        "start": 29,
+        "end": 35,
+        "theme": "believers",
+        "title": "تلاوة الكتاب وجزاء المؤمنين"
+      },
+      {
+        "start": 36,
+        "end": 39,
+        "theme": "punishment",
+        "title": "عذاب الكافرين"
+      },
+      {
+        "start": 40,
+        "end": 45,
+        "theme": "judgment",
+        "title": "إمهال المكذبين وعاقبتهم"
+      }
+    ],
+    "طه": [
+      {
+        "start": 1,
+        "end": 8,
+        "theme": "revelation",
+        "title": "القرآن وصفات الله"
+      },
+      {
+        "start": 9,
+        "end": 16,
+        "theme": "stories",
+        "title": "مناجاة موسى في الوادي"
+      },
+      {
+        "start": 17,
+        "end": 36,
+        "theme": "stories",
+        "title": "آيات موسى ودعوته"
+      },
+      {
+        "start": 37,
+        "end": 41,
+        "theme": "stories",
+        "title": "رعاية الله لموسى"
+      },
+      {
+        "start": 42,
+        "end": 48,
+        "theme": "stories",
+        "title": "مهمة موسى وهارون"
+      },
+      {
+        "start": 49,
+        "end": 55,
+        "theme": "stories",
+        "title": "حوار موسى وفرعون"
+      },
+      {
+        "start": 56,
+        "end": 76,
+        "theme": "stories",
+        "title": "مواجهة السحرة وإيمانهم"
+      },
+      {
+        "start": 77,
+        "end": 82,
+        "theme": "stories",
+        "title": "نجاة بني إسرائيل وهلاك فرعون"
+      },
+      {
+        "start": 83,
+        "end": 99,
+        "theme": "stories",
+        "title": "فتنة السامري والعجل"
+      },
+      {
+        "start": 100,
+        "end": 112,
+        "theme": "judgment",
+        "title": "جزاء المعرضين عن القرآن"
+      },
+      {
+        "start": 113,
+        "end": 114,
+        "theme": "revelation",
+        "title": "القرآن ومهمته"
+      },
+      {
+        "start": 115,
+        "end": 127,
+        "theme": "stories",
+        "title": "آدم وإبليس والجنة"
+      },
+      {
+        "start": 128,
+        "end": 129,
+        "theme": "stories",
+        "title": "العبرة بالأمم السابقة"
+      },
+      {
+        "start": 130,
+        "end": 135,
+        "theme": "believers",
+        "title": "الصبر والصلاة والذكر"
+      }
+    ],
+    "الواقعة": [
+      {
+        "start": 1,
+        "end": 9,
+        "theme": "judgment",
+        "title": "القيامة وأصناف الناس"
+      },
+      {
+        "start": 10,
+        "end": 26,
+        "theme": "believers",
+        "title": "نعيم السابقين"
+      },
+      {
+        "start": 27,
+        "end": 40,
+        "theme": "believers",
+        "title": "نعيم أصحاب اليمين"
+      },
+      {
+        "start": 41,
+        "end": 56,
+        "theme": "punishment",
+        "title": "عذاب أصحاب الشمال"
+      },
+      {
+        "start": 57,
+        "end": 74,
+        "theme": "signs",
+        "title": "الخلق والنعم ودلائل البعث"
+      },
+      {
+        "start": 75,
+        "end": 87,
+        "theme": "revelation",
+        "title": "عظمة القرآن ومصدره"
+      },
+      {
+        "start": 88,
+        "end": 91,
+        "theme": "believers",
+        "title": "جزاء المقربين"
+      },
+      {
+        "start": 92,
+        "end": 96,
+        "theme": "punishment",
+        "title": "عاقبة المكذبين"
+      }
+    ],
+    "الشعراء": [
+      {
+        "start": 1,
+        "end": 9,
+        "theme": "revelation",
+        "title": "القرآن وموقف المشركين"
+      },
+      {
+        "start": 10,
+        "end": 51,
+        "theme": "stories",
+        "title": "موسى وفرعون وإيمان السحرة"
+      },
+      {
+        "start": 52,
+        "end": 68,
+        "theme": "stories",
+        "title": "نجاة موسى وهلاك فرعون"
+      },
+      {
+        "start": 69,
+        "end": 89,
+        "theme": "stories",
+        "title": "إبراهيم ودعاؤه لقومه"
+      },
+      {
+        "start": 90,
+        "end": 104,
+        "theme": "judgment",
+        "title": "مشاهد القيامة ومآل المشركين"
+      },
+      {
+        "start": 105,
+        "end": 122,
+        "theme": "stories",
+        "title": "نوح وقومه"
+      },
+      {
+        "start": 123,
+        "end": 140,
+        "theme": "stories",
+        "title": "هود وعاد"
+      },
+      {
+        "start": 141,
+        "end": 159,
+        "theme": "stories",
+        "title": "صالح وثمود"
+      },
+      {
+        "start": 160,
+        "end": 175,
+        "theme": "stories",
+        "title": "لوط وقومه"
+      },
+      {
+        "start": 176,
+        "end": 191,
+        "theme": "stories",
+        "title": "شعيب وأصحاب الأيكة"
+      },
+      {
+        "start": 192,
+        "end": 212,
+        "theme": "revelation",
+        "title": "مصدر القرآن وموقف المكذبين"
+      },
+      {
+        "start": 213,
+        "end": 220,
+        "theme": "believers",
+        "title": "توجيهات للنبي والدعاة"
+      },
+      {
+        "start": 221,
+        "end": 227,
+        "theme": "punishment",
+        "title": "الشعراء بين الحق والضلال"
+      }
+    ],
+    "النمل": [
+      {
+        "start": 1,
+        "end": 6,
+        "theme": "revelation",
+        "title": "القرآن هدى وبشارة وإنذار"
+      },
+      {
+        "start": 7,
+        "end": 14,
+        "theme": "stories",
+        "title": "موسى وآياته"
+      },
+      {
+        "start": 15,
+        "end": 19,
+        "theme": "stories",
+        "title": "داود وسليمان والنعم"
+      },
+      {
+        "start": 20,
+        "end": 28,
+        "theme": "stories",
+        "title": "سليمان والهدهد"
+      },
+      {
+        "start": 29,
+        "end": 44,
+        "theme": "stories",
+        "title": "سليمان وملكة سبأ"
+      },
+      {
+        "start": 45,
+        "end": 53,
+        "theme": "stories",
+        "title": "صالح وثمود"
+      },
+      {
+        "start": 54,
+        "end": 58,
+        "theme": "stories",
+        "title": "لوط وقومه"
+      },
+      {
+        "start": 59,
+        "end": 65,
+        "theme": "signs",
+        "title": "آيات الكون ووحدانية الله"
+      },
+      {
+        "start": 66,
+        "end": 75,
+        "theme": "judgment",
+        "title": "إنكار البعث والرد عليه"
+      },
+      {
+        "start": 76,
+        "end": 78,
+        "theme": "revelation",
+        "title": "القرآن وبيان الحق"
+      },
+      {
+        "start": 79,
+        "end": 81,
+        "theme": "revelation",
+        "title": "مهمة الرسول"
+      },
+      {
+        "start": 82,
+        "end": 90,
+        "theme": "judgment",
+        "title": "مشاهد القيامة ومصير الفريقين"
+      },
+      {
+        "start": 91,
+        "end": 93,
+        "theme": "believers",
+        "title": "العبادة واتباع الهدى"
+      }
+    ],
+    "القصص": [
+      {
+        "start": 1,
+        "end": 6,
+        "theme": "stories",
+        "title": "موسى وفرعون في مصر"
+      },
+      {
+        "start": 7,
+        "end": 14,
+        "theme": "stories",
+        "title": "موسى في بيت فرعون"
+      },
+      {
+        "start": 15,
+        "end": 21,
+        "theme": "stories",
+        "title": "خروج موسى من مصر"
+      },
+      {
+        "start": 22,
+        "end": 28,
+        "theme": "stories",
+        "title": "موسى في مدين"
+      },
+      {
+        "start": 29,
+        "end": 35,
+        "theme": "stories",
+        "title": "تكليف موسى بالرسالة"
+      },
+      {
+        "start": 36,
+        "end": 46,
+        "theme": "stories",
+        "title": "تكذيب فرعون وعاقبته"
+      },
+      {
+        "start": 47,
+        "end": 55,
+        "theme": "revelation",
+        "title": "القرآن وموقف أهل الكتاب"
+      },
+      {
+        "start": 56,
+        "end": 61,
+        "theme": "revelation",
+        "title": "الهداية والجزاء"
+      },
+      {
+        "start": 62,
+        "end": 67,
+        "theme": "judgment",
+        "title": "مواقف المشركين يوم القيامة"
+      },
+      {
+        "start": 68,
+        "end": 75,
+        "theme": "signs",
+        "title": "قدرة الله وإرادته"
+      },
+      {
+        "start": 76,
+        "end": 84,
+        "theme": "stories",
+        "title": "قارون وفتنة المال"
+      },
+      {
+        "start": 85,
+        "end": 88,
+        "theme": "believers",
+        "title": "الثبات والتوحيد"
+      }
+    ],
+    "الإسراء": [
+      {
+        "start": 1,
+        "end": 8,
+        "theme": "stories",
+        "title": "الإسراء وبنو إسرائيل"
+      },
+      {
+        "start": 9,
+        "end": 10,
+        "theme": "revelation",
+        "title": "القرآن يهدي إلى أقوم طريق"
+      },
+      {
+        "start": 11,
+        "end": 17,
+        "theme": "signs",
+        "title": "طبيعة الإنسان وسنن الله"
+      },
+      {
+        "start": 18,
+        "end": 22,
+        "theme": "judgment",
+        "title": "جزاء إرادة الدنيا والآخرة"
+      },
+      {
+        "start": 23,
+        "end": 41,
+        "theme": "rulings",
+        "title": "التوحيد ووصايا الأخلاق"
+      },
+      {
+        "start": 42,
+        "end": 44,
+        "theme": "signs",
+        "title": "تسبيح المخلوقات ووحدانية الله"
+      },
+      {
+        "start": 45,
+        "end": 52,
+        "theme": "revelation",
+        "title": "موقف المشركين من البعث والقرآن"
+      },
+      {
+        "start": 53,
+        "end": 60,
+        "theme": "revelation",
+        "title": "خطاب النبي والآيات"
+      },
+      {
+        "start": 61,
+        "end": 65,
+        "theme": "stories",
+        "title": "آدم وإبليس وذريته"
+      },
+      {
+        "start": 66,
+        "end": 72,
+        "theme": "signs",
+        "title": "نعم الله وكرامة الإنسان"
+      },
+      {
+        "start": 73,
+        "end": 77,
+        "theme": "revelation",
+        "title": "تثبيت النبي أمام الفتنة"
+      },
+      {
+        "start": 78,
+        "end": 84,
+        "theme": "believers",
+        "title": "الصلاة والقيام والعمل"
+      },
+      {
+        "start": 85,
+        "end": 89,
+        "theme": "revelation",
+        "title": "الروح وإعجاز القرآن"
+      },
+      {
+        "start": 90,
+        "end": 100,
+        "theme": "revelation",
+        "title": "مطالب المشركين والرد عليها"
+      },
+      {
+        "start": 101,
+        "end": 111,
+        "theme": "stories",
+        "title": "موسى والآيات والتسبيح"
+      }
+    ],
+    "يونس": [
+      {
+        "start": 1,
+        "end": 10,
+        "theme": "revelation",
+        "title": "القرآن والإنذار والبشارة"
+      },
+      {
+        "start": 11,
+        "end": 20,
+        "theme": "signs",
+        "title": "طبيعة الإنسان وآيات الله"
+      },
+      {
+        "start": 21,
+        "end": 30,
+        "theme": "judgment",
+        "title": "كشف الضر والبعث والحساب"
+      },
+      {
+        "start": 31,
+        "end": 36,
+        "theme": "signs",
+        "title": "دلائل الرزق والخلق والتوحيد"
+      },
+      {
+        "start": 37,
+        "end": 53,
+        "theme": "revelation",
+        "title": "القرآن والرد على المكذبين"
+      },
+      {
+        "start": 54,
+        "end": 70,
+        "theme": "judgment",
+        "title": "الندم ومصير المكذبين"
+      },
+      {
+        "start": 71,
+        "end": 93,
+        "theme": "stories",
+        "title": "نوح وموسى وفرعون"
+      },
+      {
+        "start": 94,
+        "end": 103,
+        "theme": "stories",
+        "title": "يونس ونجاة المؤمنين"
+      },
+      {
+        "start": 104,
+        "end": 109,
+        "theme": "believers",
+        "title": "إخلاص العبادة والاستقامة"
+      }
+    ],
+    "هود": [
+      {
+        "start": 1,
+        "end": 24,
+        "theme": "revelation",
+        "title": "التوحيد والبعث ومصير الفريقين"
+      },
+      {
+        "start": 25,
+        "end": 49,
+        "theme": "stories",
+        "title": "نوح والطوفان"
+      },
+      {
+        "start": 50,
+        "end": 60,
+        "theme": "stories",
+        "title": "هود وعاد"
+      },
+      {
+        "start": 61,
+        "end": 68,
+        "theme": "stories",
+        "title": "صالح وثمود"
+      },
+      {
+        "start": 69,
+        "end": 76,
+        "theme": "stories",
+        "title": "إبراهيم والبشارة"
+      },
+      {
+        "start": 77,
+        "end": 83,
+        "theme": "stories",
+        "title": "لوط وقومه"
+      },
+      {
+        "start": 84,
+        "end": 95,
+        "theme": "stories",
+        "title": "شعيب ومدين"
+      },
+      {
+        "start": 96,
+        "end": 99,
+        "theme": "stories",
+        "title": "موسى وفرعون"
+      },
+      {
+        "start": 100,
+        "end": 109,
+        "theme": "judgment",
+        "title": "عبرة الأمم ومشهد الحساب"
+      },
+      {
+        "start": 110,
+        "end": 123,
+        "theme": "believers",
+        "title": "الصبر والاستقامة والتوكل"
+      }
+    ],
+    "يوسف": [
+      {
+        "start": 1,
+        "end": 6,
+        "theme": "revelation",
+        "title": "القرآن والرؤيا"
+      },
+      {
+        "start": 7,
+        "end": 18,
+        "theme": "stories",
+        "title": "يوسف وإخوته والجب"
+      },
+      {
+        "start": 19,
+        "end": 22,
+        "theme": "stories",
+        "title": "يوسف في بيت العزيز"
+      },
+      {
+        "start": 23,
+        "end": 35,
+        "theme": "stories",
+        "title": "المراودة والسجن"
+      },
+      {
+        "start": 36,
+        "end": 42,
+        "theme": "stories",
+        "title": "يوسف في السجن وتأويل الرؤيا"
+      },
+      {
+        "start": 43,
+        "end": 57,
+        "theme": "stories",
+        "title": "رؤيا الملك وتمكين يوسف"
+      },
+      {
+        "start": 58,
+        "end": 68,
+        "theme": "stories",
+        "title": "لقاء يوسف بإخوته"
+      },
+      {
+        "start": 69,
+        "end": 79,
+        "theme": "stories",
+        "title": "بنيامين واحتجازه"
+      },
+      {
+        "start": 80,
+        "end": 93,
+        "theme": "stories",
+        "title": "عودة الإخوة ولقاء يوسف"
+      },
+      {
+        "start": 94,
+        "end": 101,
+        "theme": "stories",
+        "title": "اجتماع الأسرة وتحقيق الرؤيا"
+      },
+      {
+        "start": 102,
+        "end": 111,
+        "theme": "revelation",
+        "title": "العبرة من قصة يوسف"
+      }
+    ],
+    "الحجر": [
+      {
+        "start": 1,
+        "end": 15,
+        "theme": "revelation",
+        "title": "القرآن وموقف المكذبين"
+      },
+      {
+        "start": 16,
+        "end": 25,
+        "theme": "signs",
+        "title": "آيات الله في السماء والأرض"
+      },
+      {
+        "start": 26,
+        "end": 44,
+        "theme": "stories",
+        "title": "خلق آدم وعداوة إبليس"
+      },
+      {
+        "start": 45,
+        "end": 50,
+        "theme": "believers",
+        "title": "نعيم المتقين ومغفرة الله"
+      },
+      {
+        "start": 51,
+        "end": 77,
+        "theme": "stories",
+        "title": "إبراهيم ولوط والرسل"
+      },
+      {
+        "start": 78,
+        "end": 84,
+        "theme": "stories",
+        "title": "أصحاب الأيكة والحجر"
+      },
+      {
+        "start": 85,
+        "end": 99,
+        "theme": "believers",
+        "title": "الصفح والتسبيح والعبادة"
+      }
+    ],
+    "الأنعام": [
+      {
+        "start": 1,
+        "end": 12,
+        "theme": "signs",
+        "title": "الحمد لله وآيات الخلق"
+      },
+      {
+        "start": 13,
+        "end": 24,
+        "theme": "judgment",
+        "title": "التوحيد والبعث والحساب"
+      },
+      {
+        "start": 25,
+        "end": 35,
+        "theme": "revelation",
+        "title": "موقف المكذبين من القرآن"
+      },
+      {
+        "start": 36,
+        "end": 49,
+        "theme": "revelation",
+        "title": "الرسل والآيات والإنذار"
+      },
+      {
+        "start": 50,
+        "end": 58,
+        "theme": "believers",
+        "title": "مهمة الرسول والدعوة"
+      },
+      {
+        "start": 59,
+        "end": 73,
+        "theme": "signs",
+        "title": "علم الله وتدبيره للخلق"
+      },
+      {
+        "start": 74,
+        "end": 90,
+        "theme": "stories",
+        "title": "إبراهيم والأنبياء"
+      },
+      {
+        "start": 91,
+        "end": 110,
+        "theme": "revelation",
+        "title": "الكتاب والوحي وموقفهم منه"
+      },
+      {
+        "start": 111,
+        "end": 129,
+        "theme": "judgment",
+        "title": "الحجة والجزاء على الأعمال"
+      },
+      {
+        "start": 130,
+        "end": 140,
+        "theme": "rulings",
+        "title": "الأنعام والتحليل والتحريم"
+      },
+      {
+        "start": 141,
+        "end": 150,
+        "theme": "rulings",
+        "title": "الزروع والأنعام واتباع الظن"
+      },
+      {
+        "start": 151,
+        "end": 165,
+        "theme": "believers",
+        "title": "وصايا الله والطريق المستقيم"
+      }
+    ],
+    "الصافات": [
+      {
+        "start": 1,
+        "end": 10,
+        "theme": "signs",
+        "title": "الملائكة وحفظ السماء"
+      },
+      {
+        "start": 11,
+        "end": 26,
+        "theme": "judgment",
+        "title": "البعث وموقف المكذبين"
+      },
+      {
+        "start": 27,
+        "end": 39,
+        "theme": "judgment",
+        "title": "حوار أهل الضلال وجزاؤهم"
+      },
+      {
+        "start": 40,
+        "end": 61,
+        "theme": "believers",
+        "title": "نعيم عباد الله المخلصين"
+      },
+      {
+        "start": 62,
+        "end": 74,
+        "theme": "punishment",
+        "title": "شجرة الزقوم وعاقبة المكذبين"
+      },
+      {
+        "start": 75,
+        "end": 82,
+        "theme": "stories",
+        "title": "نوح ونجاته"
+      },
+      {
+        "start": 83,
+        "end": 113,
+        "theme": "stories",
+        "title": "إبراهيم والابتلاء بذبح ابنه"
+      },
+      {
+        "start": 114,
+        "end": 122,
+        "theme": "stories",
+        "title": "موسى وهارون"
+      },
+      {
+        "start": 123,
+        "end": 132,
+        "theme": "stories",
+        "title": "إلياس وقومه"
+      },
+      {
+        "start": 133,
+        "end": 148,
+        "theme": "stories",
+        "title": "لوط ويونس"
+      },
+      {
+        "start": 149,
+        "end": 170,
+        "theme": "revelation",
+        "title": "تنزيه الله والرد على الشرك"
+      },
+      {
+        "start": 171,
+        "end": 182,
+        "theme": "believers",
+        "title": "نصر الرسل وتسبيح الله"
+      }
+    ],
+    "لقمان": [
+      {
+        "start": 1,
+        "end": 11,
+        "theme": "signs",
+        "title": "القرآن وصفات المحسنين"
+      },
+      {
+        "start": 12,
+        "end": 19,
+        "theme": "believers",
+        "title": "حكمة لقمان ووصاياه"
+      },
+      {
+        "start": 20,
+        "end": 24,
+        "theme": "signs",
+        "title": "نعم الله وعناد المشركين"
+      },
+      {
+        "start": 25,
+        "end": 31,
+        "theme": "signs",
+        "title": "قدرة الله ووحدانيته"
+      },
+      {
+        "start": 32,
+        "end": 33,
+        "theme": "judgment",
+        "title": "التقوى والحذر من الآخرة"
+      },
+      {
+        "start": 34,
+        "end": 34,
+        "theme": "signs",
+        "title": "مفاتيح الغيب عند الله"
+      }
+    ],
+    "سبإ": [
+      {
+        "start": 1,
+        "end": 9,
+        "theme": "judgment",
+        "title": "الحمد لله والبعث"
+      },
+      {
+        "start": 10,
+        "end": 14,
+        "theme": "stories",
+        "title": "داود وسليمان ونعم الله"
+      },
+      {
+        "start": 15,
+        "end": 21,
+        "theme": "stories",
+        "title": "سبأ وسيل العرم"
+      },
+      {
+        "start": 22,
+        "end": 30,
+        "theme": "judgment",
+        "title": "الشفاعة والبعث والجزاء"
+      },
+      {
+        "start": 31,
+        "end": 33,
+        "theme": "revelation",
+        "title": "حوار المكذبين يوم القيامة"
+      },
+      {
+        "start": 34,
+        "end": 39,
+        "theme": "believers",
+        "title": "الغنى والرزق من الله"
+      },
+      {
+        "start": 40,
+        "end": 42,
+        "theme": "judgment",
+        "title": "التبرؤ من المعبودات"
+      },
+      {
+        "start": 43,
+        "end": 50,
+        "theme": "revelation",
+        "title": "القرآن والرسالة والحق"
+      },
+      {
+        "start": 51,
+        "end": 54,
+        "theme": "judgment",
+        "title": "فزع المكذبين وفوات الأوان"
+      }
+    ],
+    "الزمر": [
+      {
+        "start": 1,
+        "end": 7,
+        "theme": "revelation",
+        "title": "القرآن وإخلاص العبادة"
+      },
+      {
+        "start": 8,
+        "end": 16,
+        "theme": "believers",
+        "title": "الإنابة ومصير الفريقين"
+      },
+      {
+        "start": 17,
+        "end": 20,
+        "theme": "believers",
+        "title": "البشارة وجزاء المتقين"
+      },
+      {
+        "start": 21,
+        "end": 29,
+        "theme": "signs",
+        "title": "الدنيا وأمثال القرآن"
+      },
+      {
+        "start": 30,
+        "end": 37,
+        "theme": "judgment",
+        "title": "الخصومة والجزاء يوم القيامة"
+      },
+      {
+        "start": 38,
+        "end": 40,
+        "theme": "revelation",
+        "title": "حقيقة التوكل والمعبودات"
+      },
+      {
+        "start": 41,
+        "end": 46,
+        "theme": "revelation",
+        "title": "نزول الكتاب وحكم الله"
+      },
+      {
+        "start": 47,
+        "end": 52,
+        "theme": "judgment",
+        "title": "ندم الظالم وطبيعة الإنسان"
+      },
+      {
+        "start": 53,
+        "end": 61,
+        "theme": "believers",
+        "title": "التوبة والنجاة من العذاب"
+      },
+      {
+        "start": 62,
+        "end": 70,
+        "theme": "judgment",
+        "title": "التوحيد والبعث والحساب"
+      },
+      {
+        "start": 71,
+        "end": 75,
+        "theme": "judgment",
+        "title": "وفود أهل النار والجنة"
+      }
+    ],
+    "غافر": [
+      {
+        "start": 1,
+        "end": 6,
+        "theme": "revelation",
+        "title": "القرآن والجدال والتكذيب"
+      },
+      {
+        "start": 7,
+        "end": 12,
+        "theme": "judgment",
+        "title": "دعاء الملائكة ومصير الكافرين"
+      },
+      {
+        "start": 13,
+        "end": 20,
+        "theme": "signs",
+        "title": "قدرة الله وأهوال القيامة"
+      },
+      {
+        "start": 21,
+        "end": 22,
+        "theme": "stories",
+        "title": "عبرة الأمم المكذبة"
+      },
+      {
+        "start": 23,
+        "end": 27,
+        "theme": "stories",
+        "title": "موسى وفرعون"
+      },
+      {
+        "start": 28,
+        "end": 46,
+        "theme": "stories",
+        "title": "مؤمن آل فرعون وموعظته"
+      },
+      {
+        "start": 47,
+        "end": 50,
+        "theme": "punishment",
+        "title": "حوار أهل النار"
+      },
+      {
+        "start": 51,
+        "end": 55,
+        "theme": "believers",
+        "title": "نصر الرسل والتوبة"
+      },
+      {
+        "start": 56,
+        "end": 68,
+        "theme": "signs",
+        "title": "آيات القدرة والخلق"
+      },
+      {
+        "start": 69,
+        "end": 76,
+        "theme": "judgment",
+        "title": "جزاء المجادلين والمتكبرين"
+      },
+      {
+        "start": 77,
+        "end": 78,
+        "theme": "believers",
+        "title": "الصبر والتأسي بالرسل"
+      },
+      {
+        "start": 79,
+        "end": 81,
+        "theme": "signs",
+        "title": "نعم الله في الأنعام"
+      },
+      {
+        "start": 82,
+        "end": 85,
+        "theme": "judgment",
+        "title": "عاقبة المكذبين عند نزول العذاب"
+      }
+    ],
+    "فصلت": [
+      {
+        "start": 1,
+        "end": 4,
+        "theme": "revelation",
+        "title": "القرآن ووظيفته"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "theme": "revelation",
+        "title": "موقف المشركين من الوحي"
+      },
+      {
+        "start": 8,
+        "end": 8,
+        "theme": "believers",
+        "title": "جزاء المؤمنين"
+      },
+      {
+        "start": 9,
+        "end": 12,
+        "theme": "signs",
+        "title": "الخلق ودلائل القدرة"
+      },
+      {
+        "start": 13,
+        "end": 18,
+        "theme": "stories",
+        "title": "عاد وثمود وعاقبة التكذيب"
+      },
+      {
+        "start": 19,
+        "end": 29,
+        "theme": "judgment",
+        "title": "جزاء أعداء الله يوم القيامة"
+      },
+      {
+        "start": 30,
+        "end": 32,
+        "theme": "believers",
+        "title": "بشارة المستقيمين"
+      },
+      {
+        "start": 33,
+        "end": 36,
+        "theme": "believers",
+        "title": "الدعوة بالحكمة ودفع السيئة"
+      },
+      {
+        "start": 37,
+        "end": 39,
+        "theme": "signs",
+        "title": "آيات الله في الكون"
+      },
+      {
+        "start": 40,
+        "end": 44,
+        "theme": "revelation",
+        "title": "القرآن هدى وشفاء"
+      },
+      {
+        "start": 45,
+        "end": 46,
+        "theme": "stories",
+        "title": "موسى والكتاب واختلاف الناس"
+      },
+      {
+        "start": 47,
+        "end": 48,
+        "theme": "judgment",
+        "title": "الغيب والساعة بيد الله"
+      },
+      {
+        "start": 49,
+        "end": 52,
+        "theme": "believers",
+        "title": "طبيعة الإنسان في الشدة والرخاء"
+      },
+      {
+        "start": 53,
+        "end": 54,
+        "theme": "signs",
+        "title": "آيات الله في الآفاق والأنفس"
+      }
+    ],
+    "الشورى": [
+      {
+        "start": 1,
+        "end": 6,
+        "theme": "revelation",
+        "title": "الوحي وعظمة الله"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "theme": "revelation",
+        "title": "عربية القرآن وموقف الناس"
+      },
+      {
+        "start": 10,
+        "end": 12,
+        "theme": "signs",
+        "title": "التوكل ونعم الله"
+      },
+      {
+        "start": 13,
+        "end": 14,
+        "theme": "revelation",
+        "title": "وحدة الدين واختلاف الناس"
+      },
+      {
+        "start": 15,
+        "end": 16,
+        "theme": "believers",
+        "title": "الدعوة والعدل والاستقامة"
+      },
+      {
+        "start": 17,
+        "end": 19,
+        "theme": "judgment",
+        "title": "الساعة والجدال فيها"
+      },
+      {
+        "start": 20,
+        "end": 26,
+        "theme": "judgment",
+        "title": "جزاء المؤمنين والكافرين"
+      },
+      {
+        "start": 27,
+        "end": 27,
+        "theme": "signs",
+        "title": "الرزق وطبيعة الناس"
+      },
+      {
+        "start": 28,
+        "end": 36,
+        "theme": "signs",
+        "title": "سنن الله وآيات قدرته"
+      },
+      {
+        "start": 37,
+        "end": 43,
+        "theme": "believers",
+        "title": "صفات المؤمنين والعفو"
+      },
+      {
+        "start": 44,
+        "end": 46,
+        "theme": "punishment",
+        "title": "عاقبة الظالمين"
+      },
+      {
+        "start": 47,
+        "end": 50,
+        "theme": "judgment",
+        "title": "المصير ومشيئة الله"
+      },
+      {
+        "start": 51,
+        "end": 53,
+        "theme": "revelation",
+        "title": "الوحي وطريق الله"
+      }
+    ],
+    "الزخرف": [
+      {
+        "start": 1,
+        "end": 4,
+        "theme": "revelation",
+        "title": "القرآن العربي ومكانته"
+      },
+      {
+        "start": 5,
+        "end": 8,
+        "theme": "punishment",
+        "title": "الإعراض والاستهزاء بالرسل"
+      },
+      {
+        "start": 9,
+        "end": 14,
+        "theme": "signs",
+        "title": "نعم الله وعظمته"
+      },
+      {
+        "start": 15,
+        "end": 25,
+        "theme": "revelation",
+        "title": "التقليد والشرك والرد عليهما"
+      },
+      {
+        "start": 26,
+        "end": 28,
+        "theme": "stories",
+        "title": "إبراهيم والبراءة من الشرك"
+      },
+      {
+        "start": 29,
+        "end": 35,
+        "theme": "revelation",
+        "title": "الحق ومقياس الكرامة"
+      },
+      {
+        "start": 36,
+        "end": 42,
+        "theme": "punishment",
+        "title": "الإعراض وقرين السوء"
+      },
+      {
+        "start": 43,
+        "end": 45,
+        "theme": "believers",
+        "title": "التمسك بالوحي"
+      },
+      {
+        "start": 46,
+        "end": 56,
+        "theme": "stories",
+        "title": "موسى وفرعون وعاقبته"
+      },
+      {
+        "start": 57,
+        "end": 66,
+        "theme": "stories",
+        "title": "عيسى والساعة"
+      },
+      {
+        "start": 67,
+        "end": 73,
+        "theme": "believers",
+        "title": "نعيم المتقين"
+      },
+      {
+        "start": 74,
+        "end": 80,
+        "theme": "punishment",
+        "title": "عذاب أهل النار"
+      },
+      {
+        "start": 81,
+        "end": 89,
+        "theme": "signs",
+        "title": "التوحيد وتنزيه الله"
+      }
+    ],
+    "الدخان": [
+      {
+        "start": 1,
+        "end": 6,
+        "theme": "revelation",
+        "title": "نزول القرآن المبارك"
+      },
+      {
+        "start": 7,
+        "end": 8,
+        "theme": "signs",
+        "title": "الخلق والرزق والإحياء"
+      },
+      {
+        "start": 9,
+        "end": 16,
+        "theme": "punishment",
+        "title": "موقف المشركين ووعيدهم"
+      },
+      {
+        "start": 17,
+        "end": 33,
+        "theme": "stories",
+        "title": "فرعون وبنو إسرائيل"
+      },
+      {
+        "start": 34,
+        "end": 39,
+        "theme": "judgment",
+        "title": "الخلق والبعث حق"
+      },
+      {
+        "start": 40,
+        "end": 50,
+        "theme": "punishment",
+        "title": "جزاء المكذبين"
+      },
+      {
+        "start": 51,
+        "end": 59,
+        "theme": "believers",
+        "title": "نعيم المتقين"
+      }
+    ],
+    "الجاثية": [
+      {
+        "start": 1,
+        "end": 6,
+        "theme": "signs",
+        "title": "آيات التوحيد والقدرة"
+      },
+      {
+        "start": 7,
+        "end": 11,
+        "theme": "punishment",
+        "title": "وعيد المكذبين"
+      },
+      {
+        "start": 12,
+        "end": 13,
+        "theme": "signs",
+        "title": "تسخير البحر والكون"
+      },
+      {
+        "start": 14,
+        "end": 15,
+        "theme": "believers",
+        "title": "العفو والعمل الصالح"
+      },
+      {
+        "start": 16,
+        "end": 22,
+        "theme": "stories",
+        "title": "بنو إسرائيل والاختلاف في الدين"
+      },
+      {
+        "start": 23,
+        "end": 29,
+        "theme": "judgment",
+        "title": "اتباع الهوى والحساب"
+      },
+      {
+        "start": 30,
+        "end": 30,
+        "theme": "believers",
+        "title": "جزاء المؤمنين"
+      },
+      {
+        "start": 31,
+        "end": 35,
+        "theme": "punishment",
+        "title": "جزاء المستكبرين"
+      },
+      {
+        "start": 36,
+        "end": 37,
+        "theme": "signs",
+        "title": "الحمد والعظمة لله"
+      }
+    ],
+    "الأحقاف": [
+      {
+        "start": 1,
+        "end": 6,
+        "theme": "signs",
+        "title": "الخلق وحقيقة المعبودات"
+      },
+      {
+        "start": 7,
+        "end": 12,
+        "theme": "revelation",
+        "title": "موقف المكذبين من القرآن"
+      },
+      {
+        "start": 13,
+        "end": 14,
+        "theme": "believers",
+        "title": "جزاء المستقيمين"
+      },
+      {
+        "start": 15,
+        "end": 16,
+        "theme": "rulings",
+        "title": "الوصية بالوالدين"
+      },
+      {
+        "start": 17,
+        "end": 19,
+        "theme": "judgment",
+        "title": "عاقبة العاق والمنكر للبعث"
+      },
+      {
+        "start": 20,
+        "end": 20,
+        "theme": "judgment",
+        "title": "جزاء المستكبرين"
+      },
+      {
+        "start": 21,
+        "end": 28,
+        "theme": "stories",
+        "title": "هود وعاد"
+      },
+      {
+        "start": 29,
+        "end": 32,
+        "theme": "revelation",
+        "title": "استماع الجن للقرآن وإيمانهم"
+      },
+      {
+        "start": 33,
+        "end": 35,
+        "theme": "judgment",
+        "title": "القدرة على البعث والصبر"
+      }
+    ],
+    "الذاريات": [
+      {
+        "start": 1,
+        "end": 14,
+        "theme": "judgment",
+        "title": "البعث وعاقبة المكذبين"
+      },
+      {
+        "start": 15,
+        "end": 19,
+        "theme": "believers",
+        "title": "صفات المتقين وجزاؤهم"
+      },
+      {
+        "start": 20,
+        "end": 23,
+        "theme": "signs",
+        "title": "آيات الله والرزق المقدر"
+      },
+      {
+        "start": 24,
+        "end": 37,
+        "theme": "stories",
+        "title": "إبراهيم والملائكة وقوم لوط"
+      },
+      {
+        "start": 38,
+        "end": 46,
+        "theme": "stories",
+        "title": "موسى وعاد وثمود وقوم نوح"
+      },
+      {
+        "start": 47,
+        "end": 51,
+        "theme": "signs",
+        "title": "بناء السماء ووحدانية الله"
+      },
+      {
+        "start": 52,
+        "end": 55,
+        "theme": "revelation",
+        "title": "موقف المكذبين والتذكير"
+      },
+      {
+        "start": 56,
+        "end": 58,
+        "theme": "believers",
+        "title": "غاية الخلق والرزق"
+      },
+      {
+        "start": 59,
+        "end": 60,
+        "theme": "punishment",
+        "title": "عاقبة الظالمين"
+      }
+    ],
+    "الغاشية": [
+      {
+        "start": 1,
+        "end": 7,
+        "theme": "punishment",
+        "title": "أهوال القيامة على الكافرين"
+      },
+      {
+        "start": 8,
+        "end": 16,
+        "theme": "believers",
+        "title": "نعيم المؤمنين في الجنة"
+      },
+      {
+        "start": 17,
+        "end": 20,
+        "theme": "signs",
+        "title": "التفكر في خلق الله"
+      },
+      {
+        "start": 21,
+        "end": 26,
+        "theme": "revelation",
+        "title": "التذكير والرجوع إلى الله"
+      }
+    ],
+    "الكهف": [
+      {
+        "start": 1,
+        "end": 5,
+        "theme": "revelation",
+        "title": "القرآن والإنذار والبشارة"
+      },
+      {
+        "start": 6,
+        "end": 8,
+        "theme": "believers",
+        "title": "الدنيا دار ابتلاء"
+      },
+      {
+        "start": 9,
+        "end": 27,
+        "theme": "stories",
+        "title": "أصحاب الكهف"
+      },
+      {
+        "start": 28,
+        "end": 28,
+        "theme": "believers",
+        "title": "مجالسة الصالحين"
+      },
+      {
+        "start": 29,
+        "end": 29,
+        "theme": "punishment",
+        "title": "عاقبة الظالمين"
+      },
+      {
+        "start": 30,
+        "end": 31,
+        "theme": "believers",
+        "title": "جزاء المؤمنين"
+      },
+      {
+        "start": 32,
+        "end": 44,
+        "theme": "stories",
+        "title": "مثل صاحب الجنتين"
+      },
+      {
+        "start": 45,
+        "end": 46,
+        "theme": "signs",
+        "title": "مثل الدنيا والعمل الصالح"
+      },
+      {
+        "start": 47,
+        "end": 49,
+        "theme": "judgment",
+        "title": "عرض الأعمال والحساب"
+      },
+      {
+        "start": 50,
+        "end": 50,
+        "theme": "stories",
+        "title": "إبليس وعداوته لآدم"
+      },
+      {
+        "start": 51,
+        "end": 53,
+        "theme": "judgment",
+        "title": "بطلان الشرك ومصير المشركين"
+      },
+      {
+        "start": 54,
+        "end": 59,
+        "theme": "revelation",
+        "title": "القرآن والرسل والإمهال"
+      },
+      {
+        "start": 60,
+        "end": 82,
+        "theme": "stories",
+        "title": "موسى والخضر"
+      },
+      {
+        "start": 83,
+        "end": 99,
+        "theme": "stories",
+        "title": "ذو القرنين ويأجوج ومأجوج"
+      },
+      {
+        "start": 100,
+        "end": 106,
+        "theme": "punishment",
+        "title": "جزاء الكافرين يوم القيامة"
+      },
+      {
+        "start": 107,
+        "end": 108,
+        "theme": "believers",
+        "title": "جزاء المؤمنين"
+      },
+      {
+        "start": 109,
+        "end": 110,
+        "theme": "signs",
+        "title": "علم الله ووحدانيته"
+      }
+    ],
+    "النحل": [
+      {
+        "start": 1,
+        "end": 23,
+        "theme": "signs",
+        "title": "آيات الخلق والقدرة والنعم"
+      },
+      {
+        "start": 24,
+        "end": 29,
+        "theme": "punishment",
+        "title": "جزاء المستكبرين"
+      },
+      {
+        "start": 30,
+        "end": 32,
+        "theme": "believers",
+        "title": "جزاء المتقين"
+      },
+      {
+        "start": 33,
+        "end": 34,
+        "theme": "punishment",
+        "title": "عاقبة المكذبين"
+      },
+      {
+        "start": 35,
+        "end": 40,
+        "theme": "revelation",
+        "title": "الشرك والبعث والرسالة"
+      },
+      {
+        "start": 41,
+        "end": 42,
+        "theme": "believers",
+        "title": "جزاء المهاجرين الصابرين"
+      },
+      {
+        "start": 43,
+        "end": 44,
+        "theme": "revelation",
+        "title": "الرسل والبيان"
+      },
+      {
+        "start": 45,
+        "end": 48,
+        "theme": "punishment",
+        "title": "مكر المكذبين"
+      },
+      {
+        "start": 49,
+        "end": 50,
+        "theme": "signs",
+        "title": "خضوع المخلوقات لله"
+      },
+      {
+        "start": 51,
+        "end": 64,
+        "theme": "revelation",
+        "title": "التوحيد والرد على الشرك"
+      },
+      {
+        "start": 65,
+        "end": 76,
+        "theme": "signs",
+        "title": "نعم الله وآيات قدرته"
+      },
+      {
+        "start": 77,
+        "end": 83,
+        "theme": "signs",
+        "title": "علم الله والبعث والنعم"
+      },
+      {
+        "start": 84,
+        "end": 89,
+        "theme": "judgment",
+        "title": "مشاهد القيامة والشهادة"
+      },
+      {
+        "start": 90,
+        "end": 96,
+        "theme": "rulings",
+        "title": "العدل والوفاء والإنفاق"
+      },
+      {
+        "start": 97,
+        "end": 97,
+        "theme": "believers",
+        "title": "الحياة الطيبة للمؤمن"
+      },
+      {
+        "start": 98,
+        "end": 105,
+        "theme": "revelation",
+        "title": "آداب التلاوة ومهمة القرآن"
+      },
+      {
+        "start": 106,
+        "end": 109,
+        "theme": "judgment",
+        "title": "جزاء المرتدين"
+      },
+      {
+        "start": 110,
+        "end": 111,
+        "theme": "believers",
+        "title": "جزاء المهاجرين"
+      },
+      {
+        "start": 112,
+        "end": 113,
+        "theme": "stories",
+        "title": "مثل القرية وكفر النعمة"
+      },
+      {
+        "start": 114,
+        "end": 119,
+        "theme": "rulings",
+        "title": "الحلال والحرام والتوبة"
+      },
+      {
+        "start": 120,
+        "end": 123,
+        "theme": "stories",
+        "title": "إبراهيم وملة التوحيد"
+      },
+      {
+        "start": 124,
+        "end": 124,
+        "theme": "stories",
+        "title": "السبت والعقوبة"
+      },
+      {
+        "start": 125,
+        "end": 128,
+        "theme": "believers",
+        "title": "الدعوة بالحكمة والصبر"
+      }
+    ],
+    "نوح": [
+      {
+        "start": 1,
+        "end": 4,
+        "theme": "stories",
+        "title": "نوح ومهمته في الدعوة"
+      },
+      {
+        "start": 5,
+        "end": 28,
+        "theme": "stories",
+        "title": "شكوى نوح ودعاؤه على قومه"
+      }
+    ],
+    "ابراهيم": [
+      {
+        "start": 1,
+        "end": 3,
+        "theme": "revelation",
+        "title": "القرآن هدى وإنذار"
+      },
+      {
+        "start": 4,
+        "end": 4,
+        "theme": "revelation",
+        "title": "لسان الرسل ومهمتهم"
+      },
+      {
+        "start": 5,
+        "end": 8,
+        "theme": "stories",
+        "title": "موسى وقومه"
+      },
+      {
+        "start": 9,
+        "end": 17,
+        "theme": "stories",
+        "title": "الأمم المكذبة ورسلها"
+      },
+      {
+        "start": 18,
+        "end": 18,
+        "theme": "judgment",
+        "title": "مثل أعمال الكافرين"
+      },
+      {
+        "start": 19,
+        "end": 20,
+        "theme": "signs",
+        "title": "خلق السماوات والأرض"
+      },
+      {
+        "start": 21,
+        "end": 21,
+        "theme": "judgment",
+        "title": "حوار أهل النار"
+      },
+      {
+        "start": 22,
+        "end": 22,
+        "theme": "punishment",
+        "title": "تبرؤ الشيطان من أتباعه"
+      },
+      {
+        "start": 23,
+        "end": 23,
+        "theme": "believers",
+        "title": "فوز المؤمنين بالجنة"
+      },
+      {
+        "start": 24,
+        "end": 27,
+        "theme": "signs",
+        "title": "مثل الكلمة الطيبة والخبيثة"
+      },
+      {
+        "start": 28,
+        "end": 30,
+        "theme": "punishment",
+        "title": "كفر النعمة ومآله"
+      },
+      {
+        "start": 31,
+        "end": 31,
+        "theme": "believers",
+        "title": "إقامة الصلاة والإنفاق"
+      },
+      {
+        "start": 32,
+        "end": 34,
+        "theme": "signs",
+        "title": "نعم الله وآيات قدرته"
+      },
+      {
+        "start": 35,
+        "end": 41,
+        "theme": "stories",
+        "title": "إبراهيم ودعاؤه عند البيت"
+      },
+      {
+        "start": 42,
+        "end": 52,
+        "theme": "judgment",
+        "title": "مشاهد القيامة ووعيد الظالمين"
+      }
+    ],
+    "الأنبياء": [
+      {
+        "start": 1,
+        "end": 10,
+        "theme": "judgment",
+        "title": "الحساب وموقف المكذبين"
+      },
+      {
+        "start": 11,
+        "end": 15,
+        "theme": "stories",
+        "title": "هلاك الأمم السابقة"
+      },
+      {
+        "start": 16,
+        "end": 20,
+        "theme": "signs",
+        "title": "حكمة الخلق وتسبيح الملائكة"
+      },
+      {
+        "start": 21,
+        "end": 33,
+        "theme": "signs",
+        "title": "دلائل التوحيد والقدرة"
+      },
+      {
+        "start": 34,
+        "end": 47,
+        "theme": "judgment",
+        "title": "الموت والحساب ومواقف المشركين"
+      },
+      {
+        "start": 48,
+        "end": 50,
+        "theme": "stories",
+        "title": "موسى وهارون والفرقان"
+      },
+      {
+        "start": 51,
+        "end": 73,
+        "theme": "stories",
+        "title": "إبراهيم وهبة إسحاق ويعقوب"
+      },
+      {
+        "start": 74,
+        "end": 75,
+        "theme": "stories",
+        "title": "لوط والنجاة"
+      },
+      {
+        "start": 76,
+        "end": 77,
+        "theme": "stories",
+        "title": "نوح واستجابة الدعاء"
+      },
+      {
+        "start": 78,
+        "end": 82,
+        "theme": "stories",
+        "title": "داود وسليمان"
+      },
+      {
+        "start": 83,
+        "end": 84,
+        "theme": "stories",
+        "title": "أيوب وصبره"
+      },
+      {
+        "start": 85,
+        "end": 86,
+        "theme": "stories",
+        "title": "إسماعيل وإدريس وذو الكفل"
+      },
+      {
+        "start": 87,
+        "end": 88,
+        "theme": "stories",
+        "title": "يونس واستجابة الله له"
+      },
+      {
+        "start": 89,
+        "end": 90,
+        "theme": "stories",
+        "title": "زكريا والبشارة بيحيى"
+      },
+      {
+        "start": 91,
+        "end": 91,
+        "theme": "stories",
+        "title": "مريم وابنها آية للعالمين"
+      },
+      {
+        "start": 92,
+        "end": 95,
+        "theme": "believers",
+        "title": "وحدة دعوة الأنبياء والجزاء"
+      },
+      {
+        "start": 96,
+        "end": 100,
+        "theme": "judgment",
+        "title": "يأجوج ومأجوج ومصير المشركين"
+      },
+      {
+        "start": 101,
+        "end": 103,
+        "theme": "believers",
+        "title": "نجاة المؤمنين من الفزع"
+      },
+      {
+        "start": 104,
+        "end": 106,
+        "theme": "signs",
+        "title": "طي السماء وآيات الله"
+      },
+      {
+        "start": 107,
+        "end": 112,
+        "theme": "revelation",
+        "title": "رسالة النبي رحمة للعالمين"
+      }
+    ],
+    "المؤمنون": [
+      {
+        "start": 1,
+        "end": 11,
+        "theme": "believers",
+        "title": "صفات المؤمنين وجزاؤهم"
+      },
+      {
+        "start": 12,
+        "end": 22,
+        "theme": "signs",
+        "title": "خلق الإنسان وآيات النعم"
+      },
+      {
+        "start": 23,
+        "end": 30,
+        "theme": "stories",
+        "title": "نوح والطوفان"
+      },
+      {
+        "start": 31,
+        "end": 44,
+        "theme": "stories",
+        "title": "هود والأمم من بعده"
+      },
+      {
+        "start": 45,
+        "end": 50,
+        "theme": "stories",
+        "title": "موسى وهارون وعيسى"
+      },
+      {
+        "start": 51,
+        "end": 52,
+        "theme": "believers",
+        "title": "وحدة دعوة الرسل"
+      },
+      {
+        "start": 53,
+        "end": 56,
+        "theme": "judgment",
+        "title": "اختلاف الناس والابتلاء"
+      },
+      {
+        "start": 57,
+        "end": 62,
+        "theme": "believers",
+        "title": "صفات أهل الإيمان"
+      },
+      {
+        "start": 63,
+        "end": 77,
+        "theme": "punishment",
+        "title": "صفات المكذبين ووعيدهم"
+      },
+      {
+        "start": 78,
+        "end": 80,
+        "theme": "signs",
+        "title": "النعم ودلائل القدرة"
+      },
+      {
+        "start": 81,
+        "end": 92,
+        "theme": "revelation",
+        "title": "الرد على إنكار البعث"
+      },
+      {
+        "start": 93,
+        "end": 98,
+        "theme": "believers",
+        "title": "دعاء النبي والاستعاذة"
+      },
+      {
+        "start": 99,
+        "end": 118,
+        "theme": "judgment",
+        "title": "الموت والحساب ومصير الفريقين"
+      }
+    ],
+    "السجدة": [
+      {
+        "start": 1,
+        "end": 2,
+        "theme": "revelation",
+        "title": "الكتاب من عند الله"
+      },
+      {
+        "start": 3,
+        "end": 3,
+        "theme": "revelation",
+        "title": "الرد على دعوى الافتراء"
+      },
+      {
+        "start": 4,
+        "end": 9,
+        "theme": "signs",
+        "title": "الخلق والتدبير والوحدانية"
+      },
+      {
+        "start": 10,
+        "end": 14,
+        "theme": "judgment",
+        "title": "إنكار البعث ومشهد القيامة"
+      },
+      {
+        "start": 15,
+        "end": 19,
+        "theme": "believers",
+        "title": "سجود المؤمنين وجزاؤهم"
+      },
+      {
+        "start": 20,
+        "end": 22,
+        "theme": "punishment",
+        "title": "جزاء الكافرين والإعراض"
+      },
+      {
+        "start": 23,
+        "end": 25,
+        "theme": "stories",
+        "title": "موسى والكتاب والاقتداء به"
+      },
+      {
+        "start": 26,
+        "end": 27,
+        "theme": "signs",
+        "title": "القدرة والإحياء بالمطر"
+      },
+      {
+        "start": 28,
+        "end": 30,
+        "theme": "judgment",
+        "title": "البعث والفصل بين الناس"
+      }
+    ],
+    "الطور": [
+      {
+        "start": 1,
+        "end": 16,
+        "theme": "punishment",
+        "title": "القيامة وعذاب المكذبين"
+      },
+      {
+        "start": 17,
+        "end": 28,
+        "theme": "believers",
+        "title": "نعيم المتقين في الجنة"
+      },
+      {
+        "start": 29,
+        "end": 47,
+        "theme": "revelation",
+        "title": "الرد على المشركين ووعيدهم"
+      },
+      {
+        "start": 48,
+        "end": 49,
+        "theme": "believers",
+        "title": "الصبر والتسبيح"
+      }
+    ],
+    "الملك": [
+      {
+        "start": 1,
+        "end": 5,
+        "theme": "signs",
+        "title": "ملك الله وإتقان الخلق"
+      },
+      {
+        "start": 6,
+        "end": 11,
+        "theme": "punishment",
+        "title": "عاقبة الكافرين واعترافهم"
+      },
+      {
+        "start": 12,
+        "end": 12,
+        "theme": "believers",
+        "title": "جزاء من يخشى ربه"
+      },
+      {
+        "start": 13,
+        "end": 15,
+        "theme": "signs",
+        "title": "علم الله ونعم الأرض"
+      },
+      {
+        "start": 16,
+        "end": 18,
+        "theme": "punishment",
+        "title": "التحذير من العذاب"
+      },
+      {
+        "start": 19,
+        "end": 22,
+        "theme": "signs",
+        "title": "الطيور والهداية والرزق"
+      },
+      {
+        "start": 23,
+        "end": 27,
+        "theme": "judgment",
+        "title": "الخلق والحشر ومصير الكافرين"
+      },
+      {
+        "start": 28,
+        "end": 30,
+        "theme": "believers",
+        "title": "النجاة والماء بيد الله"
+      }
+    ],
+    "الحاقة": [
+      {
+        "start": 1,
+        "end": 3,
+        "theme": "judgment",
+        "title": "القيامة وتهويلها"
+      },
+      {
+        "start": 4,
+        "end": 12,
+        "theme": "stories",
+        "title": "هلاك الأمم المكذبة"
+      },
+      {
+        "start": 13,
+        "end": 18,
+        "theme": "judgment",
+        "title": "أهوال يوم القيامة"
+      },
+      {
+        "start": 19,
+        "end": 24,
+        "theme": "believers",
+        "title": "كتاب اليمين ونعيمه"
+      },
+      {
+        "start": 25,
+        "end": 37,
+        "theme": "punishment",
+        "title": "كتاب الشمال وعذابه"
+      },
+      {
+        "start": 38,
+        "end": 52,
+        "theme": "revelation",
+        "title": "حقيقة القرآن ومصدره"
+      }
+    ],
+    "المعارج": [
+      {
+        "start": 1,
+        "end": 18,
+        "theme": "judgment",
+        "title": "أهوال القيامة"
+      },
+      {
+        "start": 19,
+        "end": 21,
+        "theme": "signs",
+        "title": "طبيعة الإنسان"
+      },
+      {
+        "start": 22,
+        "end": 35,
+        "theme": "believers",
+        "title": "صفات المؤمنين وجزاؤهم"
+      },
+      {
+        "start": 36,
+        "end": 44,
+        "theme": "punishment",
+        "title": "حال الكافرين ومصيرهم"
+      }
+    ],
+    "النبإ": [
+      {
+        "start": 1,
+        "end": 5,
+        "theme": "judgment",
+        "title": "النبأ العظيم والبعث"
+      },
+      {
+        "start": 6,
+        "end": 16,
+        "theme": "signs",
+        "title": "آيات الله في الكون"
+      },
+      {
+        "start": 17,
+        "end": 30,
+        "theme": "judgment",
+        "title": "القيامة وجزاء الطاغين"
+      },
+      {
+        "start": 31,
+        "end": 36,
+        "theme": "believers",
+        "title": "جزاء المتقين"
+      },
+      {
+        "start": 37,
+        "end": 40,
+        "theme": "judgment",
+        "title": "مشهد القيامة والإنذار"
+      }
+    ],
+    "النازعات": [
+      {
+        "start": 1,
+        "end": 14,
+        "theme": "judgment",
+        "title": "القيامة وأهوالها وأحوال المشركين"
+      },
+      {
+        "start": 15,
+        "end": 26,
+        "theme": "stories",
+        "title": "موسى وفرعون وعاقبة الطغيان"
+      },
+      {
+        "start": 27,
+        "end": 33,
+        "theme": "signs",
+        "title": "مظاهر قدرة الله في الخلق"
+      },
+      {
+        "start": 34,
+        "end": 39,
+        "theme": "judgment",
+        "title": "القيامة ومصير الكافرين"
+      },
+      {
+        "start": 40,
+        "end": 41,
+        "theme": "believers",
+        "title": "مصير المتقين"
+      },
+      {
+        "start": 42,
+        "end": 46,
+        "theme": "judgment",
+        "title": "خفاء موعد الساعة وعلمها عند الله"
+      }
+    ],
+    "الإنفطار": [
+      {
+        "start": 1,
+        "end": 5,
+        "theme": "judgment",
+        "title": "أهوال يوم القيامة"
+      },
+      {
+        "start": 6,
+        "end": 12,
+        "theme": "signs",
+        "title": "تذكير الإنسان بربه الكريم"
+      },
+      {
+        "start": 13,
+        "end": 13,
+        "theme": "believers",
+        "title": "نعيم الأبرار"
+      },
+      {
+        "start": 14,
+        "end": 19,
+        "theme": "judgment",
+        "title": "جزاء الفجار وهول القيامة"
+      }
+    ],
+    "الإنشقاق": [
+      {
+        "start": 1,
+        "end": 6,
+        "theme": "judgment",
+        "title": "أهوال يوم القيامة"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "theme": "believers",
+        "title": "جزاء أصحاب اليمين"
+      },
+      {
+        "start": 10,
+        "end": 15,
+        "theme": "punishment",
+        "title": "جزاء أصحاب الشمال"
+      },
+      {
+        "start": 16,
+        "end": 24,
+        "theme": "judgment",
+        "title": "وقوع القيامة ومصير الكافرين"
+      },
+      {
+        "start": 25,
+        "end": 25,
+        "theme": "believers",
+        "title": "جزاء المؤمنين"
+      }
+    ],
+    "الروم": [
+      {
+        "start": 1,
+        "end": 7,
+        "theme": "signs",
+        "title": "بشارة غلبة الروم وعاقبتها"
+      },
+      {
+        "start": 8,
+        "end": 8,
+        "theme": "signs",
+        "title": "التفكر في خلق السماوات والأرض"
+      },
+      {
+        "start": 9,
+        "end": 10,
+        "theme": "stories",
+        "title": "عاقبة الأمم المكذبة"
+      },
+      {
+        "start": 11,
+        "end": 16,
+        "theme": "judgment",
+        "title": "البعث وأحوال الناس"
+      },
+      {
+        "start": 17,
+        "end": 27,
+        "theme": "believers",
+        "title": "تسبيح الله وآيات قدرته ونعمته"
+      },
+      {
+        "start": 28,
+        "end": 29,
+        "theme": "signs",
+        "title": "مثل الشرك وإثبات التوحيد"
+      },
+      {
+        "start": 30,
+        "end": 32,
+        "theme": "revelation",
+        "title": "دين الفطرة والنهي عن التفرق"
+      },
+      {
+        "start": 33,
+        "end": 37,
+        "theme": "signs",
+        "title": "طبيعة الإنسان في السراء والضراء"
+      },
+      {
+        "start": 38,
+        "end": 39,
+        "theme": "believers",
+        "title": "حقوق ذوي القربى والإنفاق"
+      },
+      {
+        "start": 40,
+        "end": 42,
+        "theme": "signs",
+        "title": "التوحيد وفساد الناس في البر والبحر"
+      },
+      {
+        "start": 43,
+        "end": 45,
+        "theme": "judgment",
+        "title": "اتباع الدين والاستعداد للقيامة"
+      },
+      {
+        "start": 46,
+        "end": 50,
+        "theme": "signs",
+        "title": "الرياح والمطر وإحياء الأرض"
+      },
+      {
+        "start": 51,
+        "end": 53,
+        "theme": "signs",
+        "title": "حال الكافرين والمؤمنين"
+      },
+      {
+        "start": 54,
+        "end": 54,
+        "theme": "signs",
+        "title": "مراحل خلق الإنسان"
+      },
+      {
+        "start": 55,
+        "end": 57,
+        "theme": "judgment",
+        "title": "أحوال الناس يوم القيامة"
+      },
+      {
+        "start": 58,
+        "end": 59,
+        "theme": "revelation",
+        "title": "أمثال القرآن وموقف المكذبين"
+      },
+      {
+        "start": 60,
+        "end": 60,
+        "theme": "believers",
+        "title": "الصبر والثبات على الحق"
+      }
+    ],
+    "العنكبوت": [
+      {
+        "start": 1,
+        "end": 9,
+        "theme": "believers",
+        "title": "الابتلاء وسنة الله وجزاء المؤمنين"
+      },
+      {
+        "start": 10,
+        "end": 13,
+        "theme": "punishment",
+        "title": "صفات المنافقين والمكذبين"
+      },
+      {
+        "start": 14,
+        "end": 15,
+        "theme": "stories",
+        "title": "نوح والطوفان"
+      },
+      {
+        "start": 16,
+        "end": 25,
+        "theme": "stories",
+        "title": "إبراهيم وقومه ونجاته من النار"
+      },
+      {
+        "start": 26,
+        "end": 35,
+        "theme": "stories",
+        "title": "إبراهيم ولوط وأهل القرى"
+      },
+      {
+        "start": 36,
+        "end": 39,
+        "theme": "stories",
+        "title": "شعيب وهود وصالح وموسى"
+      },
+      {
+        "start": 40,
+        "end": 40,
+        "theme": "judgment",
+        "title": "عاقبة الأمم المكذبة"
+      },
+      {
+        "start": 41,
+        "end": 44,
+        "theme": "signs",
+        "title": "مثل اتخاذ الأولياء من دون الله"
+      },
+      {
+        "start": 45,
+        "end": 45,
+        "theme": "believers",
+        "title": "تلاوة القرآن وإقامة الصلاة"
+      },
+      {
+        "start": 46,
+        "end": 55,
+        "theme": "revelation",
+        "title": "الحوار مع أهل الكتاب والرد على الشبهات"
+      },
+      {
+        "start": 56,
+        "end": 60,
+        "theme": "believers",
+        "title": "الهجرة والصبر والتوكل"
+      },
+      {
+        "start": 61,
+        "end": 63,
+        "theme": "signs",
+        "title": "اعتراف المشركين بقدرة الله ورزقه"
+      },
+      {
+        "start": 64,
+        "end": 67,
+        "theme": "judgment",
+        "title": "حقيقة الدنيا وموقف الكافرين"
+      },
+      {
+        "start": 68,
+        "end": 68,
+        "theme": "punishment",
+        "title": "عقاب المفترين على الله"
+      },
+      {
+        "start": 69,
+        "end": 69,
+        "theme": "believers",
+        "title": "جزاء المجاهدين والمحسنين"
+      }
+    ],
+    "المطففين": [
+      {
+        "start": 1,
+        "end": 6,
+        "theme": "punishment",
+        "title": "وعيد المطففين بيوم القيامة"
+      },
+      {
+        "start": 7,
+        "end": 17,
+        "theme": "punishment",
+        "title": "الفجار وجزاؤهم"
+      },
+      {
+        "start": 18,
+        "end": 28,
+        "theme": "believers",
+        "title": "الأبرار ونعيمهم"
+      },
+      {
+        "start": 29,
+        "end": 36,
+        "theme": "judgment",
+        "title": "سخرية المجرمين وعاقبتهم"
+      }
+    ],
+    "البقرة": [
+      {
+        "start": 1,
+        "end": 5,
+        "theme": "believers",
+        "title": "القرآن وصفات المتقين"
+      },
+      {
+        "start": 6,
+        "end": 20,
+        "theme": "punishment",
+        "title": "صفات الكافرين والمنافقين"
+      },
+      {
+        "start": 21,
+        "end": 29,
+        "theme": "signs",
+        "title": "عبادة الله وتحدي القرآن وآيات الخلق"
+      },
+      {
+        "start": 30,
+        "end": 39,
+        "theme": "stories",
+        "title": "آدم والخلافة في الأرض"
+      },
+      {
+        "start": 40,
+        "end": 48,
+        "theme": "revelation",
+        "title": "ميثاق بني إسرائيل والتذكير بالآخرة"
+      },
+      {
+        "start": 49,
+        "end": 59,
+        "theme": "stories",
+        "title": "نجاة بني إسرائيل ونعم الله عليهم"
+      },
+      {
+        "start": 60,
+        "end": 74,
+        "theme": "stories",
+        "title": "الماء والمن والسلوى وقصة البقرة"
+      },
+      {
+        "start": 75,
+        "end": 103,
+        "theme": "punishment",
+        "title": "تحريف الحق والجدل والسحر"
+      },
+      {
+        "start": 104,
+        "end": 123,
+        "theme": "revelation",
+        "title": "آداب الإيمان ومواقف أهل الكتاب"
+      },
+      {
+        "start": 124,
+        "end": 141,
+        "theme": "stories",
+        "title": "إبراهيم وبناء البيت ودعاؤه"
+      },
+      {
+        "start": 142,
+        "end": 152,
+        "theme": "believers",
+        "title": "تحويل القبلة وذكر الله"
+      },
+      {
+        "start": 153,
+        "end": 163,
+        "theme": "believers",
+        "title": "الصبر والصلاة والتوحيد"
+      },
+      {
+        "start": 164,
+        "end": 167,
+        "theme": "signs",
+        "title": "آيات الله في الكون والتحذير من الشرك"
+      },
+      {
+        "start": 168,
+        "end": 177,
+        "theme": "believers",
+        "title": "الحلال والبر والإنفاق"
+      },
+      {
+        "start": 178,
+        "end": 203,
+        "theme": "believers",
+        "title": "أحكام القصاص والوصية والصيام والحج"
+      },
+      {
+        "start": 204,
+        "end": 214,
+        "theme": "judgment",
+        "title": "المفسدون والابتلاء والجهاد"
+      },
+      {
+        "start": 215,
+        "end": 242,
+        "theme": "believers",
+        "title": "الإنفاق والأسرة والعدة والطلاق والرضاع"
+      },
+      {
+        "start": 243,
+        "end": 253,
+        "theme": "stories",
+        "title": "طالوت وجالوت وتتابع الرسل"
+      },
+      {
+        "start": 254,
+        "end": 257,
+        "theme": "believers",
+        "title": "الإنفاق وآية الكرسي وولاية الله"
+      },
+      {
+        "start": 258,
+        "end": 260,
+        "theme": "signs",
+        "title": "إبراهيم وإحياء الموتى"
+      },
+      {
+        "start": 261,
+        "end": 274,
+        "theme": "believers",
+        "title": "فضل الصدقة وآداب الإنفاق"
+      },
+      {
+        "start": 275,
+        "end": 281,
+        "theme": "punishment",
+        "title": "تحريم الربا والإنذار بيوم القيامة"
+      },
+      {
+        "start": 282,
+        "end": 283,
+        "theme": "believers",
+        "title": "توثيق الديون والشهادة"
+      },
+      {
+        "start": 284,
+        "end": 286,
+        "theme": "believers",
+        "title": "الإيمان والدعاء وخاتمة السورة"
+      }
+    ],
+    "الأنفال": [
+      {
+        "start": 1,
+        "end": 1,
+        "theme": "believers",
+        "title": "حكم الأنفال"
+      },
+      {
+        "start": 2,
+        "end": 4,
+        "theme": "believers",
+        "title": "صفات المؤمنين"
+      },
+      {
+        "start": 5,
+        "end": 14,
+        "theme": "stories",
+        "title": "غزوة بدر ونصر الله"
+      },
+      {
+        "start": 15,
+        "end": 16,
+        "theme": "believers",
+        "title": "الثبات عند لقاء العدو"
+      },
+      {
+        "start": 17,
+        "end": 19,
+        "theme": "stories",
+        "title": "النصر من عند الله في بدر"
+      },
+      {
+        "start": 20,
+        "end": 29,
+        "theme": "believers",
+        "title": "الطاعة والاستجابة والتقوى"
+      },
+      {
+        "start": 30,
+        "end": 35,
+        "theme": "stories",
+        "title": "مكر المشركين وصدهم عن المسجد الحرام"
+      },
+      {
+        "start": 36,
+        "end": 40,
+        "theme": "punishment",
+        "title": "إنفاق المشركين وعاقبة الكفر"
+      },
+      {
+        "start": 41,
+        "end": 41,
+        "theme": "believers",
+        "title": "حكم تقسيم الغنائم"
+      },
+      {
+        "start": 42,
+        "end": 44,
+        "theme": "stories",
+        "title": "تدبير الله والنصر يوم بدر"
+      },
+      {
+        "start": 45,
+        "end": 48,
+        "theme": "believers",
+        "title": "الثبات والذكر والتحذير من الشيطان"
+      },
+      {
+        "start": 49,
+        "end": 54,
+        "theme": "stories",
+        "title": "مواقف المنافقين والمشركين في بدر"
+      },
+      {
+        "start": 55,
+        "end": 59,
+        "theme": "punishment",
+        "title": "نقض العهد والاستعداد للدفاع"
+      },
+      {
+        "start": 60,
+        "end": 66,
+        "theme": "believers",
+        "title": "الإعداد للقتال والسلم"
+      },
+      {
+        "start": 67,
+        "end": 71,
+        "theme": "believers",
+        "title": "أحكام الأسرى والغنائم"
+      },
+      {
+        "start": 72,
+        "end": 75,
+        "theme": "believers",
+        "title": "الهجرة والولاية والتناصر"
+      }
+    ],
+    "آل عمران": [
+      {
+        "start": 1,
+        "end": 9,
+        "theme": "revelation",
+        "title": "القرآن والمحكم والمتشابه"
+      },
+      {
+        "start": 10,
+        "end": 20,
+        "theme": "judgment",
+        "title": "عاقبة الكافرين ودعوة التوحيد"
+      },
+      {
+        "start": 21,
+        "end": 32,
+        "theme": "believers",
+        "title": "الطاعة والولاء ومحبة الله"
+      },
+      {
+        "start": 33,
+        "end": 63,
+        "theme": "stories",
+        "title": "آل عمران ومريم وعيسى"
+      },
+      {
+        "start": 64,
+        "end": 80,
+        "theme": "revelation",
+        "title": "دعوة أهل الكتاب إلى التوحيد"
+      },
+      {
+        "start": 81,
+        "end": 101,
+        "theme": "revelation",
+        "title": "ميثاق النبيين والتحذير من الزيغ"
+      },
+      {
+        "start": 102,
+        "end": 109,
+        "theme": "believers",
+        "title": "الاعتصام والوحدة ومآل الفريقين"
+      },
+      {
+        "start": 110,
+        "end": 120,
+        "theme": "believers",
+        "title": "خير الأمة وموقف أهل الكتاب"
+      },
+      {
+        "start": 121,
+        "end": 129,
+        "theme": "stories",
+        "title": "غزوة أحد والتوكل على الله"
+      },
+      {
+        "start": 130,
+        "end": 143,
+        "theme": "believers",
+        "title": "التقوى والصبر ودروس أحد"
+      },
+      {
+        "start": 144,
+        "end": 148,
+        "theme": "stories",
+        "title": "ثبات الأنبياء وأتباعهم"
+      },
+      {
+        "start": 149,
+        "end": 155,
+        "theme": "stories",
+        "title": "أحد وأسباب التعثر والعفو"
+      },
+      {
+        "start": 156,
+        "end": 175,
+        "theme": "believers",
+        "title": "الشهادة في سبيل الله والثبات"
+      },
+      {
+        "start": 176,
+        "end": 180,
+        "theme": "judgment",
+        "title": "الإمهال للكافرين والتحذير من البخل"
+      },
+      {
+        "start": 181,
+        "end": 189,
+        "theme": "judgment",
+        "title": "الابتلاء والجزاء وآيات الكون"
+      },
+      {
+        "start": 190,
+        "end": 195,
+        "theme": "signs",
+        "title": "التفكر في خلق السماوات والأرض"
+      },
+      {
+        "start": 196,
+        "end": 200,
+        "theme": "believers",
+        "title": "الصبر والمرابطة والتقوى"
+      }
+    ],
+    "الأحزاب": [
+      {
+        "start": 1,
+        "end": 3,
+        "theme": "believers",
+        "title": "توجيهات للنبي والتوكل على الله"
+      },
+      {
+        "start": 4,
+        "end": 8,
+        "theme": "believers",
+        "title": "إبطال الظهار والتبني وميثاق النبيين"
+      },
+      {
+        "start": 9,
+        "end": 27,
+        "theme": "stories",
+        "title": "غزوة الأحزاب ودروسها"
+      },
+      {
+        "start": 28,
+        "end": 34,
+        "theme": "believers",
+        "title": "توجيه زوجات النبي وآداب بيت النبوة"
+      },
+      {
+        "start": 35,
+        "end": 35,
+        "theme": "believers",
+        "title": "صفات المؤمنين والمؤمنات"
+      },
+      {
+        "start": 36,
+        "end": 40,
+        "theme": "stories",
+        "title": "قصة زيد وزينب وإبطال التبني"
+      },
+      {
+        "start": 41,
+        "end": 44,
+        "theme": "believers",
+        "title": "ذكر الله وصلاته على المؤمنين"
+      },
+      {
+        "start": 45,
+        "end": 48,
+        "theme": "revelation",
+        "title": "مهمة الرسول وصفاته"
+      },
+      {
+        "start": 49,
+        "end": 52,
+        "theme": "believers",
+        "title": "أحكام النكاح والطلاق الخاصة"
+      },
+      {
+        "start": 53,
+        "end": 55,
+        "theme": "believers",
+        "title": "آداب دخول بيت النبي"
+      },
+      {
+        "start": 56,
+        "end": 56,
+        "theme": "believers",
+        "title": "الصلاة على النبي"
+      },
+      {
+        "start": 57,
+        "end": 59,
+        "theme": "believers",
+        "title": "أذى المؤمنين ووجوب الجلباب"
+      },
+      {
+        "start": 60,
+        "end": 62,
+        "theme": "punishment",
+        "title": "وعيد المنافقين والمرجفين"
+      },
+      {
+        "start": 63,
+        "end": 68,
+        "theme": "judgment",
+        "title": "الساعة وعذاب الكافرين"
+      },
+      {
+        "start": 69,
+        "end": 71,
+        "theme": "believers",
+        "title": "آداب المؤمنين وجزاء الصادقين"
+      },
+      {
+        "start": 72,
+        "end": 73,
+        "theme": "judgment",
+        "title": "الأمانة ومسؤولية الإنسان"
+      }
+    ],
+    "الممتحنة": [
+      {
+        "start": 1,
+        "end": 3,
+        "theme": "believers",
+        "title": "الولاء لله والتحذير من موالاة أعدائه"
+      },
+      {
+        "start": 4,
+        "end": 6,
+        "theme": "stories",
+        "title": "إبراهيم والاقتداء به في البراءة من الشرك"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "theme": "believers",
+        "title": "البر والقسط مع من لم يقاتل المؤمنين"
+      },
+      {
+        "start": 10,
+        "end": 11,
+        "theme": "believers",
+        "title": "أحكام المؤمنات المهاجرات"
+      },
+      {
+        "start": 12,
+        "end": 12,
+        "theme": "believers",
+        "title": "بيعة النساء للنبي"
+      },
+      {
+        "start": 13,
+        "end": 13,
+        "theme": "punishment",
+        "title": "النهي عن موالاة المغضوب عليهم"
+      }
+    ],
+    "النساء": [
+      {
+        "start": 1,
+        "end": 1,
+        "theme": "believers",
+        "title": "وحدة الأصل الإنساني وصلة الرحم"
+      },
+      {
+        "start": 2,
+        "end": 10,
+        "theme": "believers",
+        "title": "رعاية اليتامى والحقوق المالية والأسرة"
+      },
+      {
+        "start": 11,
+        "end": 14,
+        "theme": "believers",
+        "title": "أحكام المواريث والوصايا"
+      },
+      {
+        "start": 15,
+        "end": 18,
+        "theme": "believers",
+        "title": "التوبة وأحكام الفاحشة"
+      },
+      {
+        "start": 19,
+        "end": 25,
+        "theme": "believers",
+        "title": "حقوق النساء وأحكام الزواج"
+      },
+      {
+        "start": 26,
+        "end": 35,
+        "theme": "believers",
+        "title": "أحكام الأسرة والعلاقة بين الزوجين"
+      },
+      {
+        "start": 36,
+        "end": 42,
+        "theme": "believers",
+        "title": "عبادة الله والإحسان إلى الناس"
+      },
+      {
+        "start": 43,
+        "end": 50,
+        "theme": "believers",
+        "title": "الطهارة والتحذير من الشرك والتحريف"
+      },
+      {
+        "start": 51,
+        "end": 59,
+        "theme": "revelation",
+        "title": "مواقف أهل الكتاب والعدل والطاعة"
+      },
+      {
+        "start": 60,
+        "end": 70,
+        "theme": "punishment",
+        "title": "النفاق والتحاكم إلى الرسول"
+      },
+      {
+        "start": 71,
+        "end": 76,
+        "theme": "believers",
+        "title": "الاستعداد للدفاع عن المستضعفين"
+      },
+      {
+        "start": 77,
+        "end": 87,
+        "theme": "judgment",
+        "title": "الموت والقتال والتحية والاستعداد للقاء الله"
+      },
+      {
+        "start": 88,
+        "end": 91,
+        "theme": "punishment",
+        "title": "موقف المنافقين وأحكام العهد"
+      },
+      {
+        "start": 92,
+        "end": 104,
+        "theme": "believers",
+        "title": "أحكام القتل والصلاة في السفر والقتال"
+      },
+      {
+        "start": 105,
+        "end": 115,
+        "theme": "believers",
+        "title": "العدل والتحاكم إلى الوحي وطاعة الرسول"
+      },
+      {
+        "start": 116,
+        "end": 126,
+        "theme": "judgment",
+        "title": "التوحيد ومكر الشيطان وجزاء الفريقين"
+      },
+      {
+        "start": 127,
+        "end": 130,
+        "theme": "believers",
+        "title": "العدل في حقوق النساء والصلح بين الزوجين"
+      },
+      {
+        "start": 131,
+        "end": 134,
+        "theme": "signs",
+        "title": "ملك الله وشهادة الحق"
+      },
+      {
+        "start": 135,
+        "end": 136,
+        "theme": "believers",
+        "title": "القيام بالقسط والإيمان بالله ورسله"
+      },
+      {
+        "start": 137,
+        "end": 147,
+        "theme": "punishment",
+        "title": "صفات المنافقين والتحذير منهم"
+      },
+      {
+        "start": 148,
+        "end": 152,
+        "theme": "believers",
+        "title": "الجهر بالخير والإيمان بالرسل"
+      },
+      {
+        "start": 153,
+        "end": 162,
+        "theme": "stories",
+        "title": "مواثيق بني إسرائيل ومواقفهم من الرسل"
+      },
+      {
+        "start": 163,
+        "end": 170,
+        "theme": "revelation",
+        "title": "وحدة الوحي وشهادة الله للرسالة"
+      },
+      {
+        "start": 171,
+        "end": 175,
+        "theme": "revelation",
+        "title": "عيسى رسول الله والبراهين على التوحيد"
+      },
+      {
+        "start": 176,
+        "end": 176,
+        "theme": "believers",
+        "title": "حكم الكلالة في الميراث"
+      }
+    ],
+    "الزلزلة": [
+      {
+        "start": 1,
+        "end": 5,
+        "theme": "judgment",
+        "title": "زلزلة الأرض وأهوال القيامة"
+      },
+      {
+        "start": 6,
+        "end": 8,
+        "theme": "judgment",
+        "title": "عرض الأعمال وجزاء الخير والشر"
+      }
+    ],
+    "الحديد": [
+      {
+        "start": 1,
+        "end": 6,
+        "theme": "signs",
+        "title": "تسبيح الله وملكه وعلمه"
+      },
+      {
+        "start": 7,
+        "end": 12,
+        "theme": "believers",
+        "title": "الإيمان والإنفاق ونور المؤمنين"
+      },
+      {
+        "start": 13,
+        "end": 15,
+        "theme": "punishment",
+        "title": "حوار المنافقين والمؤمنين يوم القيامة"
+      },
+      {
+        "start": 16,
+        "end": 19,
+        "theme": "believers",
+        "title": "خشوع القلب وثواب المؤمنين"
+      },
+      {
+        "start": 20,
+        "end": 20,
+        "theme": "judgment",
+        "title": "حقيقة الدنيا وسرعة زوالها"
+      },
+      {
+        "start": 21,
+        "end": 21,
+        "theme": "believers",
+        "title": "المسابقة إلى المغفرة"
+      },
+      {
+        "start": 22,
+        "end": 24,
+        "theme": "believers",
+        "title": "الإيمان بالقدر والنهي عن البخل"
+      },
+      {
+        "start": 25,
+        "end": 27,
+        "theme": "revelation",
+        "title": "الرسل والكتاب والعدل والرهبانية"
+      },
+      {
+        "start": 28,
+        "end": 29,
+        "theme": "believers",
+        "title": "دعوة أهل الكتاب إلى الإيمان"
+      }
+    ],
+    "محمد": [
+      {
+        "start": 1,
+        "end": 3,
+        "theme": "judgment",
+        "title": "جزاء الكافرين والمؤمنين"
+      },
+      {
+        "start": 4,
+        "end": 6,
+        "theme": "believers",
+        "title": "القتال وثواب المجاهدين"
+      },
+      {
+        "start": 7,
+        "end": 14,
+        "theme": "believers",
+        "title": "نصر المؤمنين وعاقبة الكافرين"
+      },
+      {
+        "start": 15,
+        "end": 18,
+        "theme": "judgment",
+        "title": "نعيم الجنة وعذاب النار"
+      },
+      {
+        "start": 19,
+        "end": 19,
+        "theme": "believers",
+        "title": "العلم والاستغفار"
+      },
+      {
+        "start": 20,
+        "end": 30,
+        "theme": "punishment",
+        "title": "أحوال المنافقين وعاقبتهم"
+      },
+      {
+        "start": 31,
+        "end": 34,
+        "theme": "believers",
+        "title": "ابتلاء الصابرين والنهي عن الصد عن سبيل الله"
+      },
+      {
+        "start": 35,
+        "end": 38,
+        "theme": "believers",
+        "title": "الإنفاق والجهاد وحقيقة الدنيا"
+      }
+    ],
+    "الرعد": [
+      {
+        "start": 1,
+        "end": 4,
+        "theme": "signs",
+        "title": "القرآن وآيات القدرة في الكون"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "theme": "judgment",
+        "title": "إنكار البعث وطلب الآيات"
+      },
+      {
+        "start": 8,
+        "end": 16,
+        "theme": "signs",
+        "title": "إحاطة علم الله وقدرته"
+      },
+      {
+        "start": 17,
+        "end": 17,
+        "theme": "signs",
+        "title": "مثل الحق والباطل"
+      },
+      {
+        "start": 18,
+        "end": 18,
+        "theme": "judgment",
+        "title": "عاقبة المؤمنين والكافرين"
+      },
+      {
+        "start": 19,
+        "end": 24,
+        "theme": "believers",
+        "title": "صفات المؤمنين ونعيمهم"
+      },
+      {
+        "start": 25,
+        "end": 25,
+        "theme": "punishment",
+        "title": "عاقبة ناقضي العهد"
+      },
+      {
+        "start": 26,
+        "end": 28,
+        "theme": "believers",
+        "title": "الرزق والهداية بيد الله"
+      },
+      {
+        "start": 29,
+        "end": 29,
+        "theme": "believers",
+        "title": "جزاء المؤمنين"
+      },
+      {
+        "start": 30,
+        "end": 30,
+        "theme": "revelation",
+        "title": "مهمة الرسول والقرآن"
+      },
+      {
+        "start": 31,
+        "end": 34,
+        "theme": "revelation",
+        "title": "الرد على منكري الآيات"
+      },
+      {
+        "start": 35,
+        "end": 37,
+        "theme": "judgment",
+        "title": "مثل الجنة وموقف أهل الكتاب"
+      },
+      {
+        "start": 38,
+        "end": 40,
+        "theme": "revelation",
+        "title": "الرسل وأجل الأمم"
+      },
+      {
+        "start": 41,
+        "end": 43,
+        "theme": "judgment",
+        "title": "قدرة الله وشهادة الحق"
+      }
+    ],
+    "الرحمن": [
+      {
+        "start": 1,
+        "end": 25,
+        "theme": "signs",
+        "title": "نعم الله وتذكير الثقلين"
+      },
+      {
+        "start": 26,
+        "end": 30,
+        "theme": "judgment",
+        "title": "فناء الخلق وبقاء الله"
+      },
+      {
+        "start": 31,
+        "end": 36,
+        "theme": "signs",
+        "title": "عجز الإنس والجن أمام قدرة الله"
+      },
+      {
+        "start": 37,
+        "end": 45,
+        "theme": "punishment",
+        "title": "أهوال القيامة وعاقبة المجرمين"
+      },
+      {
+        "start": 46,
+        "end": 78,
+        "theme": "believers",
+        "title": "نعيم جنات المتقين"
+      }
+    ],
+    "الانسان": [
+      {
+        "start": 1,
+        "end": 3,
+        "theme": "signs",
+        "title": "خلق الإنسان وهدايته"
+      },
+      {
+        "start": 4,
+        "end": 4,
+        "theme": "punishment",
+        "title": "عذاب الكافرين"
+      },
+      {
+        "start": 5,
+        "end": 22,
+        "theme": "believers",
+        "title": "الأبرار وصفاتهم ونعيمهم"
+      },
+      {
+        "start": 23,
+        "end": 31,
+        "theme": "believers",
+        "title": "نزول القرآن وتوجيه النبي والمؤمنين"
+      }
+    ],
+    "الطلاق": [
+      {
+        "start": 1,
+        "end": 7,
+        "theme": "believers",
+        "title": "أحكام الطلاق والعدة والنفقة"
+      },
+      {
+        "start": 8,
+        "end": 10,
+        "theme": "punishment",
+        "title": "عاقبة القرى العاتية والجزاء"
+      },
+      {
+        "start": 11,
+        "end": 11,
+        "theme": "believers",
+        "title": "جزاء المؤمنين والعمل الصالح"
+      },
+      {
+        "start": 12,
+        "end": 12,
+        "theme": "signs",
+        "title": "قدرة الله وعلمه"
+      }
+    ],
+    "البينة": [
+      {
+        "start": 1,
+        "end": 3,
+        "theme": "revelation",
+        "title": "الرسول والكتاب والحجة الواضحة"
+      },
+      {
+        "start": 4,
+        "end": 5,
+        "theme": "believers",
+        "title": "اختلاف أهل الكتاب وإخلاص العبادة"
+      },
+      {
+        "start": 6,
+        "end": 8,
+        "theme": "judgment",
+        "title": "جزاء الكافرين والمؤمنين"
+      }
+    ],
+    "الحشر": [
+      {
+        "start": 1,
+        "end": 5,
+        "theme": "stories",
+        "title": "إجلاء بني النضير وعاقبتهم"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "theme": "believers",
+        "title": "أحكام الفيء"
+      },
+      {
+        "start": 8,
+        "end": 10,
+        "theme": "believers",
+        "title": "فضل المهاجرين والأنصار ومن تبعهم"
+      },
+      {
+        "start": 11,
+        "end": 17,
+        "theme": "punishment",
+        "title": "مواقف المنافقين وموالاتهم لأعداء المؤمنين"
+      },
+      {
+        "start": 18,
+        "end": 20,
+        "theme": "believers",
+        "title": "التقوى والفوز للمتقين"
+      },
+      {
+        "start": 21,
+        "end": 21,
+        "theme": "revelation",
+        "title": "أثر القرآن في القلوب"
+      },
+      {
+        "start": 22,
+        "end": 24,
+        "theme": "signs",
+        "title": "أسماء الله الحسنى وصفاته"
+      }
+    ],
+    "النور": [
+      {
+        "start": 1,
+        "end": 3,
+        "theme": "believers",
+        "title": "حد الزنا وأحكامه"
+      },
+      {
+        "start": 4,
+        "end": 10,
+        "theme": "believers",
+        "title": "حد القذف واللعان"
+      },
+      {
+        "start": 11,
+        "end": 20,
+        "theme": "punishment",
+        "title": "حادثة الإفك والتحذير من إشاعة السوء"
+      },
+      {
+        "start": 21,
+        "end": 26,
+        "theme": "believers",
+        "title": "النهي عن اتباع الشيطان وبراءة الطيبين"
+      },
+      {
+        "start": 27,
+        "end": 29,
+        "theme": "believers",
+        "title": "آداب دخول البيوت"
+      },
+      {
+        "start": 30,
+        "end": 31,
+        "theme": "believers",
+        "title": "غض البصر وحفظ الزينة"
+      },
+      {
+        "start": 32,
+        "end": 34,
+        "theme": "believers",
+        "title": "الزواج والعفة والعتق"
+      },
+      {
+        "start": 35,
+        "end": 35,
+        "theme": "signs",
+        "title": "مثل نور الله"
+      },
+      {
+        "start": 36,
+        "end": 38,
+        "theme": "believers",
+        "title": "فضل المساجد وذكر الله"
+      },
+      {
+        "start": 39,
+        "end": 40,
+        "theme": "punishment",
+        "title": "مثل أعمال الكافرين"
+      },
+      {
+        "start": 41,
+        "end": 46,
+        "theme": "signs",
+        "title": "تسبيح المخلوقات وآيات القدرة"
+      },
+      {
+        "start": 47,
+        "end": 50,
+        "theme": "punishment",
+        "title": "موقف المنافقين من حكم الله ورسوله"
+      },
+      {
+        "start": 51,
+        "end": 52,
+        "theme": "believers",
+        "title": "استجابة المؤمنين لحكم الله"
+      },
+      {
+        "start": 53,
+        "end": 54,
+        "theme": "believers",
+        "title": "الطاعة ومهمة الرسول"
+      },
+      {
+        "start": 55,
+        "end": 57,
+        "theme": "believers",
+        "title": "وعد الاستخلاف والتمكين"
+      },
+      {
+        "start": 58,
+        "end": 58,
+        "theme": "believers",
+        "title": "آداب الاستئذان في أوقات الخصوصية"
+      },
+      {
+        "start": 59,
+        "end": 61,
+        "theme": "believers",
+        "title": "آداب البيوت والطعام"
+      },
+      {
+        "start": 62,
+        "end": 63,
+        "theme": "believers",
+        "title": "آداب المؤمنين مع الرسول"
+      },
+      {
+        "start": 64,
+        "end": 64,
+        "theme": "signs",
+        "title": "ملك الله وعلمه"
+      }
+    ],
+    "الحج": [
+      {
+        "start": 1,
+        "end": 7,
+        "theme": "judgment",
+        "title": "هول القيامة ودلائل البعث"
+      },
+      {
+        "start": 8,
+        "end": 16,
+        "theme": "judgment",
+        "title": "جدال المشركين ومآلهم"
+      },
+      {
+        "start": 17,
+        "end": 18,
+        "theme": "judgment",
+        "title": "حكم الله وسجود المخلوقات"
+      },
+      {
+        "start": 19,
+        "end": 22,
+        "theme": "punishment",
+        "title": "جزاء الكافرين"
+      },
+      {
+        "start": 23,
+        "end": 24,
+        "theme": "believers",
+        "title": "جزاء المؤمنين"
+      },
+      {
+        "start": 25,
+        "end": 29,
+        "theme": "believers",
+        "title": "حرمة المسجد الحرام وأحكام الحج"
+      },
+      {
+        "start": 30,
+        "end": 37,
+        "theme": "believers",
+        "title": "تعظيم شعائر الله وأحكام النسك"
+      },
+      {
+        "start": 38,
+        "end": 41,
+        "theme": "believers",
+        "title": "نصرة المؤمنين والإذن بالقتال"
+      },
+      {
+        "start": 42,
+        "end": 48,
+        "theme": "stories",
+        "title": "هلاك الأمم المكذبة"
+      },
+      {
+        "start": 49,
+        "end": 49,
+        "theme": "revelation",
+        "title": "مهمة الرسول"
+      },
+      {
+        "start": 50,
+        "end": 51,
+        "theme": "judgment",
+        "title": "جزاء المؤمنين والكافرين"
+      },
+      {
+        "start": 52,
+        "end": 57,
+        "theme": "judgment",
+        "title": "الابتلاء ومآل المؤمنين والكافرين"
+      },
+      {
+        "start": 58,
+        "end": 60,
+        "theme": "believers",
+        "title": "جزاء المهاجرين ونصرتهم"
+      },
+      {
+        "start": 61,
+        "end": 66,
+        "theme": "signs",
+        "title": "قدرة الله ونعمه"
+      },
+      {
+        "start": 67,
+        "end": 72,
+        "theme": "revelation",
+        "title": "الدعوة إلى عبادة الله ومجادلة المشركين"
+      },
+      {
+        "start": 73,
+        "end": 76,
+        "theme": "signs",
+        "title": "مثل عجز الأصنام وإحاطة علم الله"
+      },
+      {
+        "start": 77,
+        "end": 78,
+        "theme": "believers",
+        "title": "العبادة والجهاد والاعتصام بالله"
+      }
+    ],
+    "المنافقون": [
+      {
+        "start": 1,
+        "end": 8,
+        "theme": "punishment",
+        "title": "صفات المنافقين ومواقفهم"
+      },
+      {
+        "start": 9,
+        "end": 11,
+        "theme": "believers",
+        "title": "التحذير من الغفلة والإنفاق قبل الموت"
+      }
+    ],
+    "المجادلة": [
+      {
+        "start": 1,
+        "end": 4,
+        "theme": "believers",
+        "title": "حكم الظهار وكفارته"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "theme": "punishment",
+        "title": "وعيد من يعادي الله ورسوله"
+      },
+      {
+        "start": 7,
+        "end": 7,
+        "theme": "signs",
+        "title": "إحاطة علم الله بالنجوى"
+      },
+      {
+        "start": 8,
+        "end": 8,
+        "theme": "punishment",
+        "title": "النهي عن التناجي بالإثم"
+      },
+      {
+        "start": 9,
+        "end": 11,
+        "theme": "believers",
+        "title": "آداب النجوى والمجالس"
+      },
+      {
+        "start": 12,
+        "end": 13,
+        "theme": "believers",
+        "title": "الصدقة قبل مناجاة الرسول ورفع حكمها"
+      },
+      {
+        "start": 14,
+        "end": 21,
+        "theme": "punishment",
+        "title": "النهي عن موالاة أعداء الله"
+      },
+      {
+        "start": 22,
+        "end": 22,
+        "theme": "believers",
+        "title": "حزب الله وصدق الإيمان"
+      }
+    ],
+    "الحجرات": [
+      {
+        "start": 1,
+        "end": 5,
+        "theme": "believers",
+        "title": "آداب المؤمنين مع الله ورسوله"
+      },
+      {
+        "start": 6,
+        "end": 13,
+        "theme": "believers",
+        "title": "التثبت والإصلاح وآداب المجتمع"
+      },
+      {
+        "start": 14,
+        "end": 18,
+        "theme": "believers",
+        "title": "حقيقة الإيمان وفضل الهداية"
+      }
+    ],
+    "التحريم": [
+      {
+        "start": 1,
+        "end": 5,
+        "theme": "believers",
+        "title": "عتاب النبي وأحكام بيته"
+      },
+      {
+        "start": 6,
+        "end": 6,
+        "theme": "believers",
+        "title": "وقاية النفس والأهل من النار"
+      },
+      {
+        "start": 7,
+        "end": 7,
+        "theme": "punishment",
+        "title": "حال الكافرين يوم القيامة"
+      },
+      {
+        "start": 8,
+        "end": 8,
+        "theme": "believers",
+        "title": "التوبة النصوح ونورها"
+      },
+      {
+        "start": 9,
+        "end": 9,
+        "theme": "believers",
+        "title": "جهاد الكفار والمنافقين"
+      },
+      {
+        "start": 10,
+        "end": 12,
+        "theme": "stories",
+        "title": "مثل امرأة نوح وامرأة لوط وامرأة فرعون ومريم"
+      }
+    ],
+    "التغابن": [
+      {
+        "start": 1,
+        "end": 4,
+        "theme": "signs",
+        "title": "تسبيح الله وملكه وعلمه"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "theme": "stories",
+        "title": "عاقبة المكذبين بالرسل"
+      },
+      {
+        "start": 7,
+        "end": 10,
+        "theme": "judgment",
+        "title": "البعث ويوم التغابن وجزاء الفريقين"
+      },
+      {
+        "start": 11,
+        "end": 18,
+        "theme": "believers",
+        "title": "الرضا بقضاء الله وطاعة الله والإنفاق"
+      }
+    ],
+    "الصف": [
+      {
+        "start": 1,
+        "end": 1,
+        "theme": "signs",
+        "title": "تسبيح الله وملكه"
+      },
+      {
+        "start": 2,
+        "end": 4,
+        "theme": "believers",
+        "title": "الوفاء بالقول والثبات في الجهاد"
+      },
+      {
+        "start": 5,
+        "end": 8,
+        "theme": "stories",
+        "title": "موسى وعيسى وبشارتهم بالرسول"
+      },
+      {
+        "start": 9,
+        "end": 9,
+        "theme": "revelation",
+        "title": "ظهور دين الحق"
+      },
+      {
+        "start": 10,
+        "end": 14,
+        "theme": "believers",
+        "title": "التجارة المنجية ونصرة دين الله"
+      }
+    ],
+    "الجمعة": [
+      {
+        "start": 1,
+        "end": 1,
+        "theme": "signs",
+        "title": "تسبيح الله وملكه"
+      },
+      {
+        "start": 2,
+        "end": 4,
+        "theme": "revelation",
+        "title": "بعثة الرسول وتعليم الكتاب والحكمة"
+      },
+      {
+        "start": 5,
+        "end": 5,
+        "theme": "stories",
+        "title": "مثل من حمل التوراة ولم يعمل بها"
+      },
+      {
+        "start": 6,
+        "end": 8,
+        "theme": "judgment",
+        "title": "تحدي من ادعى ولاية الله وتذكير بالموت"
+      },
+      {
+        "start": 9,
+        "end": 11,
+        "theme": "believers",
+        "title": "آداب صلاة الجمعة وترك التجارة لها"
+      }
+    ],
+    "الفتح": [
+      {
+        "start": 1,
+        "end": 7,
+        "theme": "believers",
+        "title": "صلح الحديبية وفتح أبواب النصر"
+      },
+      {
+        "start": 8,
+        "end": 10,
+        "theme": "believers",
+        "title": "رسالة النبي وبيعة الرضوان"
+      },
+      {
+        "start": 11,
+        "end": 16,
+        "theme": "punishment",
+        "title": "تخلف الأعراب واعتذارهم"
+      },
+      {
+        "start": 17,
+        "end": 17,
+        "theme": "believers",
+        "title": "الرخصة لأصحاب الأعذار"
+      },
+      {
+        "start": 18,
+        "end": 26,
+        "theme": "stories",
+        "title": "بيعة الرضوان وفضل المؤمنين"
+      },
+      {
+        "start": 27,
+        "end": 29,
+        "theme": "believers",
+        "title": "تحقق الرؤيا وصفات النبي وأصحابه"
+      }
+    ],
+    "المائدة": [
+      {
+        "start": 1,
+        "end": 5,
+        "theme": "believers",
+        "title": "الوفاء بالعقود وأحكام الطعام"
+      },
+      {
+        "start": 6,
+        "end": 6,
+        "theme": "believers",
+        "title": "الوضوء والغسل والتيمم"
+      },
+      {
+        "start": 7,
+        "end": 11,
+        "theme": "believers",
+        "title": "الميثاق والعدل والشهادة"
+      },
+      {
+        "start": 12,
+        "end": 14,
+        "theme": "stories",
+        "title": "مواثيق أهل الكتاب ونقضهم"
+      },
+      {
+        "start": 15,
+        "end": 16,
+        "theme": "revelation",
+        "title": "القرآن والنبي نور وهداية"
+      },
+      {
+        "start": 17,
+        "end": 19,
+        "theme": "revelation",
+        "title": "الرد على غلو أهل الكتاب"
+      },
+      {
+        "start": 20,
+        "end": 26,
+        "theme": "stories",
+        "title": "موسى وبنو إسرائيل ودخول الأرض المقدسة"
+      },
+      {
+        "start": 27,
+        "end": 31,
+        "theme": "stories",
+        "title": "قصة ابني آدم وأول جريمة قتل"
+      },
+      {
+        "start": 32,
+        "end": 34,
+        "theme": "believers",
+        "title": "حرمة النفس وعقوبة الحرابة"
+      },
+      {
+        "start": 35,
+        "end": 40,
+        "theme": "believers",
+        "title": "التقوى وقطع السرقة والتوبة"
+      },
+      {
+        "start": 41,
+        "end": 50,
+        "theme": "judgment",
+        "title": "مواقف أهل الكتاب وحكم الله"
+      },
+      {
+        "start": 51,
+        "end": 56,
+        "theme": "believers",
+        "title": "الولاء لله ورسوله والمؤمنين"
+      },
+      {
+        "start": 57,
+        "end": 63,
+        "theme": "punishment",
+        "title": "النهي عن موالاة المستهزئين والمنكرين"
+      },
+      {
+        "start": 64,
+        "end": 66,
+        "theme": "revelation",
+        "title": "الرد على أقوال أهل الكتاب ودعوتهم للاستقامة"
+      },
+      {
+        "start": 67,
+        "end": 71,
+        "theme": "revelation",
+        "title": "تبليغ الرسالة والميثاق"
+      },
+      {
+        "start": 72,
+        "end": 77,
+        "theme": "punishment",
+        "title": "الرد على تأليه المسيح والغلو"
+      },
+      {
+        "start": 78,
+        "end": 81,
+        "theme": "stories",
+        "title": "لعن العاصين من بني إسرائيل"
+      },
+      {
+        "start": 82,
+        "end": 86,
+        "theme": "judgment",
+        "title": "مواقف النصارى وجزاء المؤمنين"
+      },
+      {
+        "start": 87,
+        "end": 89,
+        "theme": "believers",
+        "title": "الحلال واليمين وكفارتها"
+      },
+      {
+        "start": 90,
+        "end": 93,
+        "theme": "believers",
+        "title": "تحريم الخمر والميسر"
+      },
+      {
+        "start": 94,
+        "end": 100,
+        "theme": "believers",
+        "title": "الابتلاء بالصيد وأحكامه"
+      },
+      {
+        "start": 101,
+        "end": 105,
+        "theme": "believers",
+        "title": "ترك كثرة السؤال ولزوم الإصلاح"
+      },
+      {
+        "start": 106,
+        "end": 108,
+        "theme": "believers",
+        "title": "الشهادة والوصية في السفر"
+      },
+      {
+        "start": 109,
+        "end": 109,
+        "theme": "judgment",
+        "title": "اجتماع الرسل يوم القيامة"
+      },
+      {
+        "start": 110,
+        "end": 115,
+        "theme": "stories",
+        "title": "عيسى ومعجزاته والمائدة"
+      },
+      {
+        "start": 116,
+        "end": 120,
+        "theme": "judgment",
+        "title": "تبرؤ عيسى من دعوى ألوهيته وملك الله"
+      }
+    ],
+    "التوبة": [
+      {
+        "start": 1,
+        "end": 6,
+        "theme": "believers",
+        "title": "البراءة من عهود المشركين وأحكام الأمان"
+      },
+      {
+        "start": 7,
+        "end": 15,
+        "theme": "punishment",
+        "title": "نقض المشركين العهد وموقف المؤمنين"
+      },
+      {
+        "start": 16,
+        "end": 18,
+        "theme": "believers",
+        "title": "التمييز بين المؤمنين والمشركين وعمارة المسجد"
+      },
+      {
+        "start": 19,
+        "end": 22,
+        "theme": "believers",
+        "title": "فضل الإيمان والهجرة والجهاد"
+      },
+      {
+        "start": 23,
+        "end": 24,
+        "theme": "believers",
+        "title": "تقديم محبة الله ورسوله على القرابة"
+      },
+      {
+        "start": 25,
+        "end": 27,
+        "theme": "stories",
+        "title": "حنين ونصر الله للمؤمنين"
+      },
+      {
+        "start": 28,
+        "end": 29,
+        "theme": "believers",
+        "title": "منع المشركين من المسجد وأحكام الجزية"
+      },
+      {
+        "start": 30,
+        "end": 35,
+        "theme": "punishment",
+        "title": "أقوال أهل الكتاب وأكل أموال الناس بالباطل"
+      },
+      {
+        "start": 36,
+        "end": 37,
+        "theme": "believers",
+        "title": "الأشهر الحرم والنسيء"
+      },
+      {
+        "start": 38,
+        "end": 42,
+        "theme": "believers",
+        "title": "الحث على النفير في سبيل الله"
+      },
+      {
+        "start": 43,
+        "end": 49,
+        "theme": "punishment",
+        "title": "المتخلفون عن غزوة تبوك وأعذارهم"
+      },
+      {
+        "start": 50,
+        "end": 59,
+        "theme": "punishment",
+        "title": "مواقف المنافقين واعتراضاتهم"
+      },
+      {
+        "start": 60,
+        "end": 60,
+        "theme": "believers",
+        "title": "مصارف الزكاة"
+      },
+      {
+        "start": 61,
+        "end": 66,
+        "theme": "punishment",
+        "title": "أذى الرسول والاستهزاء بالدين"
+      },
+      {
+        "start": 67,
+        "end": 72,
+        "theme": "judgment",
+        "title": "صفات المنافقين والمؤمنين ومآلهم"
+      },
+      {
+        "start": 73,
+        "end": 80,
+        "theme": "punishment",
+        "title": "مجاهدة المنافقين وكشف أسرارهم"
+      },
+      {
+        "start": 81,
+        "end": 89,
+        "theme": "judgment",
+        "title": "فرح المتخلفين وتخلف أهل الأعذار"
+      },
+      {
+        "start": 90,
+        "end": 99,
+        "theme": "believers",
+        "title": "أعذار الأعراب ومواقفهم"
+      },
+      {
+        "start": 100,
+        "end": 106,
+        "theme": "believers",
+        "title": "السابقون والتوبة والصدقة"
+      },
+      {
+        "start": 107,
+        "end": 110,
+        "theme": "punishment",
+        "title": "مسجد الضرار وكيد المنافقين"
+      },
+      {
+        "start": 111,
+        "end": 112,
+        "theme": "believers",
+        "title": "عهد المؤمنين مع الله وصفاتهم"
+      },
+      {
+        "start": 113,
+        "end": 116,
+        "theme": "believers",
+        "title": "الاستغفار والولاية لله"
+      },
+      {
+        "start": 117,
+        "end": 118,
+        "theme": "stories",
+        "title": "توبة الله على النبي والمهاجرين والثلاثة"
+      },
+      {
+        "start": 119,
+        "end": 122,
+        "theme": "believers",
+        "title": "الصدق والتفقه في الدين"
+      },
+      {
+        "start": 123,
+        "end": 123,
+        "theme": "believers",
+        "title": "الاستعداد ومواجهة المعتدين"
+      },
+      {
+        "start": 124,
+        "end": 127,
+        "theme": "punishment",
+        "title": "موقف المنافقين من نزول السور"
+      },
+      {
+        "start": 128,
+        "end": 129,
+        "theme": "revelation",
+        "title": "رحمة الرسول وتوكله على الله"
+      }
+    ],
+    "النصر": [
+      {
+        "start": 1,
+        "end": 3,
+        "theme": "believers",
+        "title": "نصر الله وفتح مكة والتسبيح والاستغفار"
+      }
+    ]
+  }
+}

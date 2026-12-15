@@ -1,0 +1,14 @@
+[tool.ruff]
+target-version = "py39"
+line-length = 120
+exclude = ["dist", "node_modules", ".dist-build-*", ".dist.old.*"]
+
+[tool.ruff.lint]
+# Phase 1 baseline: catch syntax/runtime defects and common bugs without
+# forcing large mechanical diffs before Phase 3 refactoring.
+select = ["E", "F", "W"]
+# Relaxed for Phase 1 (to tighten in Phase 3):
+# - E501: long HTML/SQL/text lines in build.py & export_sira_chronology.py
+# - E402: sys.path adjustment in tests before local fixture import
+# - F401/F541: legacy unused imports / f-strings in untouched Phase 1 modules
+ignore = ["E501", "E402", "F401", "F541"]

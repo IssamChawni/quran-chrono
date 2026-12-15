@@ -1,0 +1,17 @@
+{
+  "name": "quran-chrono-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "python3 build.py",
+    "test:js": "node --test tests/js/*.test.mjs",
+    "test:e2e": "playwright test",
+    "lint:web": "biome check src"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.4",
+    "@playwright/test": "^1.51.0",
+    "esbuild": "^0.28.2"
+  },
+  "license": "MIT"
+}

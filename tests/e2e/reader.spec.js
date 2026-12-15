@@ -1,0 +1,218 @@
+import { expect, test } from "@playwright/test";
+
+function trackErrors(page) {
+  const errors = [];
+  page.on("pageerror", (err) => errors.push(`pageerror: ${err.message}`));
+  page.on("console", (msg) => {
+    if (msg.type() === "error") {
+      errors.push(`console.error: ${msg.text()}`);
+    }
+  });
+  return errors;
+}
+
+test.describe("Quran Chrono E2E critical journeys", () => {
+  test("1. loads index.html and navigates to pages/2.html", async ({ page }) => {
+    const errors = trackErrors(page);
+
+    await page.goto("/index.html");
+    await expect(page.locator("#page-title")).toBeVisible();
+    await expect(page.locator("#s1-v1")).toBeVisible();
+
+    const nextLink = page.locator('a[rel="next"]');
+    await expect(nextLink).toHaveAttribute("href", "pages/2.html");
+    await nextLink.click();
+
+    await expect(page).toHaveURL(/\/pages\/2\.html$/);
+    await expect(page.locator("article.leaf")).toHaveAttribute("data-thomon", "2");
+    expect(errors).toEqual([]);
+  });
+
+  test("2. toggles Hafs <-> Warsh, Warsh Tajwid, and Easy Reading", async ({ page }) => {
+    const errors = trackErrors(page);
+
+    await page.goto("/index.html");
+    const root = page.locator("html");
+
+    // Open settings panel
+    const settings = page.locator("details[data-settings]");
+    await settings.locator("summary").click();
+    await expect(settings).toHaveAttribute("open", "");
+
+    // Switch Hafs -> Warsh
+    await page.locator('[data-riwaya-choice="warsh"]').click();
+    await expect(root).toHaveAttribute("data-riwaya", "warsh");
+
+    // Toggle Warsh Tajwid ON then OFF
+    const tajweedToggle = page.locator("[data-tajweed-toggle]");
+    await expect(tajweedToggle).toHaveAttribute("aria-checked", "false");
+    await tajweedToggle.click();
+    await expect(tajweedToggle).toHaveAttribute("aria-checked", "true");
+    await expect(root).toHaveAttribute("data-tajweed-colors", "");
+    await tajweedToggle.click();
+    await expect(tajweedToggle).toHaveAttribute("aria-checked", "false");
+    await expect(root).not.toHaveAttribute("data-tajweed-colors", "");
+
+    // Switch back Warsh -> Hafs
+    await page.locator('[data-riwaya-choice="hafs"]').click();
+    await expect(root).not.toHaveAttribute("data-riwaya", "warsh");
+
+    // Close settings panel and toggle Easy Reading ON then OFF
+    await settings.locator("[data-menu-close]").click();
+    const easyToggle = page.locator("[data-easy-reading-toggle]");
+    await expect(easyToggle).toBeVisible();
+    await easyToggle.click();
+    await expect(root).toHaveAttribute("data-easy-reading", "");
+    await expect(easyToggle).toHaveAttribute("aria-pressed", "true");
+    await easyToggle.click();
+    await expect(root).not.toHaveAttribute("data-easy-reading", "");
+    await expect(easyToggle).toHaveAttribute("aria-pressed", "false");
+
+    expect(errors).toEqual([]);
+  });
+
+  test("3. switches UI language AR -> FR -> EN and RTL <-> LTR", async ({ page }) => {
+    const errors = trackErrors(page);
+
+    await page.goto("/index.html");
+    const root = page.locator("html");
+    const langSelect = page.locator("[data-lang-select]");
+
+    await expect(root).toHaveAttribute("lang", "ar");
+    await expect(root).toHaveAttribute("dir", "rtl");
+
+    await langSelect.selectOption("fr");
+    await expect(root).toHaveAttribute("lang", "fr");
+    await expect(root).toHaveAttribute("dir", "ltr");
+
+    await langSelect.selectOption("en");
+    await expect(root).toHaveAttribute("lang", "en");
+    await expect(root).toHaveAttribute("dir", "ltr");
+
+    await langSelect.selectOption("ar");
+    await expect(root).toHaveAttribute("lang", "ar");
+    await expect(root).toHaveAttribute("dir", "rtl");
+
+    expect(errors).toEqual([]);
+  });
+
+  test("4. searches a verse in sommaire.html and navigates to result", async ({ page }) => {
+    const errors = trackErrors(page);
+
+    await page.goto("/sommaire.html");
+    const searchPanel = page.locator("details[data-verse-search-section]");
+    await expect(searchPanel).toBeVisible();
+    await searchPanel.locator("summary").click();
+
+    const searchInput = page.locator("[data-verse-search-input]");
+    await searchInput.fill("اقرا باسم ربك");
+
+    const firstResult = page.locator("[data-verse-search-results] a").first();
+    await expect(firstResult).toBeVisible();
+    await firstResult.click();
+
+    await expect(page).toHaveURL(/#s1-v1$/);
+    await expect(page.locator("#s1-v1")).toBeVisible();
+    expect(errors).toEqual([]);
+  });
+
+  test("5. adds a verse to Khatma Bilan and persists across reload", async ({ page }) => {
+    const errors = trackErrors(page);
+
+    await page.goto("/index.html");
+    // Select verse 1 via its verse-number button
+    await page.locator('button.verse-number[aria-controls="s1-v1"]').click();
+
+    const bookmarkBtn = page.locator("[data-bookmark-verse]");
+    await expect(bookmarkBtn).toBeVisible();
+    await expect(bookmarkBtn).toHaveAttribute("aria-pressed", "false");
+    await bookmarkBtn.click();
+    await expect(bookmarkBtn).toHaveAttribute("aria-pressed", "true");
+
+    // Verify persistence in localStorage
+    const storedBefore = await page.evaluate(() =>
+      Object.entries(localStorage).filter(([k]) => k.includes("khatma")),
+    );
+    expect(storedBefore.length).toBeGreaterThan(0);
+
+    // Reload and verify the verse remains saved in Khatma
+    await page.reload();
+    await page.locator('button.verse-number[aria-controls="s1-v1"]').click();
+    await expect(page.locator("[data-bookmark-verse]")).toHaveAttribute("aria-pressed", "true");
+    expect(errors).toEqual([]);
+  });
+
+  test("6. opens and hydrates continuous scroll.html and mushaf.html readers", async ({ page }) => {
+    const errors = trackErrors(page);
+
+    await page.goto("/scroll.html");
+    await expect(page.locator("article.leaf .aya").first()).toBeVisible();
+
+    await page.goto("/mushaf.html");
+    await expect(page.locator("article.leaf .aya").first()).toBeVisible();
+
+    expect(errors).toEqual([]);
+  });
+
+  test("7. omits Sunnah links, requests and pages from the public reader", async ({ page, request }) => {
+    const errors = trackErrors(page);
+    const unexpected = [];
+    page.on("request", (req) => {
+      const path = new URL(req.url()).pathname;
+      if (/sunnah[./]|hadiths[-/]/i.test(path)) {
+        unexpected.push(path);
+      }
+    });
+
+    for (const route of ["/index.html", "/pages/1.html", "/sommaire.html"]) {
+      const response = await page.goto(route);
+      expect(response.ok()).toBe(true);
+      await expect(page.locator('a[href*="sunnah.html"], [data-hadiths-manifest-src]')).toHaveCount(0);
+    }
+    const missingPage = await request.get("/sunnah.html");
+    expect(missingPage.status()).toBe(404);
+    expect(unexpected).toEqual([]);
+    expect(errors).toEqual([]);
+  });
+
+  test("8. mobile viewport shows bottom reading bar and stacks thematic titles above verses", async ({
+    page,
+  }) => {
+    const errors = trackErrors(page);
+    await page.setViewportSize({ width: 390, height: 844 });
+
+    await page.goto("/pages/2.html");
+
+    // Reveal bottom reading toolbar on mobile
+    await page.evaluate(() => {
+      document.documentElement.setAttribute("data-reader-toolbar-visible", "");
+    });
+
+    const pagination = page.locator(".reading > .pagination");
+    const thematicToggle = pagination.locator("[data-thematic-toggle]");
+    await expect
+      .poll(async () => {
+        const box = await pagination.boundingBox();
+        return box ? box.y + box.height : Number.POSITIVE_INFINITY;
+      })
+      .toBeLessThanOrEqual(844 - 60);
+
+    // Enable thematic mode from the bottom reading toolbar
+    await thematicToggle.click();
+    await expect(page.locator("html")).toHaveAttribute("data-thematic", "");
+
+    // Verify thematic passage stacks title above verses instead of side margin
+    const passage = page.locator(".thematic-passage").first();
+    await expect(passage).toBeVisible();
+    const display = await passage.evaluate((el) => getComputedStyle(el).display);
+    expect(display).toBe("block");
+
+    const railBox = await passage.locator(".thematic-rail").boundingBox();
+    const textBox = await passage.locator(".thematic-text").boundingBox();
+    expect(railBox).not.toBeNull();
+    expect(textBox).not.toBeNull();
+    expect(railBox.y + railBox.height).toBeLessThanOrEqual(textBox.y + 4);
+
+    expect(errors).toEqual([]);
+  });
+ });

@@ -1,0 +1,148 @@
+@layer utilities {
+  .print-sheet {
+    position: fixed;
+    inset-block-start: 0;
+    inset-inline-start: 0;
+    visibility: hidden;
+    pointer-events: none;
+    inline-size: 118mm;
+    direction: rtl;
+    font-family: var(--arabic-font);
+  }
+  .print-sheet .leaf,
+  .print-leaf-base {
+    --marker-rail: 15mm;
+    --leaf-start: var(--marker-rail);
+    --leaf-end: 0mm;
+    --green: #222;
+    --muted: #333;
+    --ink: #000;
+    --rule: #aaa;
+    direction: rtl;
+    text-align: initial;
+    min-height: 0;
+    padding: 0;
+    padding-inline-start: var(--leaf-start);
+    border: 0;
+    box-shadow: none;
+    color: #000;
+    background: #fff;
+  }
+  .print-sheet .leaf {
+    --verse-size: 16pt;
+    display: block;
+    print-color-adjust: exact;
+  }
+  .print-sheet .tr-translation,
+  .print-sheet .tr-basmala,
+  .print-sheet .tr-sura-heading,
+  .print-sheet .tr-revelation-year { display: none; }
+  .print-sheet .aya { display: inline; }
+  .print-sheet p.basmala,
+  .print-sheet .leaf-title,
+  .print-sheet .revelation-year,
+  .print-sheet .division-rail { display: block; }
+  .print-sheet .sura:not(:first-of-type) .sura-title { display: block; }
+  .print-sheet .sura-cartouche-bar { grid-template-columns: auto minmax(0, 1fr) auto; }
+  .print-sheet .sura-medallion { display: grid; }
+  .print-sheet .marked-passage {
+    display: grid;
+    grid-template-columns: var(--marker-rail) minmax(0, 1fr);
+    margin-inline-start: calc(-1 * var(--marker-rail));
+  }
+  .print-sheet .marked-passage > div:not(.division-rail) { display: block; }
+  .print-sheet .marked-passage > .division-rail {
+    float: none;
+    margin: 0;
+    padding: 0.7em 0 0.15em 0.35em;
+    border: 0;
+    background: transparent;
+    text-align: start;
+  }
+  .print-sheet .marked-passage > .division-rail > .division { display: block; }
+  .print-sheet .marked-passage > .division-rail > .division-sajda { display: inline-flex; }
+  .print-sheet .leaf-title { font-size: 17pt; }
+  .print-sheet .sura-title { font-size: 14pt; }
+  .print-sheet .revelation-year { font-size: 9.5pt; line-height: 1.3; }
+  .print-sheet .revelation-progress,
+  .print-sheet .sura-context,
+  .print-sheet .hashiya-pearl-btn,
+  .print-sheet .verse-pearl,
+  .print-sheet .hashiya-panel,
+  .print-sheet .hashiya-backdrop { display: none; }
+  .print-sheet .sura { margin-block-start: 2.5mm; }
+  .print-sheet .sura + .sura { margin-block-start: 3mm; }
+  .print-sheet .sura-wall,
+  .print-sheet .leaf-heading.sura-cartouche,
+  .print-sheet .leaf.leaf-wall-continues-bottom > .folio {
+    margin-inline: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+  .print-sheet .sura-close-seal { display: none; }
+  .print-sheet .division { font-size: 9pt; }
+  .print-sheet .verses {
+    direction: rtl;
+    font-family: var(--arabic-font);
+    font-size: var(--verse-size);
+    line-height: 1.65;
+    text-align: justify;
+    text-align-last: center;
+  }
+  :root[data-easy-reading] .print-sheet .verses {
+    text-align: start;
+    text-align-last: start;
+  }
+  :root[data-easy-reading] .print-sheet .editorial-break { display: inline; }
+  :root[data-easy-reading] .print-sheet .editorial-paragraph { display: block; }
+  .print-sheet .thematic-passage,
+  .print-sheet .thematic-text { display: contents; }
+  .print-sheet .thematic-rail { display: none; }
+  .print-sheet .folio { padding-block-start: 3mm; }
+  .print-sheet .height-reference { block-size: 179mm; position: absolute; }
+}
+
+@media print {
+  :root { --verse-size: 12pt; }
+  body { background: #fff; color: #000; }
+  .site-header, .reading-status-bar, .pagination, .site-footer, .resume, .skip, .revelation-progress, .sura-context, .sura-close-seal, .verse-actions, .reader-toast, .autoscroll-hud, .autoscroll-dock, [data-autoscroll-start],
+  .hashiya-pearl-btn, .verse-pearl, .hashiya-panel, .hashiya-backdrop,
+  .tr-translation, .tr-basmala, .tr-sura-heading, .tr-revelation-year { display: none !important; }
+  .sura-wall, .leaf-heading.sura-cartouche, .leaf.leaf-wall-continues-bottom > .folio { margin-inline: 0 !important; padding: 0 !important; border: 0 !important; border-radius: 0 !important; box-shadow: none !important; }
+  .reading { width: 100%; }
+  .leaf {
+    --marker-rail: 15mm;
+    --leaf-start: var(--marker-rail);
+    --leaf-end: 0mm;
+    --green: #222;
+    --muted: #333;
+    --ink: #000;
+    --rule: #aaa;
+    min-height: 0;
+    padding: 0;
+    padding-inline-start: var(--leaf-start);
+    border: 0;
+    box-shadow: none;
+    color: #000;
+    background: #fff;
+  }
+  .leaf-heading, .sura-heading, .sura-title { break-after: avoid; }
+  .revelation-year { font-size: 9.5pt; line-height: 1.3; }
+  .scroll-reading > .leaf:not(:first-of-type) { display: none; }
+  .verses { line-height: 1.65; }
+  body.has-print-sheet > :not(.print-sheet) { display: none !important; }
+  .print-sheet { position: static; visibility: visible; max-inline-size: 100%; margin-inline: auto; }
+  body.printing-khatma .contents { width: 100%; border: 0; padding: 0; margin: 0; background: #fff; }
+  body.printing-khatma .contents > :not(#khatma-bilan) { display: none !important; }
+  body.printing-khatma #khatma-bilan { border: 0; margin: 0; }
+  body.printing-khatma .khatma-toolbar,
+  body.printing-khatma .khatma-progress-footer,
+  body.printing-khatma .khatma-status,
+  body.printing-khatma .khatma-card-actions,
+  body.printing-khatma .khatma-inline-form { display: none !important; }
+  body.printing-khatma .khatma-summary { background: #fff; border-color: #bbb; }
+  body.printing-khatma .khatma-card { break-inside: avoid; border-color: #ccc; background: #fff; }
+  body.printing-khatma .khatma-note { background: #f6f6f6; border-inline-start-color: #333; }
+}

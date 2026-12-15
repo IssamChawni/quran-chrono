@@ -1,0 +1,574 @@
+{
+  "suras": {
+    "العلق": {
+      "ar": "نزلت آياتها الخمس الأولى في غار حراء مفتتِحةً الوحي والنبوة في رمضان من السنة الأولى للبعثة. وتتابعت آياتها لاحقًا مع بداية أذى أبي جهل ومنعه النبي ﷺ من الصلاة عند الكعبة، لتثبّت مقام العلم والتوحيد والتواضع لله.",
+      "fr": "Ses cinq premiers versets furent révélés dans la grotte de Hira en Ramadan de l'an 1, inaugurant la prophétie. La suite accompagna les premières hostilités d'Abû Jahl interdisant au Prophète ﷺ de prier près de la Kaaba, affirmant la primauté du savoir et de la soumission à Dieu.",
+      "en": "Its opening five verses were revealed in the Cave of Hira during Ramadan of Year 1, inaugurating prophethood. The remaining verses followed as Abu Jahl began obstructing the Prophet ﷺ from praying by the Ka'bah, grounding the mission in knowledge and devotion."
+    },
+    "القلم": {
+      "ar": "من أوائل ما نزل بمكة لتثبيت قلب النبي ﷺ حين اتهمه بعض زعماء قريش بالجنون. تدافع السورة عن خُلُقه العظيم وتضرب مثل أصحاب الجنة تحذيرًا للمترفين من الاغترار بالنعم ومنع حق الفقراء.",
+      "fr": "Parmi les toutes premières révélations mecquoises, elle console le Prophète ﷺ face aux accusations de folie lancées par des notables de Quraysh. Elle atteste de son caractère sublime et cite la parabole des propriétaires du verger pour mettre en garde contre l'orgueil et l'avarice.",
+      "en": "Among the earliest Meccan revelations, it comforts the Prophet ﷺ against Quraysh leaders' accusations of madness. It affirms his sublime character and recounts the parable of the garden owners to warn the affluent against arrogance and withholding charity."
+    },
+    "المزمل": {
+      "ar": "نزلت في مطلع الدعوة بمكة إعدادًا روحيًا للنبي ﷺ والمؤمنين الأوائل لحمل أعباء الرسالة. أمرت بقيام الليل وترتيل القرآن بتؤدة، ثم نزل آخر آية فيها لاحقًا تخفيفًا عن المؤمنين في قيام الليل.",
+      "fr": "Révélée à l'aube de la mission à La Mecque pour préparer spirituellement le Prophète ﷺ et les premiers croyants au poids du message. Elle prescrit la prière nocturne et la récitation posée du Coran, avant que son dernier verset n'allège plus tard cette obligation.",
+      "en": "Revealed at the dawn of the Meccan mission to fortify the Prophet ﷺ and early believers for the heavy trust ahead. It enjoins night vigil and measured recitation of the Qur'an, with its closing verse later easing the night-prayer requirement."
+    },
+    "المدثر": {
+      "ar": "نزلت بعد فترة وجيزة من انقطاع الوحي إيذانًا ببدء الإنذار والدعوة إلى التوحيد ونبذ الأوثان. وتردّ على طعن الوليد بن المغيرة في القرآن بعد أن سمعه وتحيّر في وصفه، مذكّرةً بمسؤولية كل نفس أمام الله.",
+      "fr": "Révélée après une brève pause de la révélation, elle marque le départ officiel de l'avertissement et de l'appel au monothéisme. Elle répond au dénigrement d'Al-Walîd ibn al-Mughîra contre le Coran et rappelle la responsabilité individuelle de chaque âme.",
+      "en": "Revealed after a brief pause in revelation, it launches the public call to warn humanity and renounce idols. It answers Al-Walid ibn al-Mughirah's dismissal of the Qur'an and underscores every soul's personal accountability before God."
+    },
+    "الفاتحة": {
+      "ar": "أولى السور الكاملة نزولًا في بدايات العهد المكي، وقد شُرعت لتكون ركنًا في كل صلاة يومية. تجمع في سبع آيات جوهر الرسالة: الحمد والرحمة ويوم الدين وإفراد الله بالعبادة والاستعانة وطلب الهداية.",
+      "fr": "Première sourate révélée intégralement dès le début de la période mecquoise, instituée comme pilier de chaque prière quotidienne. En sept versets, elle condense tout le message : louange, miséricorde, Jugement, adoration exclusive et quête de la voie droite.",
+      "en": "The first surah revealed in its entirety in early Makkah, established as the foundation of every daily prayer. In seven verses it distills the entire message: praise, mercy, judgment, exclusive worship, reliance on God, and seeking guidance."
+    },
+    "المسد": {
+      "ar": "نزلت عندما جهر النبي ﷺ بالدعوة على جبل الصفا ودعا عشيرته الأقربين، فقاطعه عمه أبو لهب قائلًا: «تبًّا لك». فجاءت السورة ردًا حاسمًا على عدائه السافر هو وزوجته أم جميل التي كانت تؤذي النبي ﷺ.",
+      "fr": "Révélée lorsque le Prophète ﷺ lança l'appel public depuis le mont Safa et que son oncle Abû Lahab l'interrompit avec mépris. Elle répond fermement à son hostilité ouverte et à celle de son épouse Umm Jamîl, qui persécutait le Prophète ﷺ.",
+      "en": "Revealed when the Prophet ﷺ proclaimed his message from Mount Safa and his uncle Abu Lahab publicly cursed him. It delivers a decisive rebuke to his open hostility and that of his wife Umm Jamil, who harassed the Prophet ﷺ."
+    },
+    "التكوير": {
+      "ar": "سورة مكية مبكرة تهزّ وجدان السامعين بمشاهد انقلاب الكون يوم القيامة ووقف وأد البنات في الجاهلية. ثم تقسم بالآيات الكونية على صدق جبريل عليه السلام وصدق الرسول ﷺ وأن القرآن ذكرٌ للعالمين.",
+      "fr": "Sourate mecquoise précoce qui saisit les cœurs par les bouleversements cosmiques du Jour dernier et dénonce l'infanticide des filles à l'époque préislamique. Elle atteste ensuite par des serments cosmiques la véracité de Gabriel et du Messager ﷺ.",
+      "en": "An early Meccan surah vividly depicting the cosmic upheaval of the Last Day and condemning pre-Islamic female infanticide. It then swears by celestial signs to confirm the trustworthiness of Gabriel and the Prophet ﷺ."
+    },
+    "الأعلى": {
+      "ar": "نزلت في السنوات الأولى بمكة لتطمين النبي ﷺ بأن الله سيُقرئه القرآن فلا ينساه وييسّر له طريق الدعوة. وتربط بين تنزيه الله والتذكير بالآخرة، مؤكدةً أن هذا الجوهر جاء في صحف إبراهيم وموسى عليهما السلام.",
+      "fr": "Révélée dans les premières années mecquoises pour rassurer le Prophète ﷺ : Dieu grave le Coran en sa mémoire et facilite sa voie. Elle lie la glorification de Dieu au rappel de l'Au-delà, en continuité avec les feuillets d'Abraham et de Moïse.",
+      "en": "Revealed in the early Meccan years to reassure the Prophet ﷺ that God will preserve his recitation and ease his path. It unites glorifying God with mindfulness of the Hereafter, echoing the earlier scriptures of Abraham and Moses."
+    },
+    "الليل": {
+      "ar": "نزلت في بواكير الدعوة بمكة لتبيّن تباين سعي الناس بين من يُنفق ابتغاء وجه الله ومن يبخل ويستغني. وارتبطت في السيرة بسيرة أبي بكر الصديق رضي الله عنه في إعتاق المستضعفين كبلال في سبيل الله وحده.",
+      "fr": "Révélée aux débuts de La Mecque, elle contraste les chemins humains : celui qui donne par piété face à l'avare suffisant. La Sîra la relie notamment à Abû Bakr affranchissant des esclaves persécutés comme Bilâl pour la seule satisfaction de Dieu.",
+      "en": "Revealed in early Makkah, it contrasts diverging human paths: the generous believer versus the miserly and self-satisfied. Classical Sirah links its closing praise to Abu Bakr freeing persecuted enslaved believers like Bilal purely for God's pleasure."
+    },
+    "الفجر": {
+      "ar": "مكية مبكرة تستحضر مصارع الأمم المتجبرة كعادٍ وثمود وفرعون لتنبيه قريش إلى عاقبة الطغيان. وتنتقد أكل التراث وإهمال اليتيم والمسكين في مجتمع مكة، وتختم بنداء الطمأنينة للنفس المؤمنة الراضية.",
+      "fr": "Sourate mecquoise précoce évoquant la chute des peuples tyranniques ('Ad, Thamûd, Pharaon) pour avertir Quraysh. Elle dénonce l'accaparement des héritages et l'abandon de l'orphelin dans la société mecquoise, avant de saluer l'âme apaisée.",
+      "en": "An early Meccan surah recalling the downfall of arrogant powers—'Ad, Thamud, and Pharaoh—as a warning to Quraysh. It criticizes Meccan greed and neglect of orphans and the poor, closing with a serene call to the tranquil soul."
+    },
+    "الضحى": {
+      "ar": "نزلت عقب انقطاع قصير للوحي أثار ألمًا في نفس النبي ﷺ وتعييرًا من بعض المشركين بأن ربه قد ودّعه. فجاءت مفعمة بالحنان الإلهي تذكّره برعاية الله له يتيمًا وحائرًا ومُعيلًا، وتأمره بالرفق باليتيم والسائل.",
+      "fr": "Révélée après une brève interruption de la révélation qui peina le Prophète ﷺ et suscita les railleries de ses adversaires. Empreinte de tendresse divine, elle lui rappelle la sollicitude de Dieu depuis son enfance d'orphelin et l'invite à la bonté envers les vulnérables.",
+      "en": "Revealed after a brief pause in revelation that saddened the Prophet ﷺ and prompted taunts that his Lord had forsaken him. Filled with divine tenderness, it recalls God's lifelong care for him as an orphan and calls for gentleness toward the vulnerable."
+    },
+    "الشرح": {
+      "ar": "نزلت تاليةً لسورة الضحى في مستهل العهد المكي استكمالًا لبشارتها وتثبيتها للنبي ﷺ. تعده برفع ذكره وتؤكد القاعدة القرآنية الراسخة أن مع العسر يسرًا، داعيةً إياه إلى دوام الاجتهاد في العبادة والدعوة.",
+      "fr": "Révélée dans le prolongement immédiat d'Ad-Duhâ au début de la mission mecquoise pour prolonger le réconfort prophétique. Elle promet l'élévation de sa renommée, affirme qu'après toute difficulté vient une facilité, et l'exhorte à la persévérance spirituelle.",
+      "en": "Revealed right after Ad-Duha in early Makkah to continue reassuring the Prophet ﷺ. It promises the elevation of his mention, affirms that ease accompanies every hardship, and encourages constant devotion after each effort."
+    },
+    "العصر": {
+      "ar": "من أوجز السور المكية المبكرة وأجمعها لمنهج النجاة في مجتمع مكة الغافل عن الآخرة. تحصر الخروج من الخسران في أربعة أسس متكاملة: الإيمان والعمل الصالح والتواصي بالحق والتواصي بالصبر.",
+      "fr": "L'une des plus brèves et denses sourates du début de La Mecque, résumant la voie du salut face à l'insouciance ambiante. Elle définit quatre piliers indissociables pour échapper à la perte : foi, œuvres vertueuses, exhortation mutuelle à la vérité et à la patience.",
+      "en": "One of the briefest yet most comprehensive early Meccan surahs, charting salvation amid heedlessness. It anchors success in four inseparable pillars: faith, righteous deeds, and mutual counsel to truth and steadfast patience."
+    },
+    "العاديات": {
+      "ar": "مكية مبكرة تستفتح بصورة خيل الغارة المندفعة التي كان العرب يألفونها لتقرّب معنى التسرع في طلب الدنيا. وتكشف جحود الإنسان لنعم ربه وشغفه بالمال، مذكّرةً بيوم تُبعثر فيه القبور وتُكشف السرائر.",
+      "fr": "Sourate mecquoise précoce s'ouvrant sur l'image saisissante des coursiers lancés au galop, familière aux Arabes, pour illustrer l'avidité humaine. Elle dévoile l'ingratitude envers Dieu et l'attachement aux biens face au Jour où les cœurs seront mis à nu.",
+      "en": "An early Meccan surah opening with the striking image of charging warhorses to mirror human haste for worldly gain. It exposes ingratitude toward God and fierce love of wealth before the Day when inner secrets are laid bare."
+    },
+    "الكوثر": {
+      "ar": "نزلت بمكة حين توفي أبناء النبي ﷺ الذكور فعَيّره بعض زعماء قريش كالعاص بن وائل بأنه «أبتر» لا عقب له. فبشّره الله بالخير الكثير ونهر الكوثر، وأخبر أن شانئه هو المقطوع الذكر، وأمره بالصلاة والنحر.",
+      "fr": "Révélée à La Mecque après le décès des fils du Prophète ﷺ, lorsque des notables comme Al-'Âs ibn Wâ'il le raillèrent comme « sans postérité ». Dieu lui promet une abondance immense (Al-Kawthar) et annonce que ce sont ses détracteurs qui tomberont dans l'oubli.",
+      "en": "Revealed in Makkah after the passing of the Prophet's ﷺ infant sons, when opponents like Al-'As ibn Wa'il mocked him as cut off without legacy. God promises him abundant goodness (Al-Kawthar), declaring that his detractors—not he—will be forgotten."
+    },
+    "التكاثر": {
+      "ar": "نزلت في السنوات الأولى بمكة معالجةً لظاهرة التفاخر بالأموال والأنساب والأعداد بين بطون قريش حتى قبور أسلافهم. وتحذرهم من أن هذا التنافس يلهيهم عن الغاية الكبرى حتى يقفوا أمام السؤال عن النعيم.",
+      "fr": "Révélée tôt à La Mecque pour dénoncer la rivalité ostentatoire des clans de Quraysh en richesses, lignages et nombre, jusqu'à compter leurs morts. Elle avertit que cette course distrait les hommes de l'essentiel jusqu'au compte rendu de chaque bienfait.",
+      "en": "Revealed in early Makkah to confront Quraysh clans competing over wealth, lineage, and numbers—even boasting over their dead. It warns that this obsession distracts humanity until the inevitable reckoning over every blessing."
+    },
+    "الماعون": {
+      "ar": "مكية مبكرة تربط بين التكذيب بالدين وبين القسوة الاجتماعية في مكة: دفع اليتيم وعدم الحض على إطعام المسكين. كما تحذر من صلاة الرياء والغفلة ومنع أبسط أوجه العون بين الناس.",
+      "fr": "Sourate mecquoise précoce liant le rejet de la foi à la dureté sociale : repousser l'orphelin et négliger le pauvre. Elle met aussi en garde contre la prière ostentatoire et le refus des plus simples gestes d'entraide quotidienne.",
+      "en": "An early Meccan surah linking denial of judgment to social cruelty: mistreating orphans and ignoring the hungry. It equally condemns ostentatious, heedless prayer and withholding the simplest acts of neighborly kindness."
+    },
+    "الكافرون": {
+      "ar": "نزلت بمكة حين عرض بعض سادة قريش مساومة النبي ﷺ على أن يعبد آلهتهم عامًا ويعبدوا إلهه عامًا. فجاءت فاصلةً حاسمةً في التوحيد ترفض أي مساومة عقدية، وتقرر بوضوح مبدأ عدم الإكراه: «لكم دينكم ولي دين».",
+      "fr": "Révélée à La Mecque lorsque des chefs de Quraysh proposèrent un compromis religieux : adorer leurs idoles un an contre leur adoration de Dieu l'année suivante. Elle tranche fermement en faveur d'un monothéisme sans compromis tout en affirmant la séparation claire des voies.",
+      "en": "Revealed in Makkah when Quraysh leaders proposed a compromise of alternating worship between their idols and God. It draws an uncompromising boundary for pure monotheism while clearly affirming separation of paths: 'To you your religion, and to me mine.'"
+    },
+    "الفيل": {
+      "ar": "نزلت بمكة لتذكّر قريشًا بواقعة أصحاب الفيل التي حدثت عام مولد النبي ﷺ حين صدّ الله جيش أبرهة عن الكعبة. وهي تذكيرٌ بنعمة الله عليهم وقدرته على حماية بيته وإهلاك المتجبرين.",
+      "fr": "Révélée à La Mecque pour rappeler à Quraysh l'épisode de l'Éléphant, survenu l'année de la naissance du Prophète ﷺ, lorsque Dieu protégea la Kaaba contre l'armée d'Abraha. Un rappel poignant de la providence divine et de sa puissance sur les tyrans.",
+      "en": "Revealed in Makkah to remind Quraysh of the Year of the Elephant—the year of the Prophet's ﷺ birth—when God shielded the Ka'bah from Abraha's army. It recalls divine favor upon Makkah and God's power over every aggressor."
+    },
+    "الفلق": {
+      "ar": "إحدى المعوذتين، نزلت لتعليم النبي ﷺ والمؤمنين اللجوء إلى الله وحده في دفع الشرور الظاهرة والخفية. تستعيذ برب الصبح من شر المخلوقات وظلمة الليل والسحر والحسد، ترسيخًا للتوكل الخالص.",
+      "fr": "Première des deux sourates protectrices (Al-Mu'awwidhatân), elle enseigne au Prophète ﷺ et aux croyants à chercher refuge auprès de Dieu seul contre les maux visibles et cachés : nuit, sorcellerie et envie, ancrant une confiance absolue en Lui.",
+      "en": "The first of the two protective surahs (Al-Mu'awwidhatan), teaching the Prophet ﷺ and believers to seek refuge in God alone from seen and unseen harms—darkness, sorcery, and envy—deepening pure reliance on Him."
+    },
+    "الناس": {
+      "ar": "ثانية المعوذتين، تكمل سورة الفلق بالاستعاذة برب الناس ومالكهم وإلههم من الشر الداخلي المتمثل في الوسواس الخنّاس. وتمنح المؤمن حصنًا نفسيًا وروحيًا أمام وساوس الشيطان من الجنة والناس.",
+      "fr": "Seconde des deux sourates protectrices, complétant Al-Falaq par le recours au Seigneur, Roi et Dieu des hommes contre le mal intérieur : les suggestions insidieuses du tentateur. Elle offre au croyant un rempart spirituel face aux murmures des démons et des hommes.",
+      "en": "The second protective surah, complementing Al-Falaq by seeking refuge in the Lord, Sovereign, and God of humanity against inner harm: the retreating whisperer. It equips the believer with spiritual resilience against evil prompts from jinn and people."
+    },
+    "الإخلاص": {
+      "ar": "نزلت بمكة جوابًا عن سؤال المشركين للنبي ﷺ: «انسب لنا ربك»، فجاءت تعريفًا جامعًا صافيًا بالتوحيد. تنفي عن الله الشريك والوالد والولد والكفء، حتى عدّها النبي ﷺ تعدل ثلث القرآن في معناها.",
+      "fr": "Révélée à La Mecque en réponse aux polythéistes demandant au Prophète ﷺ de « décrire la généalogie de son Seigneur ». Elle livre la définition la plus pure du monothéisme — Dieu Unique, Absolu, sans ascendance ni descendance — équivalant au tiers du Coran par sa portée.",
+      "en": "Revealed in Makkah when polytheists asked the Prophet ﷺ to describe the lineage of his Lord. It presents the purest statement of divine oneness—eternal, unbegotten, and incomparable—described by the Prophet ﷺ as equal to a third of the Qur'an in meaning."
+    },
+    "النجم": {
+      "ar": "نزلت نحو السنة الخامسة بمكة، وكانت أول سورة جهر بها النبي ﷺ عند الكعبة وسجد عند ختامها فسجد المسلمون ومن حضر. تثبت صدق الوحي ورؤية جبريل وتبطل مزاعم الشفاعة بالأوثان الكبرى كاللات والعزى ومناة.",
+      "fr": "Révélée vers l'an 5 à La Mecque, première sourate récitée à haute voix par le Prophète ﷺ près de la Kaaba et close par une prosternation qui bouleversa l'assemblée. Elle confirme l'authenticité de la révélation et réfute le culte d'Al-Lât, Al-'Uzzâ et Manât.",
+      "en": "Revealed around Year 5 in Makkah, the first surah the Prophet ﷺ recited aloud at the Ka'bah, ending with a prostration that moved the entire gathering. It affirms genuine revelation and dismantles claims around idols like Al-Lat, Al-'Uzza, and Manat."
+    },
+    "عبس": {
+      "ar": "نزلت بمكة في عتاب لطيف للنبي ﷺ حين أقبل الصحابي الكفيف عبد الله بن أم مكتوم يسترشده بينما كان ﷺ منشغلًا بدعوة بعض سادة قريش. فقررت ميزان الإسلام الراسخ: الكرامة بالتقوى وطلب الهدى لا بالجاه والمكانة.",
+      "fr": "Révélée à La Mecque lors d'un délicat reproche adressé au Prophète ﷺ lorsque le compagnon aveugle 'Abd Allâh ibn Umm Maktûm vint l'interroger pendant qu'il s'entretenait avec des chefs de Quraysh. Elle établit la mesure islamique : la valeur réside dans la piété, non le rang social.",
+      "en": "Revealed in Makkah as a gentle correction to the Prophet ﷺ when the blind companion 'Abd Allah ibn Umm Maktum sought guidance while he was addressing Quraysh elders. It establishes Islam's timeless standard: worth lies in sincerity and piety, not worldly status."
+    },
+    "القدر": {
+      "ar": "سورة مكية تحتفي بليلة القدر في رمضان التي أُنزل فيها القرآن هدىً للناس، وتصفها بأنها خيرٌ من ألف شهر. تغرس في قلوب المؤمنين الأوائل عظمة هذا الكتاب وسكينة ليلته التي تتنزل فيها الملائكة بالسلام.",
+      "fr": "Sourate mecquoise célébrant la Nuit du Destin (Laylat al-Qadr) en Ramadan, durant laquelle descendit le Coran, meilleure que mille mois. Elle ancre chez les premiers croyants la majesté de cette révélation et la paix qui enveloppe cette nuit bénie.",
+      "en": "A Meccan surah celebrating the Night of Decree (Laylat al-Qadr) in Ramadan, when the Qur'an was sent down—a night better than a thousand months. It instills reverence for the revelation and the peace descending with the angels until dawn."
+    },
+    "الشمس": {
+      "ar": "مكية تفتتح بسلسلة من سبعة أقسام كونية غير مسبوقة لتربط نظام الكون بنظام النفس البشرية. تؤكد أن الفلاح في تزكية النفس، وتضرب مثل ثمود التي كذّبت صالحًا وعقرت الناقة فأهلكها الله بطغيانها.",
+      "fr": "Sourate mecquoise inaugurée par une série unique de sept serments cosmiques reliant l'ordre de l'univers à celui de l'âme humaine. Elle affirme que le salut réside dans la purification intérieure et rappelle le châtiment des Thamûd après le meurtre de la chamelle.",
+      "en": "A Meccan surah opening with an unmatched sequence of seven cosmic oaths linking universal order to the human soul. It declares that success lies in purifying the soul and cites Thamud's destruction after defying Prophet Salih."
+    },
+    "البروج": {
+      "ar": "نزلت مع اشتداد تعذيب المستضعفين من المسلمين في مكة لتسليتهم بقصة أصحاب الأخدود الذين ثَبتوا على إيمانهم أمام النار. وتؤكد أن الله شهيدٌ مطّلع، وأن العاقبة للمؤمنين الصابرين كما أهلك الله فرعون وثمود.",
+      "fr": "Révélée tandis que la persécution des musulmans vulnérables s'intensifiait à La Mecque, elle les réconforte par le récit des Gens du Fossé, demeurés fermes face au feu. Elle rappelle que Dieu voit tout et que la victoire finale appartient aux croyants patients.",
+      "en": "Revealed as persecution of vulnerable Muslims intensified in Makkah, comforting them with the story of the People of the Trench who stood firm before the fire. It assures believers that God witnesses all and vindicates the steadfast."
+    },
+    "التين": {
+      "ar": "مكية تقسم بمواطن النبوات الكبرى (التين والزيتون وطور سينين ومكة البلد الأمين) لتربط رسالة الإسلام بسلسلة الوحي. وتقرر أن الإنسان خُلق في أحسن تقويم، وأن بقاءه على فطرته لا يكون إلا بالإيمان والعمل الصالح.",
+      "fr": "Sourate mecquoise jurant par les hauts lieux de la prophétie (Terre sainte, mont Sinaï, La Mecque) pour inscrire l'islam dans la lignée des révélations. Elle affirme que l'être humain fut créé dans la plus belle harmonie, préservée par la foi et le bien.",
+      "en": "A Meccan surah swearing by sacred lands of prophecy—the fig and olive lands, Mount Sinai, and secure Makkah—linking Islam to earlier revelations. It affirms humanity's noble creation, upheld only through faith and righteous action."
+    },
+    "قريش": {
+      "ar": "مكية تذكّر قبيلة قريش بنعمة الأمن والرزق عبر رحلتي التجارة في الشتاء إلى اليمن وفي الصيف إلى الشام بفضل جوارهم للبيت الحرام. وتدعوهم اعترافًا بهذه النعمة إلى إفراد رب الكعبة بالعبادة.",
+      "fr": "Sourate mecquoise rappelant à la tribu de Quraysh le privilège de sa sécurité et de sa prospérité grâce aux caravanes d'hiver vers le Yémen et d'été vers la Syrie, sous la protection du Sanctuaire. Par gratitude, elle les appelle à n'adorer que le Seigneur de la Kaaba.",
+      "en": "A Meccan surah reminding Quraysh of their safety and prosperity through winter trade to Yemen and summer journeys to Syria under the sanctuary's protection. In gratitude for food and security, it calls them to worship the Lord of the Ka'bah alone."
+    },
+    "القارعة": {
+      "ar": "مكية مبكرة توقظ القلوب الغافلة بصورة اليوم الذي يقرع الأسماع فتتطاير الناس كالفراش وتصير الجبال كالصوف المنفوش. وتلخص مصير الإنسان في ميزان الأعمال: ثقل الموازين يقود إلى عيشة راضية وخفتها إلى الهاوية.",
+      "fr": "Sourate mecquoise précoce éveillant les consciences par l'image du Fracas final où les hommes s'éparpillent tels des papillons et les montagnes deviennent laine cardée. Elle résume la destinée humaine à la balance des œuvres : félicité ou abîme.",
+      "en": "An early Meccan surah awakening heedless hearts with the Striking Hour, when people scatter like moths and mountains turn to carded wool. It distills human destiny into the Scales of deeds: a life of contentment or the abyss."
+    },
+    "القيامة": {
+      "ar": "مكية تناقش إنكار قريش للبعث بعد تحول العظام رميمًا، مؤكدةً قدرة الله على تسوية البنان الدقيق. وفي وسطها تطمينٌ للنبي ﷺ ألا يعجل بتحريك لسانه عند نزول الوحي، لأن الله تكفّل بجمعه وبيانه.",
+      "fr": "Sourate mecquoise répondant au scepticisme de Quraysh envers la résurrection, soulignant que Dieu peut même reconstituer jusqu'aux empreintes des doigts. En son cœur, elle rassure le Prophète ﷺ de ne pas hâter sa récitation lors de la révélation, Dieu se portant garant de sa conservation.",
+      "en": "A Meccan surah addressing Quraysh's disbelief in resurrection, noting God's power to restore even human fingertips. At its center, it reassures the Prophet ﷺ not to rush his tongue during revelation, as God guarantees its preservation and clarity."
+    },
+    "الهمزة": {
+      "ar": "نزلت بمكة في مواجهة زعماء الثراء والسخرية الذين كانوا يطعنون في النبي ﷺ والمؤمنين بألسنتهم وإيماءاتهم ويتوهمون أن أموالهم تُخلّدهم. فتتوعد هذا السلوك بنار الحُطمة التي تطّلع على الأفئدة.",
+      "fr": "Révélée à La Mecque face aux notables fortunés qui calomniaient le Prophète ﷺ et les croyants par gestes et sarcasmes, persuadés que leur richesse les rendait immortels. Elle avertit ces railleurs du feu dévorant qui pénètre jusqu'aux cœurs.",
+      "en": "Revealed in Makkah confronting wealthy mockers who slandered the Prophet ﷺ and believers with gestures and scorn, imagining their hoarded wealth made them immortal. It warns them of the Crushing Fire that reaches the very hearts."
+    },
+    "المرسلات": {
+      "ar": "مكية نزلت قبل الهجرة بأعوام لتثبيت حقيقة يوم الفصل عبر إيقاع مهيب يتكرر فيه «ويلٌ يومئذٍ للمكذبين». تعرض آيات الله في خلق الإنسان والأرض والجبال والماء، وتقيم الحجة على المعرضين عن القرآن.",
+      "fr": "Sourate mecquoise qui ancre la certitude du Jour du Tri à travers le refrain solennel « Malheur, ce jour-là, aux négateurs ! ». Elle déploie les signes divins dans la création de l'homme, de la terre et des eaux pour interpeller ceux qui se détournent du Coran.",
+      "en": "A Meccan surah cementing the certainty of the Day of Sorting through the solemn refrain 'Woe that Day to the deniers.' It points to God's signs in human creation, mountains, and fresh water to confront those who reject the Qur'an."
+    },
+    "ق": {
+      "ar": "مكية كان النبي ﷺ يكثر من قراءتها على المنبر يوم الجمعة لجزالتها وعمق تذكيرها بالبعث والموت. تردّ على استغراب المشركين من نبيٍّ منهم ومن البعث، وتذكّر برقابة الملكين على كل لفظ ومشهد الاحتضار والحشر.",
+      "fr": "Sourate mecquoise que le Prophète ﷺ aimait réciter lors du sermon du vendredi pour la force de son rappel de la mort et de la résurrection. Elle répond à l'étonnement des polythéistes devant un prophète issu d'eux-mêmes et rappelle la vigilance constante des anges scribes.",
+      "en": "A Meccan surah the Prophet ﷺ frequently recited in Friday sermons for its vivid reminder of death and resurrection. It answers disbelief in a human messenger and life after death, reminding every person of the two recording angels."
+    },
+    "البلد": {
+      "ar": "مكية تقسم بمكة المكرمة ومقام النبي ﷺ فيها، وتقرر أن طبيعة الحياة الدنيا مشقةٌ وابتلاء. وتعرض «العقبة» التي يتجاوز بها المؤمن الأنانية: فكّ الرقاب وإطعام اليتيم والمسكين في أيام المجاعة مع الصبر والرحمة.",
+      "fr": "Sourate mecquoise jurant par la cité sacrée de La Mecque où réside le Prophète ﷺ et rappelant que la vie terrestre est épreuve. Elle montre la « voie escarpée » qui élève l'homme au-dessus de l'égoïsme : affranchir les captifs, nourrir l'orphelin et le pauvre, avec patience et compassion.",
+      "en": "A Meccan surah swearing by sacred Makkah where the Prophet ﷺ dwells, affirming that earthly life entails struggle. It defines the 'steep path' of moral elevation: freeing captives, feeding orphans and the needy in times of famine, and counseling patience and mercy."
+    },
+    "الطارق": {
+      "ar": "مكية تقسم بالسماء والنجم الثاقب على أن لكل نفسٍ حافظًا، وتدعو الإنسان للنظر في أصل خلقه الضعيف لإدراك قدرة الله على إعادته. وتطئن النبي ﷺ أمام كيد قريش بأن كيدهم مهزوم أمام وعد الله.",
+      "fr": "Sourate mecquoise jurant par le ciel et l'astre perçant que toute âme est surveillée, invitant l'homme à méditer son humble origine pour saisir la puissance de la résurrection. Elle apaise le Prophète ﷺ face aux complots de Quraysh : leurs ruses seront déjouées.",
+      "en": "A Meccan surah swearing by the sky and the piercing star that every soul has a watcher, urging reflection on humanity's humble origin to grasp resurrection. It reassures the Prophet ﷺ amid Quraysh's plots that their schemes will fail."
+    },
+    "القمر": {
+      "ar": "نزلت بمكة قبيل منتصف العهد المكي مرتبطةً بآية انشقاق القمر التي رآها أهل مكة فأعرض بعضهم وقالوا «سحرٌ مستمر». وتستعرض إهلاك المكذبين من قوم نوح وعاد وثمود ولوط وآل فرعون، وتؤكد أن القرآن مُيسّر للذكر.",
+      "fr": "Révélée vers le milieu de la période mecquoise en lien avec le signe de la fente de la lune, que certains notables écartèrent comme de la « magie ». Elle rappelle le sort des peuples rebelles (Noé, 'Ad, Thamûd, Loth, Pharaon) tout en répétant que le Coran a été rendu facile à méditer.",
+      "en": "Revealed around mid-Makkah in connection with the splitting of the moon, which skeptics dismissed as passing magic. It recounts the ruin of defiant nations—Noah's people, 'Ad, Thamud, Lot, and Pharaoh—while repeating that the Qur'an is made easy for remembrance."
+    },
+    "ص": {
+      "ar": "نزلت في السنة الخامسة تقريبًا عندما اشتد جدال زعماء قريش وتعجّبهم من توحيد الآلهة في إله واحد. تُسلّي النبي ﷺ بقصص داود وسليمان وأيوب عليهم السلام في الصبر والأوبة إلى الله، وتحكي أصل عداوة إبليس لآدم.",
+      "fr": "Révélée vers l'an 5 alors que les chefs de Quraysh s'indignaient de voir leurs multiples idoles réduites à un Dieu Unique. Elle soutient le Prophète ﷺ par les récits de David, Salomon et Job — modèles d'endurance et de retour à Dieu — et évoque l'origine de l'orgueil d'Iblîs.",
+      "en": "Revealed around Year 5 as Quraysh leaders bristled at replacing many idols with One God. It fortifies the Prophet ﷺ through the stories of David, Solomon, and Job—exemplars of patience and repentance—and recalls the root of Iblis's arrogance."
+    },
+    "الأعراف": {
+      "ar": "من أطول السور المكية وأعمقها في تأصيل الصراع بين الحق والباطل منذ آدم وإبليس، مرورًا بنوح وهود وصالح ولوط وشعيب وموسى. نُزلت لتثبيت النبي ﷺ وتقرير الميثاق الفطري على التوحيد وبشارة التوراة والإنجيل بالنبي الأمي ﷺ.",
+      "fr": "L'une des plus longues sourates mecquoises, retraçant le conflit entre vérité et égarement depuis Adam et Iblîs jusqu'à Noé, Hûd, Sâlih, Loth, Shu'ayb et Moïse. Elle consolide le Prophète ﷺ, rappelle le pacte primordial du monothéisme et mentionne son annonce dans la Torah et l'Évangile.",
+      "en": "One of the longest Meccan surahs, tracing the struggle between truth and falsehood from Adam and Iblis through Noah, Hud, Salih, Lot, Shu'ayb, and Moses. It strengthens the Prophet ﷺ, recalls humanity's primordial covenant, and notes his foretelling in earlier scriptures."
+    },
+    "الجن": {
+      "ar": "نزلت نحو السنة العاشرة بمكة، بعد رحلة الطائف المؤلمة حين استمع نفرٌ من الجن إلى النبي ﷺ وهو يصلي ببطن نخلة فآمنوا وولّوا إلى قومهم منذرين. فجاءت بشارةً ومواساةً له بأن دعوته تتجاوز حدود قريش.",
+      "fr": "Révélée vers l'an 10, après le douloureux voyage de Tâ'if, lorsqu'un groupe de djinns écouta le Prophète ﷺ prier dans la vallée de Nakhla, crut au message et repartit avertir les siens. Un baume prophétique confirmant que la révélation dépasse l'hostilité de Quraysh.",
+      "en": "Revealed around Year 10 after the painful journey to Ta'if, when a group of jinn overheard the Prophet ﷺ reciting in the valley of Nakhlah, believed, and returned to warn their people. It brought timely solace that his message reached far beyond Quraysh."
+    },
+    "يس": {
+      "ar": "مكية عُرفت في التراث بقلب القرآن، نزلت وسط تكذيب قريش لتؤكد صدق رسالة النبي ﷺ عبر قصة أصحاب القرية والرجل الناصح. وتقيم الأدلة الكونية الباهرة على البعث وإحياء الأرض الميتة، فتغرس الطمأنينة واليقين.",
+      "fr": "Sourate mecquoise surnommée « le cœur du Coran », révélée face à l'incrédulité de Quraysh pour affermir la mission du Prophète ﷺ par le récit des habitants de la cité et de l'homme sincère. Elle déploie les signes cosmiques de la résurrection avec une force apaisante.",
+      "en": "A Meccan surah cherished as 'the heart of the Qur'an,' revealed amid Quraysh's denial to affirm the Prophet's ﷺ mission through the story of the town's messengers and the believing man. Its sweeping cosmic signs cultivate deep certainty in resurrection."
+    },
+    "الفرقان": {
+      "ar": "نزلت في منتصف العهد المكي ردًّا على شبهات قريش حول نزول القرآن منجّمًا وبشرية الرسول ﷺ الذي يأكل الطعام ويمشي في الأسواق. وتختم بلوحة مشرقة لصفات «عباد الرحمن» في التواضع والرحمة والعدل وبناء الأسرة.",
+      "fr": "Révélée à mi-parcours à La Mecque pour réfuter les objections de Quraysh sur la révélation progressive et l'humanité du Messager ﷺ. Elle s'achève par le portrait lumineux des « serviteurs du Tout Miséricordieux », marqués par l'humilité, la clémence et la droiture.",
+      "en": "Revealed in mid-Makkah answering Quraysh's objections to gradual revelation and a human messenger who walks in marketplaces. It culminates in the radiant portrait of the 'servants of the Most Merciful,' defined by humility, mercy, and moral balance."
+    },
+    "فاطر": {
+      "ar": "مكية تفتح بالثناء على الله بديع السماوات والأرض وجاعل الملائكة رسلًا، لتصرف القلب عن أوهام الشرك إلى خالق النعم كلها. وتواسي النبي ﷺ ألا يذهب نفسه حسراتٍ على المكذبين، وتبرز دور العلماء في خشية الله.",
+      "fr": "Sourate mecquoise s'ouvrant sur la louange du Créateur des cieux et des anges afin de détourner le cœur des idoles vers la Source unique de toute grâce. Elle console le Prophète ﷺ de ne pas se consumer de chagrin pour les négateurs et exalte la crainte révérencielle des savants.",
+      "en": "A Meccan surah opening with praise for the Originator of the heavens and angels, turning hearts from idols to the sole Source of grace. It consoles the Prophet ﷺ not to grieve himself to ruin over deniers and highlights the awe of true scholars."
+    },
+    "مريم": {
+      "ar": "نزلت قبيل الهجرة الأولى إلى الحبشة في السنة الخامسة، فقرأ جعفر بن أبي طالب صدرها على النجاشي فبكى وأمّن المسلمين. وتستعرض رحمة الله في قصص زكريا ومريم وعيسى وإبراهيم عليهم السلام، وتنزّه الله عن اتخاذ الولد.",
+      "fr": "Révélée peu avant la première émigration en Abyssinie (an 5) ; Ja'far ibn Abî Tâlib en récita le début devant le Négus, qui pleura et protégea les musulmans. Elle célèbre la miséricorde divine à travers Zacharie, Marie, Jésus et Abraham, tout en affirmant la transcendance absolue de Dieu.",
+      "en": "Revealed shortly before the first migration to Abyssinia (Year 5); Ja'far ibn Abi Talib recited its opening before the Negus, moving him to tears and securing asylum. It celebrates divine mercy in the stories of Zechariah, Mary, Jesus, and Abraham while affirming God's transcendence."
+    },
+    "طه": {
+      "ar": "نزلت نحو السنة السادسة بمكة، وكانت سببًا في إسلام عمر بن الخطاب رضي الله عنه حين سمع صدرها في بيت أخته فاطمة. تفتتح بتخفيف المشقة عن النبي ﷺ ثم تفصّل قصة موسى عليه السلام منذ الوادي المقدس حتى مواجهة فرعون.",
+      "fr": "Révélée vers l'an 6 à La Mecque, son écoute chez sa sœur Fâtima bouleversa 'Umar ibn al-Khattâb et conduisit à sa conversion. Elle apaise le Prophète ﷺ puis développe le récit de Moïse, de la vallée sacrée jusqu'à sa confrontation avec Pharaon.",
+      "en": "Revealed around Year 6 in Makkah; hearing its opening verses at his sister Fatimah's home deeply moved 'Umar ibn al-Khattab to embrace Islam. It comforts the Prophet ﷺ and unfolds Moses's journey from the sacred valley to confronting Pharaoh."
+    },
+    "الواقعة": {
+      "ar": "مكية تصوّر انقسام البشرية يوم القيامة إلى ثلاثة أصناف: السابقين وأصحاب اليمين وأصحاب الشمال، تحفيزًا للمؤمنين في ظل التضييق. وتحتجّ بالخلق والزرع والماء والنار على قدرة الله، وتؤكد طهارة القرآن وعظمة مصدره.",
+      "fr": "Sourate mecquoise présentant le partage de l'humanité au Jour dernier en trois groupes — les devanciers, les gens de la droite et ceux de la gauche — pour galvaniser les croyants sous la pression. Elle fonde la foi en la résurrection sur la création, les récoltes, l'eau et le feu.",
+      "en": "A Meccan surah portraying humanity's division on the Last Day into three groups—the foremost, companions of the right, and companions of the left—energizing believers under pressure. It grounds resurrection in creation, crops, water, and fire."
+    },
+    "الشعراء": {
+      "ar": "نزلت في ذروة الجدل المكي وتواسي النبي ﷺ من شدة حزنه على إعراض قومه، عبر سبع قصص متتالية للأنبياء تتكرر فيها سنة النجاة للمؤمنين وهلاك المكذبين. وتنفي عن القرآن كونه شعرًا أو كهانةً وتقرر أمانة الروح الأمين.",
+      "fr": "Révélée au cœur de la controverse mecquoise, elle console le Prophète ﷺ accablé par le refus des siens à travers sept récits prophétiques répétés où les croyants sont sauvés. Elle distingue nettement le Coran de la poésie et de la divination.",
+      "en": "Revealed amid heated Meccan opposition, consoling the Prophet ﷺ for his grief over his people's rejection through seven parallel prophetic narratives of deliverance. It clearly distinguishes the Qur'an from poetry and soothsaying."
+    },
+    "النمل": {
+      "ar": "مكية تتكامل مع الشعراء والقصص في تثبيت الوحي وبشارة المؤمنين خلال سنوات الدعوة الصعبة بمكة. تبرز نعمة العلم والشكر في قصة سليمان وملكة سبأ والهدهد والنملة، إلى جانب مشاهد من قصص موسى وصالح ولوط.",
+      "fr": "Sourate mecquoise formant un triptyque avec Les Poètes et Le Récit pour affermir la foi durant les années difficiles. Elle met en lumière la science et la gratitude à travers Salomon, la reine de Saba, la huppe et la fourmi, aux côtés de Moïse, Sâlih et Loth.",
+      "en": "A Meccan surah paired with Ash-Shu'ara' and Al-Qasas to fortify believers during trying years. It highlights wisdom and gratitude through Solomon, the Queen of Sheba, the hoopoe, and the ant, alongside episodes of Moses, Salih, and Lot."
+    },
+    "القصص": {
+      "ar": "مكية تسلّي المستضعفين في مكة ببسط قصة موسى عليه السلام من ضعفه رضيعًا حتى نصره على فرعون الطاغية. وتضرب مثل قارون تحذيرًا من فتنة المال، وتبشّر النبي ﷺ بالعودة إلى مكة رغم إخراج قومه له.",
+      "fr": "Sourate mecquoise réconfortant les croyants opprimés par le récit détaillé de Moïse, protégé dès le berceau jusqu'à la victoire sur Pharaon. Elle avertit contre l'ivresse de la richesse à travers Qârûn et promet déjà au Prophète ﷺ le retour vers sa terre.",
+      "en": "A Meccan surah comforting oppressed Muslims with Moses's complete story—protected as an infant and ultimately triumphing over Pharaoh. It warns against arrogant wealth through Qarun and reassures the Prophet ﷺ of eventual return and triumph."
+    },
+    "الإسراء": {
+      "ar": "نزلت نحو السنة الحادية عشرة بمكة عقب معجزة الإسراء والمعراج التي جاءت تكريمًا ومواساةً بعد عام الحزن ورحلة الطائف. وتجمع بين قدسية المسجد الأقصى وميثاق أخلاقي شامل يبدأ بالتوحيد وبر الوالدين وصون الكرامة الإنسانية.",
+      "fr": "Révélée vers l'an 11 après le Voyage nocturne et l'Ascension (Al-Isrâ' wal-Mi'râj), immense réconfort après l'Année de la tristesse et Tâ'if. Elle lie la sacralité de Jérusalem à une charte éthique majeure : monothéisme, piété filiale, justice et dignité humaine.",
+      "en": "Revealed around Year 11 following the Night Journey and Ascension (Al-Isra' wal-Mi'raj), a profound solace after the Year of Sorrow and Ta'if. It links Jerusalem's sanctity with a sweeping moral charter anchored in monotheism, honoring parents, and human dignity."
+    },
+    "يونس": {
+      "ar": "مكية نزلت في فترة اشتداد التكذيب ومطالبة قريش بآيات حسية أو تبديل القرآن، فتؤكد أن الوحي من عند الله وحده. وتبرز قصة قوم يونس بوصفهم القوم الوحيد الذي آمن قبل نزول العذاب فكُشف عنهم، فتحًا لباب التوبة والأمل.",
+      "fr": "Sourate mecquoise révélée alors que Quraysh exigeait des miracles matériels ou une modification du Coran, affirmant l'origine purement divine du texte. Elle cite le peuple de Jonas, seul peuple ayant cru à temps pour voir le châtiment levé, ouvrant la porte de l'espérance.",
+      "en": "A Meccan surah revealed as Quraysh demanded physical miracles or an altered scripture, affirming the Qur'an's purely divine origin. It highlights Jonah's people—the one nation that repented in time to be spared—keeping the door of hope open."
+    },
+    "هود": {
+      "ar": "نزلت في مرحلة عصيبة من الحصار والتكذيب بمكة حتى قال النبي ﷺ: «شيّبتني هود وأخواتها» لثقل الأمر فيها بـ«فاستقم كما أُمرت». وتعرض قصص نوح وهود وصالح وإبراهيم ولوط وشعيب وموسى تثبيتًا لفؤاد الرسول ﷺ.",
+      "fr": "Révélée en pleine période d'épreuves mecquoises ; le Prophète ﷺ confia qu'elle lui avait blanchi les cheveux tant l'injonction « Demeure droit comme il t'est ordonné » était exigeante. Elle affermit son cœur par les récits de Noé, Hûd, Sâlih, Abraham, Loth, Shu'ayb et Moïse.",
+      "en": "Revealed during severe Meccan trials; the Prophet ﷺ remarked that Surah Hud aged his hair for its weighty command to 'remain steadfast as commanded.' It fortifies his heart through the histories of Noah, Hud, Salih, Abraham, Lot, Shu'ayb, and Moses."
+    },
+    "يوسف": {
+      "ar": "نزلت في أوقات الشدة والحزن بمكة لتسلي النبي ﷺ وأصحابه بقصة نبيٍّ أُخرج من بيته وحُورب من إخوته ثم مُكّن له في الأرض وعفا. هي السورة الوحيدة التي تسرد قصة نبيٍّ كاملةً من أولها إلى آخرها في بناء درامي متكامل.",
+      "fr": "Révélée aux heures d'épreuve et de solitude à La Mecque pour réconforter le Prophète ﷺ par l'histoire d'un prophète trahi par les siens, éprouvé puis élevé et magnanime. Seule sourate consacrée d'un bout à l'autre à un seul récit continu, elle enseigne la confiance patiente en la sagesse divine.",
+      "en": "Revealed during deep trials in Makkah to console the Prophet ﷺ with a prophet betrayed by kin, tested in exile, yet ultimately empowered and forgiving. The only surah devoted from start to finish to a single continuous story, it teaches patient trust in God's unseen plan."
+    },
+    "الحجر": {
+      "ar": "نزلت في أوج استهزاء زعماء قريش بالقرآن والدعوة، فحملت الوعد الخالد بحفظ الله للقرآن الكريم على مرّ العصور. وأمرت النبي ﷺ بأن يصدع بما يُؤمر ويُعرض عن المشركين، وكفتْه السورة همّ المستهزئين.",
+      "fr": "Révélée au sommet des moqueries de Quraysh, elle porte la promesse solennelle que Dieu Lui-même préservera le Coran à travers les âges. Elle ordonne au Prophète ﷺ de proclamer ouvertement son message tout en lui promettant la protection contre les railleurs.",
+      "en": "Revealed at the height of Quraysh's mockery, carrying God's timeless guarantee to preserve the Qur'an intact. It commands the Prophet ﷺ to proclaim his message openly and assures him of divine protection against those who ridicule him."
+    },
+    "الأنعام": {
+      "ar": "سورة مكية جليلة نزلت جملةً واحدةً تقريبًا في أواخر الثلث الأوسط بمكة، مكرّسةً بأكملها لإقامة براهين التوحيد وهدم خرافات الشرك في الأنعام والذبائح. وتعرض محاجّة إبراهيم عليه السلام، وتختم بالوصايا العشر الجامعة للبرّ والعدل.",
+      "fr": "Majestueuse sourate mecquoise descendue presque d'un seul trait, entièrement consacrée aux preuves du monothéisme et à la réfutation des tabous païens sur le bétail. Elle évoque le raisonnement d'Abraham et culmine dans les dix commandements moraux fondamentaux.",
+      "en": "A majestic Meccan surah revealed almost all at once, wholly dedicated to establishing monotheism and dismantling pagan superstitions over livestock. It recounts Abraham's contemplation of the heavens and concludes with ten foundational moral commandments."
+    },
+    "الصافات": {
+      "ar": "مكية تفتتح بصفوف الملائكة العابدة وتدحض ادعاء المشركين نسبتهم إلى الله بنوةً أو شراكة. وتعرض مواقف خالدة في التسليم والطاعة كرؤيا إبراهيم بذبح ابنه وفدائه بذبح عظيم، مع قصص نوح وموسى وإلياس ولوط ويونس.",
+      "fr": "Sourate mecquoise s'ouvrant sur les rangées d'anges en adoration et réfutant les mythes païens qui leur attribuent une filiation divine. Elle met en valeur la soumission exemplaire d'Abraham et de son fils lors de l'épreuve du sacrifice, aux côtés de Noé, Moïse, Élie, Loth et Jonas.",
+      "en": "A Meccan surah opening with angels standing in ranks and refuting pagan claims of divine kinship. It spotlights Abraham and his son's ultimate surrender during the test of sacrifice, alongside Noah, Moses, Elijah, Lot, and Jonah."
+    },
+    "لقمان": {
+      "ar": "مكية نزلت ردًّا على من حاولوا صرف الناس عن القرآن بلهو الحديث، وتُبرز الحكمة التي آتاها الله لقمان. وتقدّم وصاياه التربوية الخالدة لابنه: التوحيد وبر الوالدين حتى مع اختلاف الدين، ومراقبة الله، وإقامة الصلاة، والتواضع.",
+      "fr": "Sourate mecquoise répondant à ceux qui tentaient de détourner les gens du Coran par des récits frivoles, en célébrant la vraie sagesse donnée à Luqmân. Elle transmet ses conseils intemporels à son fils : monothéisme, respect des parents même non croyants, prière et humilité.",
+      "en": "A Meccan surah answering attempts to distract people from the Qur'an with idle tales by celebrating the wisdom granted to Luqman. It delivers his timeless counsel to his son: monotheism, honoring parents even across differing beliefs, prayer, and humility."
+    },
+    "سبإ": {
+      "ar": "مكية تعالج فتنة النعمة والقوة المادية عبر المقارنة بين شكر داود وسليمان عليهما السلام وبين كفر مملكة سبأ التي أُزيلت بسيل العرم. وتنبه سادة مكة إلى أن الغنى والسلطان زائلان ما لم يُشكَر المنعم.",
+      "fr": "Sourate mecquoise méditant l'épreuve de la prospérité en comparant la gratitude de David et Salomon à l'ingratitude du royaume de Saba, emporté par la rupture de son barrage. Elle avertit les notables de La Mecque que richesse et puissance s'effondrent sans reconnaissance envers Dieu.",
+      "en": "A Meccan surah reflecting on the test of prosperity by contrasting the gratitude of David and Solomon with the ingratitude of Sheba, swept away when its dam collapsed. It warns Makkah's elite that wealth and power crumble without thankfulness to God."
+    },
+    "الزمر": {
+      "ar": "مكية نزلت في مرحلة التضييق قبيل الهجرة إلى الحبشة أو خلالها، داعيةً إلى إخلاص الدين لله وحده وتذكيرًا بأن أرض الله واسعة. وتضم أرجى آية في القرآن تفتح باب المغفرة لكل مسرف على نفسه مهما عظمت ذنوبه.",
+      "fr": "Sourate mecquoise appelant à un culte sincère et exclusif tout en rappelant que « la terre de Dieu est vaste » pour les croyants oppressés. Elle renferme le verset d'espérance le plus vaste du Coran, promettant le pardon divin à quiconque revient sincèrement vers Lui.",
+      "en": "A Meccan surah calling for pure, sincere devotion while reminding oppressed believers that 'God's earth is spacious.' It contains the Qur'an's most hopeful verse, assuring complete divine forgiveness to anyone who turns back sincerely."
+    },
+    "غافر": {
+      "ar": "أولى السور الحواميم السبع، نزلت في أواخر العهد المكي مع تصاعد العداء للدعوة. تقدّم نموذجًا رائعًا في «مؤمن آل فرعون» الذي كتم إيمانه ثم جهر بالنصح دفاعًا عن موسى عليه السلام، وتؤكد أن نصر الله للرسل والمؤمنين وعدٌ حق.",
+      "fr": "Première des sept sourates commençant par Hâ-Mîm, révélée dans la phase tardive de La Mecque face à l'hostilité grandissante. Elle offre l'exemple courageux du croyant de la famille de Pharaon prenant la défense de Moïse et rappelle la promesse assurée du secours divin.",
+      "en": "First of the seven Ha-Mim surahs, revealed in late Makkah amid escalating hostility. It showcases the courageous believer from Pharaoh's household who spoke up to defend Moses and affirms God's unfailing pledge to aid His messengers and believers."
+    },
+    "فصلت": {
+      "ar": "ثانية الحواميم، ترتبط في السيرة بمحاورة عتبة بن ربيعة حين جاء يفاوض النبي ﷺ بالمال والمُلك فتلا عليه صدرها فانصرف متأثرًا. تدعو إلى دفع السيئة بالتي هي أحسن، وتعد بأن الله سيرى الناس آياته في الآفاق وفي أنفسهم.",
+      "fr": "Deuxième Hâ-Mîm, associée dans la Sîra à la visite de 'Utba ibn Rabî'a venu offrir richesse et pouvoir au Prophète ﷺ, qui repartit bouleversé après en avoir entendu le début. Elle exhorte à repousser le mal par le meilleur et promet les signes divins aux horizons et dans les âmes.",
+      "en": "Second Ha-Mim surah, linked in the Sirah to 'Utbah ibn Rabi'ah's attempt to bargain wealth and leadership with the Prophet ﷺ, only to depart deeply shaken after hearing its opening. It teaches repelling evil with good and promises divine signs on the horizons and within selves."
+    },
+    "الشورى": {
+      "ar": "ثالثة الحواميم، تؤكد وحدة الدين الذي أوحاه الله إلى نوح وإبراهيم وموسى وعيسى ومحمد عليهم السلام. وترسم ملامح المجتمع المؤمن قبل قيام دولة المدينة: التوكل والعفو والاستجابة لله وأن «أمرهم شورى بينهم».",
+      "fr": "Troisième Hâ-Mîm, elle affirme l'unité du message révélé à Noé, Abraham, Moïse, Jésus et Muhammad. Elle dessine déjà les valeurs de la communauté croyante avant Médine : confiance en Dieu, pardon, justice et concertation mutuelle (Shûrâ).",
+      "en": "Third Ha-Mim surah, affirming the unity of the faith revealed to Noah, Abraham, Moses, Jesus, and Muhammad. Ahead of Madinah, it sketches the believing community's ethos: trust in God, forgiveness, fairness, and conducting affairs through mutual consultation (Shura)."
+    },
+    "الزخرف": {
+      "ar": "رابعة الحواميم، تردّ على استكبار قريش ومعاييرها المادية حين سألت لمَ لمْ ينزل القرآن على عظيمٍ من القريتين مكة أو الطائف. وتبيّن أن زخرف الدنيا وزينتها لا قيمة لها عند الله قياسًا بالهدى والآخرة.",
+      "fr": "Quatrième Hâ-Mîm, répondant à l'orgueil matérialiste de Quraysh qui s'étonnait que le Coran ne soit pas descendu sur un grand notable de La Mecque ou Tâ'if. Elle montre combien l'or et l'éclat terrestre pèsent peu face à la guidance et à l'éternité.",
+      "en": "Fourth Ha-Mim surah, answering Quraysh's materialistic objection to why the Qur'an was not sent to a wealthy chief of Makkah or Ta'if. It demonstrates how fleeting worldly glitter is beside divine guidance and the Hereafter."
+    },
+    "الدخان": {
+      "ar": "خامسة الحواميم، نزلت في شدة القحط والجوع الذي أصاب قريشًا حين دعا عليهم النبي ﷺ فكان أحدهم يرى بين السماء والأرض كهيئة الدخان. تبدأ بالتنويه بليلة القدر المباركة وتذكّر بمصير فرعون وجنده عبرةً للمستكبرين.",
+      "fr": "Cinquième Hâ-Mîm, liée à la famine sévère qui frappa Quraysh lorsque le ciel leur sembla voilé de fumée. Elle s'ouvre sur la nuit bénie de la révélation et rappelle la chute de Pharaon et de son armée en leçon pour les orgueilleux.",
+      "en": "Fifth Ha-Mim surah, linked to the severe drought that struck Quraysh until hunger made the sky appear veiled in smoke. It opens by honoring the blessed night of revelation and recalls Pharaoh's downfall as a lesson for the arrogant."
+    },
+    "الجاثية": {
+      "ar": "سادسة الحواميم، تدعو العقل إلى التأمل في آيات الكون والليل والنهار والرياح والبحار المسخّرة للإنسان. وتفند مقولة الدهريين «ما يهلكنا إلا الدهر»، وتأمر المؤمنين بالصفح عن المسيئين في المرحلة المكية.",
+      "fr": "Sixième Hâ-Mîm, invitant la raison à contempler les signes de l'univers : alternance du jour et de la nuit, vents et mers mis au service de l'homme. Elle réfute le matérialisme de ceux qui n'attribuent la mort qu'au temps et appelle les croyants au pardon durant l'épreuve mecquoise.",
+      "en": "Sixth Ha-Mim surah, inviting intellect to reflect on natural signs—night and day, winds, and navigable seas. It refutes materialists who claim only time destroys humanity and counsels believers to forgive during Meccan opposition."
+    },
+    "الأحقاف": {
+      "ar": "خاتمة الحواميم، نزلت بعد الطائف في أواخر العهد المكي لتثبيت النبي ﷺ وتذكيره بقصة استماع الجن للقرآن. وتحث على بر الوالدين خاصةً الأم في حملها وفصالها، وتختم بدعوته إلى الصبر كصبر أولي العزم من الرسل.",
+      "fr": "Dernière des Hâ-Mîm, révélée après Tâ'if pour fortifier le Prophète ﷺ et rappeler l'adhésion des djinns venus écouter le Coran. Elle célèbre la piété filiale — en particulier envers la mère — et conclut par l'appel à la constance des grands messagers.",
+      "en": "Final Ha-Mim surah, revealed after Ta'if to fortify the Prophet ﷺ and recall the jinn who believed upon hearing the Qur'an. It highlights honoring parents—especially mothers—and closes by urging the steadfastness of the great messengers."
+    },
+    "الذاريات": {
+      "ar": "مكية تفتتح بأقسام بالرياح والسحب والفلك على صدق البعث، وتعرض ضيافة إبراهيم عليه السلام للملائكة وبشارته بإسحاق. وتقرر الغاية العظمى للوجود الإنساني في آية جامعة: «وما خلقت الجن والإنس إلا ليعبدون».",
+      "fr": "Sourate mecquoise jurant par les vents et les nuages la certitude du Jugement, et narrant l'hospitalité d'Abraham envers les anges lui annonçant Isaac. Elle énonce le sens ultime de l'existence : « Je n'ai créé les djinns et les hommes que pour qu'ils M'adorent. »",
+      "en": "A Meccan surah swearing by winds and clouds to affirm the reckoning, and recounting Abraham's hospitality to the angels announcing Isaac. It articulates humanity's ultimate purpose: 'I did not create jinn and humankind except to worship Me.'"
+    },
+    "الغاشية": {
+      "ar": "مكية كان النبي ﷺ يقرؤها مع سورة الأعلى في صلاتي الجمعة والعيدين، تصف تباين وجوه الخاشعين المنعّمين ووجوه المتعبين يوم القيامة. وتدعو العرب للتفكر في محيطهم القريب: الإبل والسماء والجبال والأرض، وتحدد دور الرسول بالتذكير لا السيطرة.",
+      "fr": "Sourate mecquoise que le Prophète ﷺ associait à Al-A'lâ aux prières du vendredi et des fêtes, opposant visages rayonnants et visages accablés au Jour dernier. Elle invite à méditer l'environnement familier (chameaux, ciel, montagnes, terre) et précise que le Messager rappelle sans contraindre.",
+      "en": "A Meccan surah the Prophet ﷺ paired with Al-A'la in Friday and Eid prayers, contrasting radiant and downcast faces on the Last Day. It invites reflection on camels, sky, mountains, and earth, defining the Prophet's ﷺ role as a reminder, not a controller."
+    },
+    "الكهف": {
+      "ar": "نزلت بمكة حين استشارت قريش أحبار يثرب فاقترحوا امتحان النبي ﷺ بالسؤال عن الفتية وذي القرنين والروح. فعرضت أربع قصص كبرى تعصم المؤمن من فتن الدين والمال والعلم والسلطان، وسُنّت قراءتها كل جمعة.",
+      "fr": "Révélée à La Mecque lorsque Quraysh consulta des lettrés de Yathrib pour éprouver le Prophète ﷺ sur les Gens de la Caverne, Dhûl-Qarnayn et l'âme. Ses quatre récits emblématiques prémunissent contre les épreuves de la foi, de la richesse, du savoir et du pouvoir ; sa lecture est recommandée chaque vendredi.",
+      "en": "Revealed in Makkah when Quraysh consulted scholars of Yathrib to test the Prophet ﷺ about the Cave sleepers, Dhul-Qarnayn, and the spirit. Its four iconic narratives guard against trials of faith, wealth, knowledge, and power, and its weekly Friday recitation is beloved."
+    },
+    "النحل": {
+      "ar": "نزلت أواخر العهد المكي وقبيل الهجرة (ونزلت خاتمتها يوم أحد)، وعُرفت بسورة «النعم» لكثرة ما تعدّده من آيات الله في الكون والنحل. وتؤسس لمنهج الدعوة الراقي بالحكمة والموعظة الحسنة، وللعدل والإحسان وحفظ العهود.",
+      "fr": "Révélée vers la fin de La Mecque (sa finale accompagnant Uhud), surnommée « sourate des Bienfaits » pour sa riche évocation de la nature et de l'abeille. Elle établit la méthode d'appel par la sagesse et la belle exhortation, ainsi que la justice, la bienfaisance et la fidélité aux pactes.",
+      "en": "Revealed in late Makkah (with its closing verses tied to Uhud), known as the 'Surah of Blessings' for celebrating creation and the bee. It establishes calling to God with wisdom and fair counsel, alongside justice, excellence, and honoring covenants."
+    },
+    "نوح": {
+      "ar": "مكية خالصة لقصة نبي الله نوح عليه السلام الذي لبث يدعو قومه ليلًا ونهارًا وسرًا وجهارًا دون كلل رغم عنادهم. وتقدّم للنبي ﷺ والمؤمنين في أشد سنوات مكة درسًا عميقًا في طول النفس وتنوّع أساليب الدعوة واللجوء إلى الاستغفار.",
+      "fr": "Sourate mecquoise entièrement dédiée au prophète Noé, qui appela son peuple nuit et jour, en secret comme en public, sans jamais faiblir devant l'obstination. Elle offre au Prophète ﷺ et aux croyants une leçon magistrale d'endurance, de pédagogie et de demande de pardon.",
+      "en": "A Meccan surah wholly devoted to Prophet Noah, who called his people day and night, privately and openly, with tireless patience despite stubbornness. It equips the Prophet ﷺ and believers with a profound lesson in perseverance, varied outreach, and seeking forgiveness."
+    },
+    "ابراهيم": {
+      "ar": "مكية نزلت في أواخر مكة مع اقتراب الهجرة، تبرز وظيفة القرآن في إخراج الناس من الظلمات إلى النور. وتختم بدعاء إبراهيم عليه السلام الخالد لمكة وأهلها أن يجعلها بلدًا آمنًا وأن يثبّت ذريته على إقامة الصلاة.",
+      "fr": "Révélée dans les dernières années mecquoises à l'approche de l'Hégire, elle présente le Coran comme la lumière qui sort l'humanité des ténèbres. Elle culmine dans l'invocation émouvante d'Abraham pour la sécurité de La Mecque et la fidélité de sa descendance à la prière.",
+      "en": "Revealed in late Makkah as migration drew near, presenting the Qur'an as the guide from darkness into light. It culminates in Abraham's enduring prayer for Makkah's security and for his descendants to uphold prayer."
+    },
+    "الأنبياء": {
+      "ar": "نزلت أواخر مكة مع تزايد اقتراب الحساب وغفلة المشركين، فجمعت موكب ستة عشر نبيًّا في وحدة واحدة للرسالة السماوية. وتعلن الغاية الكونية للبعثة المحمدية في عبارة خالدة: «وما أرسلناك إلا رحمةً للعالمين».",
+      "fr": "Révélée tardivement à La Mecque face à l'insouciance persistante, elle rassemble seize prophètes pour illustrer l'unité de l'histoire prophétique. Elle proclame la portée universelle de la mission de Muhammad ﷺ : « Nous ne t'avons envoyé qu'en miséricorde pour l'univers. »",
+      "en": "Revealed in late Makkah amid persisting heedlessness, uniting sixteen prophets to affirm one continuous divine mission. It proclaims the universal scope of Muhammad's ﷺ prophethood: 'We have not sent you except as a mercy to the worlds.'"
+    },
+    "المؤمنون": {
+      "ar": "مكية تفتتح ببشارة فلاح المؤمنين وتفصّل سبع صفات عملية لبناء الشخصية المسلمة: الخشوع في الصلاة، الإعراض عن اللغو، الزكاة، العفة، الأمانة والعهد. وتستعرض أطوار خلق الإنسان بدقة بديعة برهانًا على الخالق والبعث.",
+      "fr": "Sourate mecquoise s'ouvrant sur la promesse de réussite des croyants et détaillant sept qualités concrètes : recueillement dans la prière, rejet des futilités, charité, chasteté, loyauté et respect des engagements. Elle décrit avec finesse les étapes de la création humaine comme preuve du Créateur.",
+      "en": "A Meccan surah opening with believers' success and detailing seven practical traits: humility in prayer, shunning idle talk, charity, chastity, trustworthiness, and keeping covenants. It vividly traces human embryonic development as a sign of God's creative power."
+    },
+    "السجدة": {
+      "ar": "مكية كان النبي ﷺ يقرؤها في فجر كل جمعة، تؤكد تنزيل القرآن بلا ريب وتستحضر مشاهد الخلق والبعث. وتثني على أهل قيام الليل الذين تتجافى جنوبهم عن المضاجع، وتبشّر بأن الله جعل أئمة الهداية ممن صبروا وأيقنوا.",
+      "fr": "Sourate mecquoise que le Prophète ﷺ récitait à l'aube du vendredi, confirmant la provenance indubitable du Coran et rappelant la création et la résurrection. Elle honore ceux qui veillent la nuit en prière et lie la guidance spirituelle à la patience et à la certitude.",
+      "en": "A Meccan surah the Prophet ﷺ recited at Friday dawn prayer, affirming the Qur'an's undeniable source alongside creation and resurrection. It praises those who rise for night prayer and ties spiritual leadership to patience and certainty."
+    },
+    "الطور": {
+      "ar": "مكية جليلة أثّرت في جبير بن مطعم حين سمع النبي ﷺ يقرؤها في صلاة المغرب فكاد قلبه يطير نحو الإيمان. وتفنّد حجج قريش بأسئلة عقلية قاطعة متلاحقة («أم خُلقوا من غير شيء أم هم الخالقون»)، وتواسي النبي ﷺ برعاية الله له.",
+      "fr": "Sourate mecquoise bouleversante dont la récitation par le Prophète ﷺ lors du Maghrib toucha profondément Jubayr ibn Mut'im et le mena vers la foi. Elle déconstruit les objections de Quraysh par une série de questions rationnelles incisives et réconforte le Messager ﷺ sous le regard bienveillant de Dieu.",
+      "en": "A stirring Meccan surah whose Maghrib recitation by the Prophet ﷺ deeply moved Jubayr ibn Mut'im toward Islam. It dismantles skepticism with rapid, piercing rational questions ('Were they created from nothing, or are they the creators?') and comforts the Prophet ﷺ."
+    },
+    "الملك": {
+      "ar": "مكية تُعرف بالمانعة والمنجية، وتُستحب قراءتها كل ليلة لتجديد الوعي بملكوت الله وحكمة خلق الموت والحياة للابتلاء. تدعو العقل إلى تكرار النظر في إحكام السماوات السبع، وتذكّر بنعمة السمع والأبصار والأفئدة والماء المعين.",
+      "fr": "Sourate mecquoise surnommée « la Protectrice », traditionnellement récitée chaque soir pour renouveler la conscience de la souveraineté de Dieu et du sens de la vie comme épreuve. Elle invite à scruter la perfection des cieux et à remercier pour l'ouïe, la vue, le cœur et l'eau vive.",
+      "en": "A Meccan surah cherished as 'the Protector' and recommended for nightly recitation to renew awareness of God's sovereignty and life's moral test. It invites repeated scrutiny of the flawless heavens and gratitude for hearing, sight, hearts, and flowing water."
+    },
+    "الحاقة": {
+      "ar": "مكية تصوّر رهبة الساعة بحقيقتها التي لا مفر منها ومصير الأمم السابقة كعاد وثمود وفرعون. وتعرض مشهد تسلّم الكتاب باليمين في فرحٍ وغبطة أو بالشمال في حسرة، وتختم بتأكيد عصمة الوحي وصدق النبي ﷺ.",
+      "fr": "Sourate mecquoise décrivant l'inéluctable Réalité de l'Heure et le sort des peuples rebelles ('Ad, Thamûd, Pharaon). Elle met en scène la remise du registre des œuvres — joie de la main droite ou détresse de la main gauche — et garantit l'infaillibilité de la révélation.",
+      "en": "A Meccan surah portraying the Inevitable Reality of the Hour and the fate of rebellious nations ('Ad, Thamud, Pharaoh). It contrasts receiving one's record joyfully in the right hand or with regret in the left, sealing with the Qur'an's absolute integrity."
+    },
+    "المعارج": {
+      "ar": "مكية نزلت ردًا على استعجال أحد المشركين (النضر بن الحارث) للعذاب استهزاءً، فأمرت النبي ﷺ بالصبر الجميل. وتشخّص طبيعة الإنسان الهلوع إذا لم يهذّبه الإيمان، ثم تصف المصلين المحافظين على صلاتهم وحق السائل والمحروم.",
+      "fr": "Révélée en réponse à un railleur de Quraysh (An-Nadr ibn al-Hârith) qui défiait le châtiment par défiance, elle exhorte le Prophète ﷺ à une belle patience. Elle analyse l'inquiétude naturelle de l'homme et l'équilibre qu'apportent la prière assidue, le partage et la droiture.",
+      "en": "Revealed after a Meccan mocker (An-Nadr ibn al-Harith) sarcastically challenged God's punishment, urging the Prophet ﷺ to 'gracious patience.' It diagnoses human restlessness and contrasts it with the composure of those steadfast in prayer, charity, and integrity."
+    },
+    "النبإ": {
+      "ar": "مكية تفتتح سؤالات قريش المتشككة حول «النبأ العظيم» أي البعث والحساب، فتجيبهم بأدلة بديعة من الأرض المهاد والجبال الأوتاد والنوم والنهار والسحاب. وتختم بمشهد الوقوف المهيب يوم يقوم الروح والملائكة صفًّا.",
+      "fr": "Sourate mecquoise répondant aux interrogations sceptiques de Quraysh sur la « Grande Nouvelle » — la résurrection — par les merveilles de la terre, des montagnes, du sommeil et de la pluie. Elle culmine dans la scène solennelle où l'Esprit et les anges se tiennent en rangs.",
+      "en": "A Meccan surah answering Quraysh's skeptical chatter about the 'Great News' of resurrection through signs in the earth, mountains, sleep, and rain. It closes with the awe-inspiring scene of the Spirit and angels standing in solemn ranks."
+    },
+    "النازعات": {
+      "ar": "مكية تقسم بملائكة قبض الأرواح وتدبير الأمر على حتمية البعث السريع بـ«زجرة واحدة». وتذكّر بطغيان فرعون أمام موسى لتبيّن أن استعظام البعث أهون عند الله من خلق السماء، وتجعل مخافة الله ونهي النفس عن الهوى طريق الجنة.",
+      "fr": "Sourate mecquoise jurant par les anges chargés des âmes et des ordres divins que la résurrection surviendra en un seul cri. Elle cite l'orgueil de Pharaon face à Moïse, rappelle que la création du ciel est plus grandiose encore, et lie le Paradis à la maîtrise des passions.",
+      "en": "A Meccan surah swearing by angels who take souls and carry out divine decrees that resurrection arrives with a single cry. It recalls Pharaoh's hubris before Moses, notes the greater marvel of creating the heavens, and links Paradise to restraining selfish desires."
+    },
+    "الإنفطار": {
+      "ar": "مكية قصيرة بليغة تفتتح بانشقاق السماء وانتثار الكواكب، ثم تعاتب الإنسان بعتاب رفيق مؤثر: «يا أيها الإنسان ما غرّك بربك الكريم». وتؤكد وجود الكرام الكاتبين الذين يعلمون ما يفعله الإنسان.",
+      "fr": "Courte sourate mecquoise saisissante s'ouvrant sur le ciel fendu et les astres dispersés, avant d'interpeller l'homme avec une douceur poignante : « Ô homme ! Qu'est-ce qui t'a trompé au sujet de ton Seigneur le Généreux ? » Elle rappelle les nobles anges scribes témoins de nos actes.",
+      "en": "A concise, moving Meccan surah opening with the sky splitting and stars scattering, then asking gently: 'O humanity, what has deceived you regarding your Generous Lord?' It reminds every person of the noble recording angels watching over all deeds."
+    },
+    "الإنشقاق": {
+      "ar": "مكية تصوّر انقياد السماء والأرض لأمر الله يوم القيامة، وتخاطب الإنسان بأنه كادحٌ إلى ربه كدحًا فملاقيه. وتفرّق بين الحساب اليسير للمؤمنين وحسرة المكذبين الذين لا يسجدون إذا قُرئ عليهم القرآن.",
+      "fr": "Sourate mecquoise dépeignant l'obéissance du ciel et de la terre à l'ordre divin au Jour dernier, rappelant à l'être humain que son labeur le mène inéluctablement à la rencontre de son Seigneur. Elle oppose le jugement aisé du croyant au regret de ceux qui refusent de se prosterner.",
+      "en": "A Meccan surah depicting the heavens and earth obeying God's command on the Last Day, reminding humanity that all striving leads to meeting their Lord. It contrasts an easy reckoning for believers with the regret of those who refuse to bow before the Qur'an."
+    },
+    "الروم": {
+      "ar": "نزلت بمكة حين هزم الفرس الرومَ ففرح المشركون، فجاءت بنبوءة معجزة جازمة بأن الروم سيغلبون في «بضع سنين»، وتحققت النبوءة فعلاً بعد سنوات قليلة. وتعرض آيات الله العجيبة في المودة والرحمة بين الزوجين واختلاف الألسنة والألوان والفطرة.",
+      "fr": "Révélée à La Mecque après la défaite byzantine face aux Perses qui réjouit les polythéistes, elle annonça avec certitude la revanche romaine en « quelques années » — prophétie réalisée peu après. Elle célèbre aussi les signes de Dieu dans l'amour conjugal, la diversité des langues et des couleurs, et la nature originelle.",
+      "en": "Revealed in Makkah after Persia defeated Byzantium—delighting polytheists—it boldly foretold a Byzantine victory within 'a few years,' a prophecy fulfilled shortly after. It also celebrates divine signs in marital love, linguistic and racial diversity, and innate human nature."
+    },
+    "العنكبوت": {
+      "ar": "نزلت قبيل الهجرة في أشد فترات الفتنة بمكة لتُعدّ المؤمنين نفسيًا بأن الإيمان يُختبر بالابتلاء والصبر. وتضرب مثل بيت العنكبوت لوهن كل سند يُتخذ من دون الله، وتفتح باب الهجرة في أرض الله الواسعة للحفاظ على الدين.",
+      "fr": "Révélée peu avant l'Hégire, au pic des persécutions mecquoises, pour préparer les croyants à l'idée que la foi s'éprouve par la constance. Elle compare tout appui pris en dehors de Dieu à la fragile toile d'araignée et ouvre l'horizon de l'émigration pour préserver la foi.",
+      "en": "Revealed just before the Hijrah amid intense Meccan persecution, preparing believers that sincere faith is tested through trials. It likens reliance on anything besides God to a fragile spider's web and opens the path of migration to protect one's faith."
+    },
+    "المطففين": {
+      "ar": "آخر السور المكية أو أولى السور المدنية عند وصول النبي ﷺ إلى يثرب حيث كان الغش في الكيل والميزان شائعًا في السوق. توعدت المطففين ورفعت ميزان الأمانة التجارية، ثم قارنت بين سِجّين الفجار وعلّيين الأبرار.",
+      "fr": "Ultime sourate mecquoise ou première sourate médinoise, liée aux pratiques de fraude sur les poids et mesures dans les marchés de Yathrib à l'arrivée du Prophète ﷺ. Elle exige l'honnêteté commerciale et oppose le registre des injustes à la félicité des justes.",
+      "en": "The final Meccan or very first Medinan surah, addressing widespread fraud in weights and measures in Yathrib's markets upon the Prophet's ﷺ arrival. It demands commercial integrity and contrasts the record of the corrupt with the bliss of the righteous."
+    },
+    "البقرة": {
+      "ar": "أول سورة كبرى نزلت بالمدينة عقب الهجرة واستمر نزولها على مراحل طوال العهد المدني. تؤسس لبناء المجتمع المسلم الجديد عبر تشريعات الصيام والحج والأسرة والربا والقصاص، وتحويل القبلة إلى الكعبة، ومحاورة أهل الكتاب، وفيها آية الكرسي.",
+      "fr": "Première grande sourate médinoise, révélée dès l'Hégire et complétée au fil des années à Médine. Elle fonde la nouvelle communauté : jeûne, pèlerinage, famille, interdiction de l'usure, changement de la Qibla vers la Kaaba, dialogue avec les Gens du Livre, et abrite le Verset du Trône.",
+      "en": "The first major Medinan surah, revealed after the Hijrah and completed across the Medinan years. It lays the community's civic and spiritual foundations—fasting, pilgrimage, family law, banning usury, shifting the Qiblah to Makkah, and dialogue with People of the Book—and holds Ayat al-Kursi."
+    },
+    "الأنفال": {
+      "ar": "نزلت في السنة الثانية للهجرة عقب غزوة بدر الكبرى، أول نصر حاسم للمسلمين رغم قلة عددهم. تعالج قضية توزيع الغنائم وتردّ الفضل في النصر إلى الله وحده، وترسّخ قيم الطاعة ووحدة الصف والوفاء بالعهود والجنوح للسلم.",
+      "fr": "Révélée en l'an 2 H juste après la bataille décisive de Badr, première grande victoire des musulmans malgré leur petit nombre. Elle règle le partage du butin, attribue la victoire à Dieu seul et ancre l'unité, la loyauté aux traités et l'ouverture à la paix.",
+      "en": "Revealed in 2 AH immediately after the decisive Battle of Badr, the Muslims' first major victory despite being heavily outnumbered. It settles the distribution of spoils, credits victory to God alone, and teaches unity, honoring treaties, and inclining toward peace."
+    },
+    "آل عمران": {
+      "ar": "مدنية نزل صدرها عند قدوم وفد نصارى نجران للحوار حول عيسى عليه السلام، ونزل شطرها الثاني عقب غزوة أحد (3 هـ). تعلّم المسلمين قراءة دروس الهزيمة المؤقتة في أحد، والثبات، والشورى، وعدم التعلق ببقاء الأشخاص بل ببقاء الدين.",
+      "fr": "Sourate médinoise dont le début accompagna la délégation chrétienne de Najrân venue dialoguer sur Jésus, et la seconde moitié la bataille d'Uhud (3 H). Elle aide les musulmans à tirer les leçons du revers d'Uhud, prône la concertation et rappelle que la foi survit aux épreuves.",
+      "en": "A Medinan surah whose opening coincided with the Christian delegation of Najran discussing Jesus, and whose second half followed the Battle of Uhud (3 AH). It helps believers draw lessons from Uhud's setback, emphasizing consultation, resilience, and devotion to God above mortals."
+    },
+    "الأحزاب": {
+      "ar": "نزلت في السنة الخامسة للهجرة عقب غزوة الخندق (الأحزاب) حين حاصرت قبائل العرب المدينة في محنة شديدة كشفت صفوف المنافقين. كما تنظم آداب الأسرة المسلمة ومكانة أمهات المؤمنين، وتقرر ختم النبوة بمحمد ﷺ.",
+      "fr": "Révélée en l'an 5 H après le siège de la Tranchée (Al-Khandaq), épreuve majeure qui mit à nu l'attitude des hypocrites. Elle réforme aussi les règles familiales, précise le statut des épouses du Prophète ﷺ et proclame Muhammad ﷺ Sceau des prophètes.",
+      "en": "Revealed in 5 AH after the Siege of the Trench (Al-Khandaq), a harrowing trial that exposed hypocrisy in Madinah. It also establishes family ethics, clarifies the noble status of the Prophet's ﷺ wives, and proclaims Muhammad ﷺ the Seal of the Prophets."
+    },
+    "الممتحنة": {
+      "ar": "نزلت قُبيل فتح مكة (نحو 8 هـ) إثر حادثة حاطب بن أبي بلتعة وصلح الحديبية، لتوضيح ضوابط الولاء في السلم والحرب. وتقرّ مبدأ البر والقسط مع غير المحاربين من المخالفين في الدين، وتبيّن أحكام المهاجرات المؤمنات وبيعة النساء.",
+      "fr": "Révélée peu avant la conquête de La Mecque (vers 8 H) dans le contexte du traité d'Al-Hudaybiya et de l'épisode de Hâtib ibn Abî Balta'a. Elle établit le principe de bonté et d'équité envers les non-musulmans pacifiques et encadre l'accueil et le serment des femmes émigrées.",
+      "en": "Revealed shortly before the conquest of Makkah (c. 8 AH) around the Treaty of Hudaybiyah and Hatib ibn Abi Balta'ah's letter. It affirms kindness and justice toward peaceful non-Muslims and lays out the protection and pledge of migrating believing women."
+    },
+    "النساء": {
+      "ar": "مدنية نزل معظمها بعد غزوة أحد (3–4 هـ) حين كثر الأيتام والأرامل في المدينة، فجاءت ميثاقًا تشريعيًا لصون حقوق الضعفاء. تفصّل أحكام المواريث العادلة والأسرة والعدل في الشهادة حتى على النفس والأقربين، وحماية المستضعفين.",
+      "fr": "Sourate médinoise révélée surtout après Uhud (3–4 H), alors que Médine comptait de nombreux orphelins et veuves, instaurant une véritable charte de protection des vulnérables. Elle codifie l'héritage, les droits des femmes, l'équité familiale et la justice impartiale, même contre soi-même.",
+      "en": "A Medinan surah largely revealed after Uhud (3–4 AH), when many widows and orphans needed protection in Madinah. It establishes fair inheritance laws, women's and orphans' rights, family justice, and standing firmly for equity even against oneself or kin."
+    },
+    "الزلزلة": {
+      "ar": "سورة قصيرة مؤثرة (قيل مدنية وقيل مكية) تذكّر بأن الأرض ستشهد يوم القيامة بكل ما عُمل عليها. وتختم بقاعدة عدلٍ مطلق تحفّز على عدم احتقار أي خيرٍ صغير أو الاستهانة بأي شرٍّ مهما دقّ: «فمن يعمل مثقال ذرة خيرًا يره».",
+      "fr": "Courte sourate saisissante rappelant que la terre témoignera de tout ce qui fut accompli sur elle au Jour dernier. Elle s'achève par une loi de justice absolue qui valorise le moindre bien et met en garde contre le moindre mal, fût-il du poids d'un atome.",
+      "en": "A brief, powerful surah reminding humanity that the earth itself will testify to every act done upon it. It closes with an unforgettable law of absolute justice—not even an atom's weight of good or evil will ever be overlooked."
+    },
+    "الحديد": {
+      "ar": "مدنية نزلت في منتصف العهد المدني لحثّ المؤمنين على الإنفاق والجهاد بالمال قبل فتح مكة، ولتجديد رقة القلوب وخشوعها للذكر. وتوازن بين القوة المادية (الحديد) والميزان الأخلاقي (الكتاب والعدل) مع بيان حقيقة زينة الدنيا.",
+      "fr": "Sourate médinoise appelant à la générosité et à l'engagement avant la conquête de La Mecque, tout en invitant les cœurs à ne pas s'endurcir et à s'attendrir au rappel de Dieu. Elle unit la force matérielle (le fer) à la balance morale (l'Écriture et la justice).",
+      "en": "A Medinan surah urging generous spending before the conquest of Makkah while calling hearts to soften in humble remembrance of God. It balances material strength (iron) with moral equilibrium (scripture and justice) and puts worldly allure in perspective."
+    },
+    "محمد": {
+      "ar": "نزلت في السنة الأولى أو الثانية للهجرة مع تهيئة المسلمين للدفاع عن أنفسهم قبيل غزوة بدر، وسُمّيت أيضًا بسورة القتال. تؤكد نصرة الله للذين آمنوا، وتضع آداب الأسرى بالمنّ أو الفداء، وتكشف تردد المنافقين وتدعو لتدبّر القرآن.",
+      "fr": "Révélée vers l'an 1–2 H alors que la communauté de Médine se préparait à se défendre avant Badr. Elle affirme le soutien divin aux croyants, encadre le traitement humain des prisonniers (grâce ou rançon), dévoile les hésitations des hypocrites et invite à méditer le Coran.",
+      "en": "Revealed around 1–2 AH as the fledgling Medinan community prepared for self-defense ahead of Badr. It affirms divine support, sets humane rules for captives (grace or ransom), exposes hypocrisy, and urges deep reflection on the Qur'an."
+    },
+    "الرعد": {
+      "ar": "سورة تقرن بين جلال آيات الكون (الرعد والبرق والماء والثمار) وبين أثر الذكر في طمأنينة القلوب. وتقرر سنة الله الثابتة في تغيير المجتمعات: «إن الله لا يغير ما بقوم حتى يغيروا ما بأنفسهم»، وتثبّت أولي الألباب.",
+      "fr": "Sourate unissant la majesté des phénomènes naturels (tonnerre, éclairs, pluie, fruits) à la paix intérieure née du rappel de Dieu. Elle énonce la loi universelle du renouveau — « Dieu ne change l'état d'un peuple que lorsqu'ils changent ce qui est en eux-mêmes ».",
+      "en": "A surah pairing cosmic majesty—thunder, lightning, rain, and harvests—with the serenity hearts find in remembering God. It states God's enduring law of renewal: 'God does not change a people's condition until they change what is within themselves.'"
+    },
+    "الرحمن": {
+      "ar": "من أجمل السور إيقاعًا وبلاغةً، تفتتح باسم الله «الرحمن» الذي علّم القرآن وخلق الإنسان وعلّمه البيان. وتستعرض نعم الله في السماء والأرض والبحار ثم نعيم الجنة، مع النداء المكرر للثقلين: «فبأي آلاء ربكما تكذبان».",
+      "fr": "D'une musicalité exceptionnelle, elle s'ouvre sur le Nom du « Tout Miséricordieux » qui a enseigné le Coran, créé l'homme et lui a appris l'expression claire. Elle égrène les bienfaits de la création puis du Paradis autour du refrain adressé aux hommes et aux djinns.",
+      "en": "Celebrated for its lyrical rhythm, it opens with 'The Most Merciful' who taught the Qur'an, created humanity, and taught articulate speech. It unfolds blessings across cosmos, seas, and Paradise through the recurring refrain inviting gratitude from humans and jinn."
+    },
+    "الانسان": {
+      "ar": "سورة تُعرف أيضًا بسورة الدهر، كان النبي ﷺ يقرؤها مع السجدة في فجر الجمعة. تذكّر الإنسان بأصله ومنحه حرية الاختيار بين الشكر والكفر، وتشيد بالأبرار الذين يطعمون المسكين واليتيم والأسير حبًّا لله دون انتظار جزاء ولا شكور.",
+      "fr": "Également appelée « Le Temps », récitée par le Prophète ﷺ avec As-Sajda à l'aube du vendredi. Elle rappelle à l'homme son origine et son libre arbitre entre gratitude et ingratitude, et loue les justes qui nourrissent le pauvre, l'orphelin et le captif pour le seul visage de Dieu.",
+      "en": "Also known as Ad-Dahr and recited by the Prophet ﷺ at Friday dawn alongside As-Sajdah. It reminds humanity of its humble origin and free choice between gratitude and denial, praising the righteous who feed the needy, orphan, and captive solely for God's sake."
+    },
+    "الطلاق": {
+      "ar": "مدنية نزلت في منتصف العهد المدني لضبط أحكام الفراق الزوجي بما يحفظ كرامة المرأة وحقوقها في السكنى والنفقة والعدة. وتربط بين الالتزام بحدود الله وبين وعده العظيم بتيسير المخرج والرزق من حيث لا يحتسب المتقون.",
+      "fr": "Sourate médinoise encadrant la séparation conjugale afin de protéger la dignité de la femme, son logement, sa pension et son délai de viduité. Elle relie le respect des limites morales à la promesse divine d'une issue favorable et d'une subsistance inespérée pour les pieux.",
+      "en": "A Medinan surah regulating divorce to safeguard women's dignity, housing, financial support, and waiting period. It links upholding these ethical boundaries to God's promise of providing a way out and unexpected sustenance for the God-conscious."
+    },
+    "البينة": {
+      "ar": "مدنية تحدّد موقف أهل الكتاب والمشركين بعد مجيء البينة الواضحة المتمثلة في الرسول ﷺ والقرآن. وتلخّص جوهر الدين المشترك عبر الرسالات في إخلاص العبادة لله وإقامة الصلاة وإيتاء الزكاة، وتبشّر المؤمنين بأنهم «خير البرية».",
+      "fr": "Sourate médinoise précisant la position des Gens du Livre et des polythéistes face à la Preuve claire : le Messager ﷺ et le Coran. Elle résume l'essence de toute religion authentique — culte sincère, prière et charité — et qualifie les croyants vertueux de « meilleure des créatures ».",
+      "en": "A Medinan surah clarifying the response of People of the Book and polytheists to the Clear Proof—the Prophet ﷺ and the Qur'an. It distills true religion into sincere worship, prayer, and charity, honoring righteous believers as 'the best of creation.'"
+    },
+    "الحشر": {
+      "ar": "نزلت في السنة الرابعة للهجرة عقب إجلاء بني النضير من المدينة بعد نقضهم للعهد ومحاولة الغدر بالنبي ﷺ. وتؤسس لأحكام الفيء والتكافل، وتشيد بروح الإيثار بين المهاجرين والأنصار، وتختم بآيات جليلة في أسماء الله الحسنى.",
+      "fr": "Révélée en l'an 4 H après l'expulsion des Banû an-Nadîr à la suite de leur rupture de pacte. Elle fixe les règles de solidarité économique, salue la fraternité et l'altruisme exemplaire entre Émigrés et Auxiliaires, et s'achève par une splendide évocation des plus beaux Noms de Dieu.",
+      "en": "Revealed in 4 AH following the exile of Banu an-Nadir after they breached their treaty. It establishes fair wealth redistribution, celebrates the extraordinary altruism between Emigrants and Helpers, and closes with a majestic litany of God's most beautiful names."
+    },
+    "النور": {
+      "ar": "نزلت نحو السنة الخامسة أو السادسة للهجرة عقب حادثة الإفك لتبرئة السيدة عائشة رضي الله عنها وصون أعراض المجتمع المسلم. وتضع آداب الاستئذان وغض البصر والستر والعفاف، وفي قلبها «آية النور» البديعة في وصف نور الله وهدايته.",
+      "fr": "Révélée vers l'an 5–6 H après l'affaire de la calomnie (Al-Ifk) pour innocenter 'Â'isha et protéger l'honneur de chacun contre la rumeur. Elle fonde les règles d'intimité domestique, de pudeur et de bienséance, et rayonne en son cœur par le célèbre « Verset de la Lumière ».",
+      "en": "Revealed around 5–6 AH after the slander incident (Al-Ifk) to exonerate 'A'ishah and shield society against gossip. It establishes household privacy, modesty, and social courtesy, shining at its center with the iconic 'Verse of Light.'"
+    },
+    "الحج": {
+      "ar": "سورة جمعت بين المكي والمدني، وفيها نزل أول إذنٍ للمؤمنين بالدفاع عن أنفسهم بعد سنوات الاضطهاد والإخراج من ديارهم. وتستحضر شعائر الحج بوصفها مدرسة للتقوى والوحدة الإنسانية، مؤكدةً أن تقوى القلوب هي التي تصل إلى الله.",
+      "fr": "Sourate mêlant passages mecquois et médinois, contenant la toute première autorisation d'autodéfense accordée aux croyants persécutés et chassés de leurs foyers. Elle éclaire le sens spirituel du pèlerinage comme école d'unité et rappelle que c'est la piété des cœurs qui parvient à Dieu.",
+      "en": "A surah blending Meccan and Medinan passages, containing the very first permission for persecuted believers to defend themselves. It illuminates the pilgrimage as a school of human unity and reminds believers that it is the piety of hearts that reaches God."
+    },
+    "المنافقون": {
+      "ar": "نزلت في السنة الخامسة أو السادسة للهجرة عقب غزوة بني المصطلق (المريسيع) إثر مقولة عبد الله بن أبيّ بن سلول في إثارة الفتنة بين المهاجرين والأنصار. فتكشف صفات النفاق الداخلي وتذكّر المؤمنين بالإنفاق قبل فوات الأوان.",
+      "fr": "Révélée en l'an 5–6 H lors de l'expédition des Banû al-Mustaliq, après les propos incendiaires de 'Abd Allâh ibn Ubayy visant à diviser Émigrés et Auxiliaires. Elle expose les traits de l'hypocrisie intérieure et appelle les croyants à donner avant que la mort ne survienne.",
+      "en": "Revealed in 5–6 AH during the expedition of Banu al-Mustaliq after 'Abd Allah ibn Ubayy's divisive remarks against the Emigrants. It exposes the traits of internal hypocrisy and urges believers to give generously before death arrives."
+    },
+    "المجادلة": {
+      "ar": "نزلت في المدينة استجابةً لشكوى خولة بنت ثعلبة التي جادلت النبي ﷺ في ظهار زوجها فأسمع الله شكواها من فوق سبع سماوات وأبطل عادة الظهار الجاهلية. وتؤدّب المجتمع بآداب المجالس والنجوى بالبر والتقوى لا بالإثم والعدوان.",
+      "fr": "Révélée à Médine en réponse à la plainte de Khawla bint Tha'laba venue plaider sa cause auprès du Prophète ﷺ ; Dieu entendit sa détresse et abolit la répudiation préislamique (Zihâr). Elle enseigne aussi la courtoisie dans les assemblées et la loyauté dans les échanges privés.",
+      "en": "Revealed in Madinah answering the plea of Khawlah bint Tha'labah, whose appeal to the Prophet ﷺ was heard by God, abolishing the pre-Islamic Zihar formula. It also instills courtesy in gatherings and ethics of private counsel rooted in righteousness."
+    },
+    "الحجرات": {
+      "ar": "نزلت في السنة التاسعة للهجرة («عام الوفود») عندما توافدت قبائل العرب على المدينة، فصاغت ميثاق الأدب والعيش المشترك. تحرم السخرية واللمز والتنابز وسوء الظن والتجسس والغيبة، وتعلن معيار الأخوة الإنسانية: «إن أكرمكم عند الله أتقاكم».",
+      "fr": "Révélée en l'an 9 H (« Année des délégations ») alors que les tribus d'Arabie affluaient à Médine, véritable charte de civilité et de fraternité. Elle interdit la moquerie, la calomnie, le soupçon, l'espionnage et la médisance, et proclame l'égalité humaine mesurée à la seule piété.",
+      "en": "Revealed in 9 AH ('Year of Delegations') as Arabian tribes arrived in Madinah, forming a timeless charter of social ethics. It forbids mockery, name-calling, suspicion, spying, and backbiting, and proclaims human equality measured solely by God-consciousness."
+    },
+    "التحريم": {
+      "ar": "مدنية تعالج واقعةً داخل بيت النبوة ليُعلّم الله بها الأمة التوازن بين حرمة الحياة الزوجية وضبط النفس وعدم تحريم ما أحلّ الله. وتضرب في ختامها أربعة أمثلة نسائية خالدة: امرأتي نوح ولوط، وآسية امرأة فرعون، ومريم ابنة عمران.",
+      "fr": "Sourate médinoise abordant un épisode intime du foyer prophétique pour enseigner l'équilibre conjugal, la maîtrise de soi et le refus de s'interdire ce que Dieu a rendu licite. Elle conclut par quatre figures féminines emblématiques, dont Âsiya et Marie, modèles de foi autonome.",
+      "en": "A Medinan surah addressing a domestic episode in the Prophet's ﷺ household to teach marital wisdom and not forbidding what God made lawful. It concludes with four memorable women—including Asiyah and Mary—showing that faith is a personal responsibility."
+    },
+    "التغابن": {
+      "ar": "مدنية تذكّر بأن الدنيا دار امتحان يظهر فيها «التغابن» الحقيقي يوم القيامة حين يندم المفرطون ويفوز المؤمنون. وتوصي المؤمنين بالتوازن في علاقتهم بأزواجهم وأولادهم وأموالهم بالعفو والصفح والتقوى قدر الاستطاعة.",
+      "fr": "Sourate médinoise rappelant que la vraie perte ou le vrai gain (At-Taghâbun) se révèlent au Jour dernier. Elle invite à vivre les liens familiaux et la gestion des biens avec discernement, pardon, indulgence et piété selon ses capacités.",
+      "en": "A Medinan surah reminding believers that true gain and loss (At-Taghabun) become clear on the Last Day. It counsels navigating family ties and wealth with balance, forgiveness, forbearance, and mindful devotion to the best of one's ability."
+    },
+    "الصف": {
+      "ar": "مدنية نزلت بعد أحد تقريبًا لتُربي المؤمنين على صدق التطابق بين القول والفعل والاصطفاف الموحّد في سبيل الحق. وتستشهد ببشارة عيسى عليه السلام برسولٍ يأتي من بعده اسمه أحمد، وتدعو لـ«التجارة المنجية» بالإيمان والعطاء.",
+      "fr": "Sourate médinoise, liée à l'après-Uhud, éduquant les croyants à la cohérence entre paroles et actes ainsi qu'à la cohésion fraternelle. Elle rappelle l'annonce par Jésus d'un messager nommé Ahmad et invite au « commerce salvateur » de la foi et du don de soi.",
+      "en": "A Medinan surah, linked to the period after Uhud, training believers in integrity between words and deeds and steadfast unity. It cites Jesus's glad tidings of a messenger named Ahmad and invites believers to the 'saving trade' of faith and sacrifice."
+    },
+    "الجمعة": {
+      "ar": "مدنية تبرز مكانة البعثة المحمدية في تزكية النفوس وتعليم الكتاب والحكمة، ثم تشرّع آداب صلاة الجمعة الأسبوعية. وتُعاتب من انفضّوا إلى قافلة تجارةٍ وصلت المدينة أثناء الخطبة، مرجّحةً ما عند الله على اللهو والتجارة.",
+      "fr": "Sourate médinoise soulignant la mission du Prophète ﷺ — purifier les cœurs et enseigner le Livre et la sagesse — puis instituant l'éthique de la prière du vendredi. Elle corrige ceux qui quittèrent le sermon pour une caravane marchande, plaçant le rappel de Dieu au-dessus du négoce.",
+      "en": "A Medinan surah highlighting the Prophet's ﷺ mission to purify hearts and teach scripture and wisdom, then establishing Friday congregational prayer. It gently rebukes leaving the sermon for an arriving trade caravan, prioritizing remembrance of God over commerce."
+    },
+    "الفتح": {
+      "ar": "نزلت في السنة السادسة للهجرة أثناء عودة النبي ﷺ من صلح الحديبية، فبشّرته بأن هذا الصلح السلمي «فتحٌ مبين» رغم ظاهره الصعب. وتشيد ببيعة الرضوان تحت الشجرة والسكينة النازلة على قلوب الصحابة، وتبشّر بدخول المسجد الحرام آمنين.",
+      "fr": "Révélée en l'an 6 H sur le chemin du retour d'Al-Hudaybiya, proclamant ce traité de paix « victoire éclatante » malgré son apparence exigeante. Elle honore le serment d'allégeance sous l'arbre (Bay'at ar-Ridwân), la sérénité descendue sur les compagnons et l'entrée prochaine à La Mecque en paix.",
+      "en": "Revealed in 6 AH on the return from Hudaybiyah, proclaiming the peace treaty a 'clear victory' despite seeming concessions. It honors the Pledge of Pleasure beneath the tree, the tranquility sent into believers' hearts, and the promised peaceful entry to Makkah."
+    },
+    "المائدة": {
+      "ar": "من آخر ما نزل بالمدينة، وفيها آية إكمال الدين التي نزلت يوم عرفة في حجة الوداع (10 هـ). تفتتح بالأمر بالوفاء بالعقود، وتفصّل أحكام الطيبات والوضوء والعدل التام مع المخالفين، وتختتم بحوار عيسى عليه السلام يوم القيامة.",
+      "fr": "L'une des toutes dernières sourates médinoises, contenant le verset du parachèvement de la religion révélé à 'Arafa lors du Pèlerinage d'adieu (10 H). Elle s'ouvre sur le respect des engagements, codifie le licite et la justice impartiale même envers des adversaires, et s'achève par le dialogue de Jésus au Jour dernier.",
+      "en": "Among the very last Medinan surahs, containing the verse perfecting the religion revealed at 'Arafah during the Farewell Pilgrimage (10 AH). Opening with honoring all contracts, it details lawful sustenance, impartial justice even toward rivals, and closes with Jesus's dialogue on Judgment Day."
+    },
+    "التوبة": {
+      "ar": "نزلت في السنة التاسعة للهجرة بمناسبة غزوة تبوك وإعلان البراءة من العهود المنقوضة، وهي السورة الوحيدة التي تبدأ بلا بسملة. تفضح أعذار المتخلفين وتخلّد قصة توبة الثلاثة الذين خُلّفوا بصدقٍ نادر، وتختم بوصف رحمة النبي ﷺ ورأفته بالمؤمنين.",
+      "fr": "Révélée en l'an 9 H autour de l'expédition de Tabûk et de la dénonciation des pactes rompus, seule sourate dépourvue de Basmala initiale. Elle dévoile les prétextes des hypocrites, immortalise le repentir sincère des trois compagnons restés en arrière et s'achève sur la compassion profonde du Prophète ﷺ.",
+      "en": "Revealed in 9 AH around the Tabuk expedition and renouncing broken treaties, the only surah opening without the Basmalah. It exposes hypocrites' excuses, immortalizes the sincere repentance of the three companions left behind, and closes by celebrating the Prophet's ﷺ deep compassion."
+    },
+    "النصر": {
+      "ar": "آخر سورة نزلت كاملةً في أواخر العهد المدني قبيل وفاة النبي ﷺ، وقد فهم منها ابن عباس رضي الله عنه نعيَ رسول الله ﷺ واقتراب أجله. فجعلت شكر النصر والفتح في التسبيح والحمد والاستغفار والتواضع التام لله.",
+      "fr": "Dernière sourate révélée intégralement vers la fin de la mission médinoise ; Ibn 'Abbâs y comprit l'annonce de l'achèvement de la mission et de la fin proche du Prophète ﷺ. Elle enseigne à accueillir le triomphe non par l'orgueil, mais par la louange, la glorification et la demande de pardon.",
+      "en": "The final surah revealed in its entirety near the end of the Prophet's ﷺ life; Ibn 'Abbas understood it as signaling the completion of his mission and approaching passing. It teaches meeting triumph not with pride, but with praise, humility, and seeking forgiveness."
+    }
+  }
+}

@@ -1,0 +1,2326 @@
+{
+  "phases": [
+    {
+      "phase_id": "makki-1",
+      "order": 1,
+      "period": "makki",
+      "bitha_years": [
+        1,
+        3
+      ],
+      "hijri_years": null,
+      "approx_ce": "610–613",
+      "label": {
+        "ar": "العهد المكي الأول — بدء الوحي والدعوة السرية",
+        "fr": "Mecquoise I — Début de la Révélation & prédication discrète",
+        "en": "Meccan I — Start of Revelation & Private Call"
+      },
+      "summary": {
+        "ar": "نزول الوحي في غار حراء، فترة الوحي، تأسيس الصلاة وتكوين النواة الأولى للمؤمنين في مكة.",
+        "fr": "Début de la révélation à Hirâ', pause du wahî, institution de la prière et formation spirituelle des premiers croyants.",
+        "en": "First revelation in the Cave of Hira, pause of revelation, establishment of prayer, and spiritual formation of early believers."
+      }
+    },
+    {
+      "phase_id": "makki-2",
+      "order": 2,
+      "period": "makki",
+      "bitha_years": [
+        4,
+        6
+      ],
+      "hijri_years": null,
+      "approx_ce": "613–616",
+      "label": {
+        "ar": "العهد المكي الثاني — الجهر بالدعوة والاضطهاد والهجرة إلى الحبشة",
+        "fr": "Mecquoise II — Prédication publique, persécutions & Abyssinie",
+        "en": "Meccan II — Public Preaching, Persecution & Abyssinia"
+      },
+      "summary": {
+        "ar": "الدعوة على جبل الصفا، اشتداد أذى قريش، الهجرة إلى الحبشة، انشقاق القمر، وإسلام عمر بن الخطاب.",
+        "fr": "Appel public sur le mont Safâ, persécutions à La Mecque, émigration en Abyssinie, fente de la lune et conversion de 'Umar.",
+        "en": "Public call at Mount Safa, rising persecution in Makkah, migration to Abyssinia, splitting of the moon, and conversion of 'Umar."
+      }
+    },
+    {
+      "phase_id": "makki-3",
+      "order": 3,
+      "period": "makki",
+      "bitha_years": [
+        7,
+        10
+      ],
+      "hijri_years": null,
+      "approx_ce": "616–619",
+      "label": {
+        "ar": "العهد المكي الثالث — الحصار وعام الحزن ورحلة الطائف",
+        "fr": "Mecquoise III — Boycott, Année de la Tristesse & Tâ'if",
+        "en": "Meccan III — Boycott, Year of Sorrow & Ta'if"
+      },
+      "summary": {
+        "ar": "حصار بني هاشم في الشعب، وفاة خديجة وأبي طالب (عام الحزن)، رحلة الطائف واستماع الجن ببطن نخلة.",
+        "fr": "Boycott des Banû Hâshim, décès de Khadîja et d'Abû Tâlib (Année de la Tristesse), voyage à Tâ'if et rencontre des djinns à Nakhla.",
+        "en": "Boycott of Banu Hashim, passing of Khadijah and Abu Talib (Year of Sorrow), journey to Ta'if, and jinn listening at Nakhlah."
+      }
+    },
+    {
+      "phase_id": "makki-4",
+      "order": 4,
+      "period": "makki",
+      "bitha_years": [
+        11,
+        13
+      ],
+      "hijri_years": null,
+      "approx_ce": "620–622",
+      "label": {
+        "ar": "العهد المكي الرابع — الإسراء والمعراج وبيعتا العقبة وعشية الهجرة",
+        "fr": "Mecquoise IV — Isrâ' & Mi'râj, Pactes d'Al-'Aqaba & veille de l'Hégire",
+        "en": "Meccan IV — Isra' & Mi'raj, Pledges of 'Aqabah & Eve of Hijrah"
+      },
+      "summary": {
+        "ar": "معجزة الإسراء والمعراج، تواصل الوفود من يثرب وبيعتا العقبة، والتهيئة للهجرة إلى المدينة.",
+        "fr": "Voyage nocturne et Ascension, rencontres et pactes d'Al-'Aqaba avec Yathrib, et préparation de l'Hégire vers Médine.",
+        "en": "Night Journey and Ascension, delegations and Pledges of 'Aqabah from Yathrib, and preparation for the Hijrah to Madinah."
+      }
+    },
+    {
+      "phase_id": "madani-1",
+      "order": 5,
+      "period": "madani",
+      "bitha_years": [
+        14,
+        15
+      ],
+      "hijri_years": [
+        1,
+        2
+      ],
+      "approx_ce": "622–624",
+      "label": {
+        "ar": "العهد المدني الأول — تأسيس مجتمع المدينة وغزوة بدر (1–2 هـ)",
+        "fr": "Médinoise I — Fondation de Médine & Bataille de Badr (1–2 H)",
+        "en": "Medinan I — Founding Madinah & Battle of Badr (1–2 AH)"
+      },
+      "summary": {
+        "ar": "الهجرة وبناء المجتمع المسلم بالمدينة، تحويل القبلة، تشريع الصيام والإذن بالقتال الدفاعي، وغزوة بدر الكبرى.",
+        "fr": "Arrivée à Médine, fondation civique et cultuelle, changement de la Qibla, autorisation d'autodéfense et bataille de Badr.",
+        "en": "Arrival in Madinah, civic and ritual foundations, shift of the Qiblah, permission of self-defense, and the Battle of Badr."
+      }
+    },
+    {
+      "phase_id": "madani-2",
+      "order": 6,
+      "period": "madani",
+      "bitha_years": [
+        16,
+        17
+      ],
+      "hijri_years": [
+        3,
+        4
+      ],
+      "approx_ce": "624–626",
+      "label": {
+        "ar": "العهد المدني الثاني — غزوة أحد والتشريع الاجتماعي وبنو النضير (3–4 هـ)",
+        "fr": "Médinoise II — Uhud, législation sociale & Banû an-Nadîr (3–4 H)",
+        "en": "Medinan II — Uhud, Social Legislation & Banu an-Nadir (3–4 AH)"
+      },
+      "summary": {
+        "ar": "غزوة أحد واستخلاص دروسها، تشريع المواريث وحقوق الأيتام والنساء، وإجلاء بني النضير في السنة الرابعة.",
+        "fr": "Bataille d'Uhud et ses leçons, protection des orphelins/veuves et droit successoral, puis expulsion des Banû an-Nadîr.",
+        "en": "Battle of Uhud and its lessons, orphan/family/inheritance legislation, and expulsion of Banu an-Nadir."
+      }
+    },
+    {
+      "phase_id": "madani-3",
+      "order": 7,
+      "period": "madani",
+      "bitha_years": [
+        18,
+        19
+      ],
+      "hijri_years": [
+        5,
+        6
+      ],
+      "approx_ce": "626–628",
+      "label": {
+        "ar": "العهد المدني الثالث — الخندق وبنو المصطلق وصلح الحديبية (5–6 هـ)",
+        "fr": "Médinoise III — Fossé, Banû al-Mustaliq & Al-Hudaybiyya (5–6 H)",
+        "en": "Medinan III — Trench, Banu al-Mustaliq & Hudaybiyah (5–6 AH)"
+      },
+      "summary": {
+        "ar": "غزوة الخندق (الأحزاب)، غزوة بني المصطلق وحادثة الإفك، إبطال الظهار، ثم صلح الحديبية وبيعة الرضوان.",
+        "fr": "Siège du Fossé, expédition des Banû al-Mustaliq et affaire de l'Ifk, abolition du Zihâr, puis traité d'Al-Hudaybiyya.",
+        "en": "Siege of the Trench, Banu al-Mustaliq and the slander incident (Al-Ifk), abolition of Zihar, and Treaty of Hudaybiyah."
+      }
+    },
+    {
+      "phase_id": "madani-4",
+      "order": 8,
+      "period": "madani",
+      "bitha_years": [
+        20,
+        23
+      ],
+      "hijri_years": [
+        7,
+        10
+      ],
+      "approx_ce": "628–632",
+      "label": {
+        "ar": "العهد المدني الرابع — فتح مكة وتبوك وعام الوفود وحجة الوداع (7–10 هـ)",
+        "fr": "Médinoise IV — Conquête de La Mecque, Tabûk, Délégations & Adieu (7–10 H)",
+        "en": "Medinan IV — Conquest of Makkah, Tabuk, Delegations & Farewell (7–10 AH)"
+      },
+      "summary": {
+        "ar": "ما بعد الحديبية، فتح مكة (8 هـ)، غزوة تبوك وعام الوفود (9 هـ)، ثم حجة الوداع وإكمال الدين (10 هـ).",
+        "fr": "Suite d'Al-Hudaybiyya, Conquête de La Mecque (8 H), Tabûk et Année des Délégations (9 H), puis Pèlerinage d'Adieu (10 H).",
+        "en": "Post-Hudaybiyah period, Conquest of Makkah (8 AH), Tabuk and Year of Delegations (9 AH), and Farewell Pilgrimage (10 AH)."
+      }
+    }
+  ],
+  "events": [
+    {
+      "event_id": "y01-cave-hira",
+      "bitha_year": 1,
+      "approx_ce": "610",
+      "month_hijri": "Ramadan",
+      "phase_id": "makki-1",
+      "dating_confidence": "anchored_sira",
+      "location": {
+        "ar": "غار حراء، مكة المكرمة",
+        "fr": "Grotte de Hirâ', La Mecque",
+        "en": "Cave of Hira, Makkah"
+      },
+      "title": {
+        "ar": "بدء الوحي في غار حراء والإعداد الروحي الأول",
+        "fr": "Début de la Révélation à la grotte de Hirâ' et première préparation spirituelle",
+        "en": "First Revelation in the Cave of Hira & Early Spiritual Preparation"
+      },
+      "summary": {
+        "ar": "نزول أولى آيات القرآن «اقرأ» في غار حراء في رمضان من السنة الأولى للبعثة، تلاها تثبيت النبي ﷺ والأمر بقيام الليل وترتيل القرآن، مع بدايات معارضة أبي جهل عند الكعبة.",
+        "fr": "Descente des cinq premiers versets (« Lis ! ») à la grotte de Hirâ' en Ramadan de l'an 1, suivie du réconfort prophétique, de la prière nocturne et des premières hostilités d'Abû Jahl près de la Kaaba.",
+        "en": "Descent of the opening five verses ('Read!') in the Cave of Hira in Ramadan of Year 1, followed by prophetic reassurance, night vigil, and Abu Jahl's earliest opposition by the Ka'bah."
+      },
+      "key_figures": [
+        "Muhammad ﷺ",
+        "Jibrîl",
+        "Khadîja bint Khuwaylid",
+        "Abû Jahl"
+      ],
+      "matching_keywords": {
+        "ar": [
+          "غار حراء",
+          "اقرأ",
+          "بدء الوحي",
+          "قيام الليل",
+          "أبو جهل"
+        ],
+        "fr": [
+          "grotte de Hira",
+          "première révélation",
+          "Iqra",
+          "prière nocturne",
+          "Abû Jahl"
+        ],
+        "en": [
+          "Cave of Hira",
+          "first revelation",
+          "Iqra",
+          "night vigil",
+          "Abu Jahl"
+        ]
+      },
+      "suras": [
+        "العلق",
+        "القلم",
+        "المزمل"
+      ]
+    },
+    {
+      "event_id": "y01-fatrat-al-wahy",
+      "bitha_year": 1,
+      "approx_ce": "610",
+      "month_hijri": null,
+      "phase_id": "makki-1",
+      "dating_confidence": "anchored_sira",
+      "location": {
+        "ar": "مكة المكرمة",
+        "fr": "La Mecque",
+        "en": "Makkah"
+      },
+      "title": {
+        "ar": "فترة الوحي واستئناف الإنذار (يا أيها المدثر)",
+        "fr": "Pause de la révélation (Fatrat al-Wahy) et lancement de l'avertissement",
+        "en": "Pause of Revelation (Fatrat al-Wahy) & Launch of the Warning"
+      },
+      "summary": {
+        "ar": "عودة الوحي بعد فترة وجيزة من انقطاعه إيذانًا ببدء الإنذار والدعوة إلى التوحيد، والردّ على طعن الوليد بن المغيرة في القرآن.",
+        "fr": "Reprise de la révélation après une brève interruption, lançant officiellement la mission d'avertissement et répondant au dénigrement d'Al-Walîd ibn al-Mughîra.",
+        "en": "Resumption of revelation after a brief pause, inaugurating the mission of warning and answering Al-Walid ibn al-Mughirah's dismissal of the Qur'an."
+      },
+      "key_figures": [
+        "Muhammad ﷺ",
+        "Jibrîl",
+        "Al-Walîd ibn al-Mughîra"
+      ],
+      "matching_keywords": {
+        "ar": [
+          "فترة الوحي",
+          "المدثر",
+          "قم فأنذر",
+          "الوليد بن المغيرة"
+        ],
+        "fr": [
+          "Fatrat al-Wahy",
+          "interruption de la révélation",
+          "Al-Walîd ibn al-Mughîra",
+          "avertissement"
+        ],
+        "en": [
+          "Fatrat al-Wahy",
+          "pause of revelation",
+          "Al-Walid ibn al-Mughirah",
+          "arise and warn"
+        ]
+      },
+      "suras": [
+        "المدثر"
+      ]
+    },
+    {
+      "event_id": "y01-salat-fatiha",
+      "bitha_year": 1,
+      "approx_ce": "610–611",
+      "month_hijri": null,
+      "phase_id": "makki-1",
+      "dating_confidence": "anchored_sira",
+      "location": {
+        "ar": "مكة المكرمة",
+        "fr": "La Mecque",
+        "en": "Makkah"
+      },
+      "title": {
+        "ar": "نزول الفاتحة كاملةً وتشريع الصلاة الأولى",
+        "fr": "Révélation intégrale d'Al-Fâtiha et institution de la prière",
+        "en": "Complete Revelation of Al-Fatihah & Early Establishment of Prayer"
+      },
+      "summary": {
+        "ar": "أولى السور الكاملة نزولًا في بدايات العهد المكي، شُرعت لتكون ركنًا جامعًا في كل صلاة يومية.",
+        "fr": "Première sourate révélée intégralement dès le début de la mission mecquoise, établie comme pilier de chaque prière quotidienne.",
+        "en": "First surah revealed in its entirety in early Makkah, established as the core pillar of every daily prayer."
+      },
+      "key_figures": [
+        "Muhammad ﷺ",
+        "Jibrîl"
+      ],
+      "matching_keywords": {
+        "ar": [
+          "الفاتحة",
+          "أم الكتاب",
+          "السبع المثاني",
+          "الصلاة"
+        ],
+        "fr": [
+          "Al-Fâtiha",
+          "première sourate complète",
+          "prière quotidienne"
+        ],
+        "en": [
+          "Al-Fatihah",
+          "first complete surah",
+          "daily prayer"
+        ]
+      },
+      "suras": [
+        "الفاتحة"
+      ]
+    },
+    {
+      "event_id": "y02-early-meccan-formation",
+      "bitha_year": 2,
+      "approx_ce": "611–612",
+      "month_hijri": null,
+      "phase_id": "makki-1",
+      "dating_confidence": "phase_estimated",
+      "location": {
+        "ar": "مكة المكرمة",
+        "fr": "La Mecque",
+        "en": "Makkah"
+      },
+      "title": {
+        "ar": "التكوين الروحي والاجتماعي للرعيل الأول (إعتاق المستضعفين)",
+        "fr": "Formation des premiers croyants et affranchissement des opprimés (Abû Bakr & Bilâl)",
+        "en": "Spiritual Formation of Early Believers & Freeing the Oppressed (Abu Bakr & Bilal)"
+      },
+      "summary": {
+        "ar": "ترسيخ اليقين بالآخرة، ونبذ وأد البنات والظلم الاجتماعي، ومبادرة أبي بكر الصديق إلى إعتاق المستضعفين كبلال رضي الله عنهما في سبيل الله.",
+        "fr": "Ancrage de la foi en l'Au-delà, condamnation de l'infanticide et de l'avidité, et affranchissement par Abû Bakr d'esclaves persécutés comme Bilâl.",
+        "en": "Grounding faith in the Hereafter, condemning female infanticide and greed, and Abu Bakr freeing persecuted enslaved believers such as Bilal."
+      },
+      "key_figures": [
+        "Muhammad ﷺ",
+        "Abû Bakr as-Siddîq",
+        "Bilâl ibn Rabâh"
+      ],
+      "matching_keywords": {
+        "ar": [
+          "أبو بكر",
+          "بلال",
+          "إعتاق",
+          "وأد البنات",
+          "الدعوة السرية"
+        ],
+        "fr": [
+          "Abû Bakr",
+          "Bilâl",
+          "affranchissement",
+          "infanticide",
+          "prédication discrète"
+        ],
+        "en": [
+          "Abu Bakr",
+          "Bilal",
+          "manumission",
+          "female infanticide",
+          "early Makkah"
+        ]
+      },
+      "suras": [
+        "التكوير",
+        "الأعلى",
+        "الليل",
+        "الفجر",
+        "العصر",
+        "العاديات"
+      ]
+    },
+    {
+      "event_id": "y02-consolation-duha",
+      "bitha_year": 2,
+      "approx_ce": "611–612",
+      "month_hijri": null,
+      "phase_id": "makki-1",
+      "dating_confidence": "anchored_sira",
+      "location": {
+        "ar": "مكة المكرمة",
+        "fr": "La Mecque",
+        "en": "Makkah"
+      },
+      "title": {
+        "ar": "انقطاع قصير للوحي ومواساة النبي ﷺ (الضحى والشرح)",
+        "fr": "Brève interruption de la révélation et consolation prophétique (Ad-Duhâ & Ash-Sharh)",
+        "en": "Brief Pause in Revelation & Divine Consolation (Ad-Duha & Ash-Sharh)"
+      },
+      "summary": {
+        "ar": "نزول سورتي الضحى والشرح عقب توقف قصير للوحي وتعيير بعض المشركين، لتجديد التطمين برعاية الله للنبي ﷺ ورفع ذكره.",
+        "fr": "Révélation d'Ad-Duhâ et Ash-Sharh après une pause du wahî ayant suscité les railleries des opposants, rappelant la sollicitude constante de Dieu.",
+        "en": "Revelation of Ad-Duha and Ash-Sharh after a brief pause in revelation and taunts from opponents, affirming God's constant care."
+      },
+      "key_figures": [
+        "Muhammad ﷺ"
+      ],
+      "matching_keywords": {
+        "ar": [
+          "انقطاع الوحي",
+          "الضحى",
+          "الشرح",
+          "ما ودعك ربك"
+        ],
+        "fr": [
+          "interruption du wahî",
+          "Ad-Duhâ",
+          "Ash-Sharh",
+          "consolation"
+        ],
+        "en": [
+          "pause in revelation",
+          "Ad-Duha",
+          "Ash-Sharh",
+          "your Lord has not forsaken you"
+        ]
+      },
+      "suras": [
+        "الضحى",
+        "الشرح"
+      ]
+    },
+    {
+      "event_id": "y03-sons-passing-kawthar",
+      "bitha_year": 3,
+      "approx_ce": "612–613",
+      "month_hijri": null,
+      "phase_id": "makki-1",
+      "dating_confidence": "anchored_sira",
+      "location": {
+        "ar": "مكة المكرمة",
+        "fr": "La Mecque",
+        "en": "Makkah"
+      },
+      "title": {
+        "ar": "وفاة أبناء النبي ﷺ الذكور وتعيير العاص بن وائل (الكوثر)",
+        "fr": "Décès des fils du Prophète ﷺ et railleries d'Al-'Âs ibn Wâ'il (Al-Kawthar)",
+        "en": "Passing of the Prophet's ﷺ Sons & Taunts of Al-'As ibn Wa'il (Al-Kawthar)"
+      },
+      "summary": {
+        "ar": "تعيير بعض زعماء قريش كالعاص بن وائل للنبي ﷺ بعد وفاة أبنائه الذكور بأنه «أبتر»، فنزلت البشارة بنهر الكوثر وبقاء ذكره.",
+        "fr": "Railleries de notables comme Al-'Âs ibn Wâ'il qualifiant le Prophète ﷺ de « sans postérité » après la mort de ses fils, suivies de la promesse d'Al-Kawthar.",
+        "en": "Taunts by Al-'As ibn Wa'il calling the Prophet ﷺ cut off after his infant sons passed away, answered by the promise of Al-Kawthar."
+      },
+      "key_figures": [
+        "Muhammad ﷺ",
+        "Al-'Âs ibn Wâ'il"
+      ],
+      "matching_keywords": {
+        "ar": [
+          "الكوثر",
+          "الأبتر",
+          "العاص بن وائل",
+          "أبناء النبي"
+        ],
+        "fr": [
+          "Al-Kawthar",
+          "Abtar",
+          "Al-'Âs ibn Wâ'il",
+          "fils du Prophète"
+        ],
+        "en": [
+          "Al-Kawthar",
+          "Al-'As ibn Wa'il",
+          "Prophet's sons",
+          "cut off"
+        ]
+      },
+      "suras": [
+        "الكوثر"
+      ]
+    },
+    {
+      "event_id": "y03-tawhid-rupture",
+      "bitha_year": 3,
+      "approx_ce": "612–613",
+      "month_hijri": null,
+      "phase_id": "makki-1",
+      "dating_confidence": "phase_estimated",
+      "location": {
+        "ar": "مكة المكرمة",
+        "fr": "La Mecque",
+        "en": "Makkah"
+      },
+      "title": {
+        "ar": "رفض مساومة قريش العقدية وتقرير التوحيد الخالص",
+        "fr": "Rejet du compromis idolâtre de Quraysh et profession pure du Tawhîd",
+        "en": "Rejecting Quraysh's Religious Compromise & Pure Affirmation of Tawhid"
+      },
+      "summary": {
+        "ar": "مفاوضة بعض سادة قريش على عبادة متبادلة ورفضها الحاسم («لكم دينكم ولي دين»)، وإجابة سؤال المشركين «انسب لنا ربك» بسورة الإخلاص، مع السور المعوذة.",
+        "fr": "Refus ferme du compromis cultuel proposé par Quraysh (Al-Kâfirûn), réponse à leur question sur Dieu (Al-Ikhlâs), et révélation des sourates protectrices.",
+        "en": "Firm rejection of Quraysh's alternating-worship proposal (Al-Kafirun), pure definition of God (Al-Ikhlas), and the protective surahs."
+      },
+      "key_figures": [
+        "Muhammad ﷺ",
+        "Chefs de Quraysh"
+      ],
+      "matching_keywords": {
+        "ar": [
+          "الكافرون",
+          "الإخلاص",
+          "انسب لنا ربك",
+          "المعوذتان",
+          "مساومة قريش"
+        ],
+        "fr": [
+          "Al-Kâfirûn",
+          "Al-Ikhlâs",
+          "compromis idolâtre",
+          "Mu'awwidhatân",
+          "Tawhîd"
+        ],
+        "en": [
+          "Al-Kafirun",
+          "Al-Ikhlas",
+          "compromise worship",
+          "Mu'awwidhatan",
+          "Tawhid"
+        ]
+      },
+      "suras": [
+        "التكاثر",
+        "الماعون",
+        "الكافرون",
+        "الفيل",
+        "الفلق",
+        "الناس",
+        "الإخلاص"
+      ]
+    },
+    {
+      "event_id": "y04-mount-safa",
+      "bitha_year": 4,
+      "approx_ce": "613",
+      "month_hijri": null,
+      "phase_id": "makki-2",
+      "dating_confidence": "anchored_sira",
+      "location": {
+        "ar": "جبل الصفا، مكة المكرمة",
+        "fr": "Mont Safâ, La Mecque",
+        "en": "Mount Safa, Makkah"
+      },
+      "title": {
+        "ar": "الجهر بالدعوة على جبل الصفا وعداوة أبي لهب",
+        "fr": "Appel public sur le mont Safâ et hostilité ouverte d'Abû Lahab",
+        "en": "Public Call from Mount Safa & Open Hostility of Abu Lahab"
+      },
+      "summary": {
+        "ar": "دعوة النبي ﷺ عشيرته الأقربين علنًا من على جبل الصفا، ومقاطعة عمه أبي لهب له بقوله «تبًّا لك»، ثم أذى زوجته أم جميل.",
+        "fr": "Proclamation publique du message à ses proches depuis le mont Safâ, interrompue par les malédictions de son oncle Abû Lahab et suivie des persécutions d'Umm Jamîl.",
+        "en": "Public proclamation to his kin from Mount Safa, interrupted by his uncle Abu Lahab's curse and followed by Umm Jamil's harassment."
+      },
+      "key_figures": [
+        "Muhammad ﷺ",
+        "Abû Lahab",
+        "Umm Jamîl"
+      ],
+      "matching_keywords": {
+        "ar": [
+          "جبل الصفا",
+          "وأنذر عشيرتك الأقربين",
+          "أبو لهب",
+          "أم جميل",
+          "الجهر بالدعوة"
+        ],
+        "fr": [
+          "mont Safâ",
+          "appel public",
+          "Abû Lahab",
+          "Umm Jamîl",
+          "prédication publique"
+        ],
+        "en": [
+          "Mount Safa",
+          "public preaching",
+          "Abu Lahab",
+          "Umm Jamil",
+          "warn your closest kin"
+        ]
+      },
+      "suras": [
+        "المسد"
+      ]
+    },
+    {
+      "event_id": "y04-ibn-umm-maktum",
+      "bitha_year": 4,
+      "approx_ce": "613–614",
+      "month_hijri": null,
+      "phase_id": "makki-2",
+      "dating_confidence": "anchored_sira",
+      "location": {
+        "ar": "مكة المكرمة",
+        "fr": "La Mecque",
+        "en": "Makkah"
+      },
+      "title": {
+        "ar": "واقعة عبد الله بن أم مكتوم وميزان الكرامة بالتقوى",
+        "fr": "Rencontre de 'Abd Allâh ibn Umm Maktûm lors de l'entretien avec les notables",
+        "en": "Incident of 'Abd Allah ibn Umm Maktum & Standard of Piety"
+      },
+      "summary": {
+        "ar": "إقبال الصحابي الكفيف عبد الله بن أم مكتوم مسترشدًا أثناء انشغال النبي ﷺ بدعوة سادة قريش، ونزول سورة عبس لتقرير أن الميزان بالتقوى وطلب الهدى.",
+        "fr": "Venue du compagnon aveugle 'Abd Allâh ibn Umm Maktûm alors que le Prophète ﷺ parlait aux chefs de Quraysh, établissant la primauté de la sincérité sur le rang social.",
+        "en": "Visit of the blind companion 'Abd Allah ibn Umm Maktum while the Prophet ﷺ addressed Quraysh elders, establishing sincerity over social status."
+      },
+      "key_figures": [
+        "Muhammad ﷺ",
+        "'Abd Allâh ibn Umm Maktûm"
+      ],
+      "matching_keywords": {
+        "ar": [
+          "ابن أم مكتوم",
+          "عبس",
+          "الأعمى",
+          "سادة قريش"
+        ],
+        "fr": [
+          "Ibn Umm Maktûm",
+          "'Abasa",
+          "compagnon aveugle"
+        ],
+        "en": [
+          "Ibn Umm Maktum",
+          "'Abasa",
+          "blind companion"
+        ]
+      },
+      "suras": [
+        "عبس"
+      ]
+    },
+    {
+      "event_id": "y04-persecutions-begin",
+      "bitha_year": 4,
+      "approx_ce": "613–614",
+      "month_hijri": null,
+      "phase_id": "makki-2",
+      "dating_confidence": "phase_estimated",
+      "location": {
+        "ar": "مكة المكرمة",
+        "fr": "La Mecque",
+        "en": "Makkah"
+      },
+      "title": {
+        "ar": "اشتداد تعذيب المستضعفين وسخرية زعماء قريش",
+        "fr": "Début des persécutions contre les croyants vulnérables et sarcasmes des notables",
+        "en": "Intensifying Persecution of Vulnerable Muslims & Elite Ridicule"
+      },
+      "summary": {
+        "ar": "تصاعد إيذاء المستضعفين في مكة وتثبيتهم بقصة أصحاب الأخدود، وتطمين النبي ﷺ في تلقي الوحي، مع التذكير بليلة القدر ويوم القيامة.",
+        "fr": "Durcissement des sévices à La Mecque réconforté par le récit des Gens du Fossé (Al-Burûj), apaisement lors de la réception du Coran (Al-Qiyâma) et réplique aux calomniateurs.",
+        "en": "Escalating torture of vulnerable believers comforted by the People of the Trench (Al-Buruj), reassurance on memorizing revelation (Al-Qiyamah), and rebuke of wealthy mockers."
+      },
+      "key_figures": [
+        "Muhammad ﷺ",
+        "Premiers musulmans persécutés"
+      ],
+      "matching_keywords": {
+        "ar": [
+          "تعذيب المستضعفين",
+          "أصحاب الأخدود",
+          "ليلة القدر",
+          "لا تحرك به لسانك"
+        ],
+        "fr": [
+          "persécutions",
+          "Gens du Fossé",
+          "Laylat al-Qadr",
+          "mémorisation du Coran"
+        ],
+        "en": [
+          "persecution",
+          "People of the Trench",
+          "Laylat al-Qadr",
+          "rushing tongue"
+        ]
+      },
+      "suras": [
+        "القدر",
+        "الشمس",
+        "البروج",
+        "التين",
+        "قريش",
+        "القارعة",
+        "القيامة",
+        "الهمزة",
+        "المرسلات"
+      ]
+    },
+    {
+      "event_id": "y05-first-abyssinia",
+      "bitha_year": 5,
+      "approx_ce": "614–615",
+      "month_hijri": null,
+      "phase_id": "makki-2",
+      "dating_confidence": "anchored_sira",
+      "location": {
+        "ar": "مكة المكرمة والحبشة",
+        "fr": "La Mecque & Abyssinie",
+        "en": "Makkah & Abyssinia"
+      },
+      "title": {
+        "ar": "الهجرة إلى الحبشة وتلاوة جعفر لسورة مريم أمام النجاشي",
+        "fr": "Hégire en Abyssinie et récitation de Sourate Maryam par Ja'far devant le Négus",
+        "en": "Migration to Abyssinia & Ja'far's Recitation of Surah Maryam Before the Negus"
+      },
+      "summary": {
+        "ar": "هجرة طائفة من الصحابة فرارًا بدينهم إلى الحبشة في السنة الخامسة، وتلاوة جعفر بن أبي طالب صدر سورة مريم أمام النجاشي الذي بكى وأمّن المسلمين.",
+        "fr": "Émigration d'un groupe de compagnons vers l'Abyssinie en l'an 5 ; Ja'far ibn Abî Tâlib récite le début de Sourate Maryam devant le Négus, qui accorde l'asile aux musulmans.",
+        "en": "Migration of companions to Abyssinia in Year 5; Ja'far ibn Abi Talib recites Surah Maryam before the Negus, who weeps and grants asylum."
+      },
+      "key_figures": [
+        "Ja'far ibn Abî Tâlib",
+        "An-Najâshî (Le Négus)",
+        "Umm Salama",
+        "'Uthmân ibn 'Affân"
+      ],
+      "matching_keywords": {
+        "ar": [
+          "الهجرة إلى الحبشة",
+          "جعفر بن أبي طالب",
+          "النجاشي",
+          "مريم"
+        ],
+        "fr": [
+          "Abyssinie",
+          "Éthiopie",
+          "Ja'far",
+          "Négus",
+          "Maryam"
+        ],
+        "en": [
+          "Abyssinia",
+          "Ethiopia",
+          "Ja'far",
+          "Negus",
+          "Maryam"
+        ]
+      },
+      "suras": [
+        "مريم"
+      ]
+    },
+    {
+      "event_id": "y05-najm-kaaba-prostration",
+      "bitha_year": 5,
+      "approx_ce": "615",
+      "month_hijri": "Ramadan",
+      "phase_id": "makki-2",
+      "dating_confidence": "anchored_sira",
+      "location": {
+        "ar": "المسجد الحرام، مكة المكرمة",
+        "fr": "La Kaaba, La Mecque",
+        "en": "Al-Masjid al-Haram, Makkah"
+      },
+      "title": {
+        "ar": "الجهر بسورة النجم عند الكعبة والسجدة الأولى",
+        "fr": "Récitation publique de Sourate An-Najm à la Kaaba et prosternation collective",
+        "en": "Public Recitation of Surah An-Najm at the Ka'bah & First Prostration"
+      },
+      "summary": {
+        "ar": "أول سورة جهر بها النبي ﷺ عند الكعبة في رمضان من السنة الخامسة وسجد عند ختامها فسجد المسلمون ومن حضر من قريش.",
+        "fr": "Première sourate récitée à haute voix par le Prophète ﷺ près de la Kaaba en Ramadan de l'an 5, close par une prosternation qui saisit toute l'assemblée.",
+        "en": "First surah recited aloud by the Prophet ﷺ at the Ka'bah in Ramadan of Year 5, closing with a prostration that moved the whole gathering."
+      },
+      "key_figures": [
+        "Muhammad ﷺ",
+        "Assemblée de Quraysh"
+      ],
+      "matching_keywords": {
+        "ar": [
+          "سورة النجم",
+          "السجدة",
+          "الكعبة",
+          "اللات والعزى"
+        ],
+        "fr": [
+          "An-Najm",
+          "prosternation à la Kaaba",
+          "Al-Lât",
+          "Al-'Uzzâ"
+        ],
+        "en": [
+          "An-Najm",
+          "prostration at Ka'bah",
+          "Al-Lat",
+          "Al-'Uzza"
+        ]
+      },
+      "suras": [
+        "النجم"
+      ]
+    },
+    {
+      "event_id": "y05-splitting-moon-and-debates",
+      "bitha_year": 5,
+      "approx_ce": "615",
+      "month_hijri": null,
+      "phase_id": "makki-2",
+      "dating_confidence": "anchored_sira",
+      "location": {
+        "ar": "مكة المكرمة",
+        "fr": "La Mecque",
+        "en": "Makkah"
+      },
+      "title": {
+        "ar": "معجزة انشقاق القمر وجدال زعماء قريش حول التوحيد والبعث",
+        "fr": "Signe de la fente de la lune et grands débats doctrinaux avec les chefs de Quraysh",
+        "en": "Splitting of the Moon & Doctrinal Debates with Quraysh Chiefs"
+      },
+      "summary": {
+        "ar": "واقعة انشقاق القمر وإعراض بعض قريش، واشتداد المناظرات حول توحيد الآلهة وبشرية الرسول ﷺ ونزول القرآن منجّمًا، مع التذكير بمصارع الأمم.",
+        "fr": "Signe de la fente de la lune (Al-Qamar), confrontation avec les chefs de Quraysh indignés par le Dieu Unique (Sâd) et réfutation de leurs objections sur la révélation progressive.",
+        "en": "Splitting of the moon (Al-Qamar), confrontation with Quraysh leaders over monotheism (Sad), and answers to objections regarding gradual revelation."
+      },
+      "key_figures": [
+        "Muhammad ﷺ",
+        "Abû Tâlib",
+        "Chefs de Quraysh"
+      ],
+      "matching_keywords": {
+        "ar": [
+          "انشقاق القمر",
+          "أجعل الآلهة إلها واحدا",
+          "عباد الرحمن",
+          "أبو طالب"
+        ],
+        "fr": [
+          "fente de la lune",
+          "Al-Qamar",
+          "débats avec Quraysh",
+          "Sâd"
+        ],
+        "en": [
+          "splitting of the moon",
+          "Al-Qamar",
+          "Quraysh debates",
+          "Sad"
+        ]
+      },
+      "suras": [
+        "ق",
+        "البلد",
+        "الطارق",
+        "القمر",
+        "ص",
+        "الأعراف",
+        "يس",
+        "الفرقان",
+        "فاطر"
+      ]
+    },
+    {
+      "event_id": "y06-umar-conversion",
+      "bitha_year": 6,
+      "approx_ce": "615–616",
+      "month_hijri": null,
+      "phase_id": "makki-2",
+      "dating_confidence": "anchored_sira",
+      "location": {
+        "ar": "مكة المكرمة (دار الأرقم / بيت فاطمة بنت الخطاب)",
+        "fr": "La Mecque (maison de Fâtima bint al-Khattâb / Dâr al-Arqam)",
+        "en": "Makkah (Fatimah bint al-Khattab's house / Dar al-Arqam)"
+      },
+      "title": {
+        "ar": "إسلام عمر بن الخطاب رضي الله عنه ومواساة المؤمنين بقصص الأنبياء",
+        "fr": "Conversion de 'Umar ibn al-Khattâb et cycle narratif de réconfort prophétique",
+        "en": "Conversion of 'Umar ibn al-Khattab & Prophetic Narratives of Solace"
+      },
+      "summary": {
+        "ar": "إسلام عمر بن الخطاب رضي الله عنه بعد سماعه صدر سورة طه في بيت أخته فاطمة، وتتابع سور القصص القرآني (الشعراء والنمل والقصص) لتثبيت المستضعفين في مكة.",
+        "fr": "Conversion de 'Umar ibn al-Khattâb bouleversé par l'écoute de Sourate Tâ-Hâ chez sa sœur Fâtima, suivie des grandes fresques prophétiques (Ash-Shu'arâ', An-Naml, Al-Qasas) fortifiant les croyants.",
+        "en": "Conversion of 'Umar ibn al-Khattab upon hearing Surah Taha at his sister Fatimah's home, followed by the prophetic narrative cycle (Ash-Shu'ara', An-Naml, Al-Qasas) fortifying believers."
+      },
+      "key_figures": [
+        "'Umar ibn al-Khattâb",
+        "Fâtima bint al-Khattâb",
+        "Sa'îd ibn Zayd",
+        "Khabbâb ibn al-Aratt",
+        "Hamza ibn 'Abd al-Muttalib"
+      ],
+      "matching_keywords": {
+        "ar": [
+          "إسلام عمر",
+          "عمر بن الخطاب",
+          "فاطمة بنت الخطاب",
+          "طه",
+          "دار الأرقم"
+        ],
+        "fr": [
+          "conversion de 'Umar",
+          "'Umar ibn al-Khattâb",
+          "Fâtima",
+          "Tâ-Hâ",
+          "Dâr al-Arqam"
+        ],
+        "en": [
+          "conversion of Umar",
+          "Umar ibn al-Khattab",
+          "Fatimah",
+          "Taha",
+          "Dar al-Arqam"
+        ]
+      },
+      "suras": [
+        "طه",
+        "الواقعة",
+        "الشعراء",
+        "النمل",
+        "القصص"
+      ]
+    },
+    {
+      "event_id": "y07-boycott-begins",
+      "bitha_year": 7,
+      "approx_ce": "616–617",
+      "month_hijri": null,
+      "phase_id": "makki-3",
+      "dating_confidence": "anchored_sira",
+      "location": {
+        "ar": "شعب أبي طالب، مكة المكرمة",
+        "fr": "Vallon d'Abû Tâlib, La Mecque",
+        "en": "Valley of Abu Talib, Makkah"
+      },
+      "title": {
+        "ar": "بداية حصار بني هاشم واشتداد التكذيب (يونس وهود)",
+        "fr": "Début du boycott des Banû Hâshim et appel à la fermeté (Yûnus & Hûd)",
+        "en": "Start of the Boycott of Banu Hashim & Call to Steadfastness (Yunus & Hud)"
+      },
+      "summary": {
+        "ar": "دخول الدعوة في مرحلة الحصار والمقاطعة في شعب أبي طالب مع مطالبة قريش بآيات حسية، ونزول الأمر الثقيل بالاستقامة («شيبتني هود وأخواتها»).",
+        "fr": "Entrée dans les années de boycott et de forte pression à La Mecque ; réponse aux demandes de miracles matériels et injonction exigeante de droiture (« Hûd m'a blanchi les cheveux »).",
+        "en": "Start of the boycott in Abu Talib's valley amid demands for physical miracles and the weighty command to remain steadfast ('Surah Hud aged my hair')."
+      },
+      "key_figures": [
+        "Muhammad ﷺ",
+        "Banû Hâshim",
+        "Abû Tâlib"
+      ],
+      "matching_keywords": {
+        "ar": [
+          "شعب أبي طالب",
+          "الحصار",
+          "المقاطعة",
+          "شيبتني هود",
+          "فاستقم كما أمرت"
+        ],
+        "fr": [
+          "boycott",
+          "Banû Hâshim",
+          "vallon d'Abû Tâlib",
+          "Sourate Hûd"
+        ],
+        "en": [
+          "boycott",
+          "Banu Hashim",
+          "valley of Abu Talib",
+          "Surah Hud aged my hair"
+        ]
+      },
+      "suras": [
+        "يونس",
+        "هود"
+      ]
+    },
+    {
+      "event_id": "y08-boycott-perseverance",
+      "bitha_year": 8,
+      "approx_ce": "617–618",
+      "month_hijri": null,
+      "phase_id": "makki-3",
+      "dating_confidence": "phase_estimated",
+      "location": {
+        "ar": "شعب أبي طالب، مكة المكرمة",
+        "fr": "La Mecque (durant le boycott)",
+        "en": "Makkah (during the boycott)"
+      },
+      "title": {
+        "ar": "الصبر في الشدة ووعد حفظ القرآن (يوسف والحجر والأنعام)",
+        "fr": "Endurance dans l'isolement, récit de Joseph et promesse de préservation du Coran",
+        "en": "Perseverance in Isolation, Story of Joseph & Guarantee of Qur'anic Preservation"
+      },
+      "summary": {
+        "ar": "تسلية النبي ﷺ وأصحابه بقصة يوسف عليه السلام في الابتلاء ثم التمكين، ونزول الوعد الإلهي بحفظ القرآن، وهدم خرافات الشرك في الأنعام والذبائح.",
+        "fr": "Réconfort par le récit complet de Joseph trahi puis élevé, promesse solennelle que Dieu préservera le Coran (Al-Hijr) et grande synthèse du monothéisme (Al-An'âm).",
+        "en": "Solace through Joseph's complete journey from trial to triumph, divine guarantee to preserve the Qur'an (Al-Hijr), and sweeping refutation of pagan superstitions (Al-An'am)."
+      },
+      "key_figures": [
+        "Muhammad ﷺ",
+        "Banû Hâshim"
+      ],
+      "matching_keywords": {
+        "ar": [
+          "يوسف",
+          "حفظ القرآن",
+          "فاصدع بما تؤمر",
+          "الأنعام",
+          "الحصار"
+        ],
+        "fr": [
+          "Joseph",
+          "préservation du Coran",
+          "Al-Hijr",
+          "Al-An'âm",
+          "boycott"
+        ],
+        "en": [
+          "Joseph",
+          "preservation of Qur'an",
+          "Al-Hijr",
+          "Al-An'am",
+          "boycott"
+        ]
+      },
+      "suras": [
+        "يوسف",
+        "الحجر",
+        "الأنعام",
+        "الصافات"
+      ]
+    },
+    {
+      "event_id": "y09-boycott-end",
+      "bitha_year": 9,
+      "approx_ce": "618–619",
+      "month_hijri": null,
+      "phase_id": "makki-3",
+      "dating_confidence": "phase_estimated",
+      "location": {
+        "ar": "مكة المكرمة",
+        "fr": "La Mecque",
+        "en": "Makkah"
+      },
+      "title": {
+        "ar": "فكّ الحصار وإخلاص الدين وتلميح الهجرة (لقمان وسبأ والزمر)",
+        "fr": "Fin du boycott des Banû Hâshim et prémices de l'émigration",
+        "en": "End of the Boycott & Early Intimations of Emigration"
+      },
+      "summary": {
+        "ar": "نهاية سنوات المقاطعة في الشعب، مع الردّ على لهو الحديث بوصايا لقمان، والتذكير بأن «أرض الله واسعة» للمؤمنين المضيّق عليهم.",
+        "fr": "Levée du boycott, réponse aux tentatives de distraction par la sagesse de Luqmân, et rappel que « la terre de Dieu est vaste » pour les croyants oppressés.",
+        "en": "Lifting of the boycott, answering distractions with Luqman's wisdom, and reminding oppressed believers that 'God's earth is spacious.'"
+      },
+      "key_figures": [
+        "Muhammad ﷺ",
+        "An-Nadr ibn al-Hârith"
+      ],
+      "matching_keywords": {
+        "ar": [
+          "فك الحصار",
+          "لهو الحديث",
+          "أرض الله واسعة",
+          "لقمان",
+          "الزمر"
+        ],
+        "fr": [
+          "fin du boycott",
+          "Luqmân",
+          "terre de Dieu est vaste",
+          "Az-Zumar"
+        ],
+        "en": [
+          "end of boycott",
+          "Luqman",
+          "God's earth is spacious",
+          "Az-Zumar"
+        ]
+      },
+      "suras": [
+        "لقمان",
+        "سبإ",
+        "الزمر"
+      ]
+    },
+    {
+      "event_id": "y10-year-of-sorrow-hawamim",
+      "bitha_year": 10,
+      "approx_ce": "619",
+      "month_hijri": null,
+      "phase_id": "makki-3",
+      "dating_confidence": "anchored_sira",
+      "location": {
+        "ar": "مكة المكرمة",
+        "fr": "La Mecque",
+        "en": "Makkah"
+      },
+      "title": {
+        "ar": "عام الحزن ومحاورة عتبة بن ربيعة وقحط قريش (الحواميم)",
+        "fr": "Année de la Tristesse ('Âm al-Huzn), négociation de 'Utba ibn Rabî'a et famine de Quraysh",
+        "en": "Year of Sorrow ('Am al-Huzn), 'Utbah's Bargaining & Drought of Quraysh"
+      },
+      "summary": {
+        "ar": "وفاة خديجة وأبي طالب وتصاعد العداء، مع واقعة مفاوضة عتبة بن ربيعة للنبي ﷺ وسماعه صدر فصلت، وشدة القحط الذي أصاب قريشًا (الدخان)، وتأسيس قيم الشورى والصفح.",
+        "fr": "Décès de Khadîja et d'Abû Tâlib, visite de 'Utba ibn Rabî'a bouleversé par Sourate Fussilat, sévère famine de Quraysh (Ad-Dukhân), et cycle des sourates Hâ-Mîm.",
+        "en": "Passing of Khadijah and Abu Talib, 'Utbah ibn Rabi'ah shaken by Surah Fussilat, severe drought striking Quraysh (Ad-Dukhan), and the Ha-Mim surahs."
+      },
+      "key_figures": [
+        "Muhammad ﷺ",
+        "Khadîja bint Khuwaylid",
+        "Abû Tâlib",
+        "'Utba ibn Rabî'a"
+      ],
+      "matching_keywords": {
+        "ar": [
+          "عام الحزن",
+          "وفاة خديجة",
+          "وفاة أبي طالب",
+          "عتبة بن ربيعة",
+          "الدخان",
+          "الحواميم"
+        ],
+        "fr": [
+          "Année de la Tristesse",
+          "Khadîja",
+          "Abû Tâlib",
+          "'Utba ibn Rabî'a",
+          "famine",
+          "Hawâmîm"
+        ],
+        "en": [
+          "Year of Sorrow",
+          "Khadijah",
+          "Abu Talib",
+          "'Utbah ibn Rabi'ah",
+          "drought",
+          "Ha-Mim"
+        ]
+      },
+      "suras": [
+        "غافر",
+        "فصلت",
+        "الشورى",
+        "الزخرف",
+        "الدخان",
+        "الجاثية"
+      ]
+    },
+    {
+      "event_id": "y10-taif-nakhla-jinn",
+      "bitha_year": 10,
+      "approx_ce": "619",
+      "month_hijri": "Shawwal",
+      "phase_id": "makki-3",
+      "dating_confidence": "anchored_sira",
+      "location": {
+        "ar": "الطائف ووادي نخلة",
+        "fr": "Tâ'if & vallée de Nakhla",
+        "en": "Ta'if & Valley of Nakhlah"
+      },
+      "title": {
+        "ar": "رحلة الطائف واستماع نفر من الجن للقرآن ببطن نخلة",
+        "fr": "Voyage à Tâ'if et conversion d'un groupe de djinns dans la vallée de Nakhla",
+        "en": "Journey to Ta'if & Jinn Listening to the Qur'an at Nakhlah"
+      },
+      "summary": {
+        "ar": "خروج النبي ﷺ إلى الطائف طلبًا للنصرة وما لقيه من الأذى، ثم استماع نفر من الجن لتلاوته وهو يصلي ببطن نخلة وإيمانهم به مواساةً وبشارةً (الجن والأحقاف).",
+        "fr": "Douloureux voyage à Tâ'if suivi, au retour dans la vallée de Nakhla, de l'écoute et de l'adhésion d'un groupe de djinns venus avertir leur peuple (Al-Jinn & Al-Ahqâf).",
+        "en": "Painful journey to Ta'if followed on the return at Nakhlah by a group of jinn listening to his recitation, believing, and warning their people (Al-Jinn & Al-Ahqaf)."
+      },
+      "key_figures": [
+        "Muhammad ﷺ",
+        "Zayd ibn Hâritha",
+        "Tribu de Thaqîf"
+      ],
+      "matching_keywords": {
+        "ar": [
+          "الطائف",
+          "بطن نخلة",
+          "نفر من الجن",
+          "زيد بن حارثة",
+          "ثقيف"
+        ],
+        "fr": [
+          "Tâ'if",
+          "Nakhla",
+          "djinns",
+          "Zayd ibn Hâritha",
+          "Thaqîf"
+        ],
+        "en": [
+          "Ta'if",
+          "Nakhlah",
+          "jinn",
+          "Zayd ibn Harithah",
+          "Thaqif"
+        ]
+      },
+      "suras": [
+        "الجن",
+        "الأحقاف"
+      ]
+    },
+    {
+      "event_id": "y11-isra-miraj",
+      "bitha_year": 11,
+      "approx_ce": "620",
+      "month_hijri": null,
+      "phase_id": "makki-4",
+      "dating_confidence": "anchored_sira",
+      "location": {
+        "ar": "المسجد الحرام ← المسجد الأقصى ← السماوات العلى",
+        "fr": "La Mecque → Jérusalem (Al-Aqsâ) → Ascension",
+        "en": "Makkah → Jerusalem (Al-Aqsa) → Ascension"
+      },
+      "title": {
+        "ar": "معجزة الإسراء والمعراج وفرض الصلوات الخمس",
+        "fr": "Voyage nocturne et Ascension (Al-Isrâ' wal-Mi'râj) et institution des cinq prières",
+        "en": "Night Journey & Ascension (Al-Isra' wal-Mi'raj) & Five Daily Prayers"
+      },
+      "summary": {
+        "ar": "تكريم إلهي ومواساة للنبي ﷺ عقب عام الحزن والطائف بالإسراء إلى المسجد الأقصى والمعراج، مع ميثاق أخلاقي جامع في سورة الإسراء.",
+        "fr": "Immense réconfort après l'Année de la Tristesse et Tâ'if : Voyage nocturne vers Jérusalem et Ascension, liant la sacralité d'Al-Aqsâ à une charte éthique universelle.",
+        "en": "Profound divine solace after the Year of Sorrow and Ta'if: Night Journey to Al-Aqsa and Ascension, pairing Jerusalem's sanctity with a universal moral charter."
+      },
+      "key_figures": [
+        "Muhammad ﷺ",
+        "Jibrîl",
+        "Abû Bakr as-Siddîq"
+      ],
+      "matching_keywords": {
+        "ar": [
+          "الإسراء",
+          "المعراج",
+          "المسجد الأقصى",
+          "البراق",
+          "الصلوات الخمس",
+          "الصديق"
+        ],
+        "fr": [
+          "Isrâ'",
+          "Mi'râj",
+          "Voyage nocturne",
+          "Ascension",
+          "Jérusalem",
+          "Al-Aqsâ",
+          "cinq prières"
+        ],
+        "en": [
+          "Isra",
+          "Mi'raj",
+          "Night Journey",
+          "Ascension",
+          "Jerusalem",
+          "Al-Aqsa",
+          "five prayers"
+        ]
+      },
+      "suras": [
+        "الإسراء"
+      ]
+    },
+    {
+      "event_id": "y11-yathrib-test-questions",
+      "bitha_year": 11,
+      "approx_ce": "620",
+      "month_hijri": null,
+      "phase_id": "makki-4",
+      "dating_confidence": "anchored_sira",
+      "location": {
+        "ar": "مكة المكرمة",
+        "fr": "La Mecque",
+        "en": "Makkah"
+      },
+      "title": {
+        "ar": "امتحان قريش باستشارة أحبار يثرب (الكهف) ورسوخ الدعوة أواخر مكة",
+        "fr": "Questions d'épreuve venues de Yathrib (Al-Kahf) et consolidation doctrinale",
+        "en": "Test Questions from Yathrib Scholars (Al-Kahf) & Late Meccan Consolidation"
+      },
+      "summary": {
+        "ar": "استشارة قريش لأحبار يثرب في امتحان النبي ﷺ عن أصحاب الكهف وذي القرنين والروح، وتأصيل منهج الدعوة بالحكمة والموعظة الحسنة ومكانة البعثة رحمةً للعالمين.",
+        "fr": "Consultation par Quraysh de lettrés de Yathrib pour éprouver le Prophète ﷺ (Gens de la Caverne, Dhûl-Qarnayn, l'âme) et consolidation éthique avant l'Hégire.",
+        "en": "Quraysh consulting Yathrib scholars to test the Prophet ﷺ (Cave sleepers, Dhul-Qarnayn, the spirit) alongside ethical consolidation ahead of Hijrah."
+      },
+      "key_figures": [
+        "Muhammad ﷺ",
+        "An-Nadr ibn al-Hârith",
+        "'Uqba ibn Abî Mu'ayt"
+      ],
+      "matching_keywords": {
+        "ar": [
+          "أصحاب الكهف",
+          "ذو القرنين",
+          "الروح",
+          "أحبار يثرب",
+          "رحمة للعالمين"
+        ],
+        "fr": [
+          "Gens de la Caverne",
+          "Dhûl-Qarnayn",
+          "lettrés de Yathrib",
+          "Al-Kahf"
+        ],
+        "en": [
+          "People of the Cave",
+          "Dhul-Qarnayn",
+          "scholars of Yathrib",
+          "Al-Kahf"
+        ]
+      },
+      "suras": [
+        "الذاريات",
+        "الغاشية",
+        "الكهف",
+        "النحل",
+        "نوح",
+        "ابراهيم",
+        "الأنبياء",
+        "المؤمنون"
+      ]
+    },
+    {
+      "event_id": "y12-aqaba-and-byzantine-prophecy",
+      "bitha_year": 12,
+      "approx_ce": "621",
+      "month_hijri": "Dhu al-Hijjah",
+      "phase_id": "makki-4",
+      "dating_confidence": "anchored_sira",
+      "location": {
+        "ar": "العقبة بمنى ومكة المكرمة",
+        "fr": "Al-'Aqaba (Minâ) & La Mecque",
+        "en": "Al-'Aqabah (Mina) & Makkah"
+      },
+      "title": {
+        "ar": "بيعة العقبة ونبوءة غلبة الروم وتأثر جبير بن مطعم",
+        "fr": "Pactes d'Al-'Aqaba, prophétie de la victoire byzantine (Ar-Rûm) et récit de Jubayr ibn Mut'im",
+        "en": "Pledges of 'Aqabah, Byzantine Victory Prophecy (Ar-Rum) & Jubayr ibn Mut'im"
+      },
+      "summary": {
+        "ar": "مبايعة وفود يثرب في العقبة وبداية انتشار الإسلام بالمدينة، ونبوءة غلبة الروم في بضع سنين، وتأثر جبير بن مطعم بسماع سورة الطور في صلاة المغرب.",
+        "fr": "Pactes d'Al-'Aqaba avec les délégations de Yathrib, annonce de la revanche byzantine sur les Perses (Ar-Rûm) et émotion de Jubayr ibn Mut'im entendant Sourate At-Tûr.",
+        "en": "Pledges of 'Aqabah with Yathrib delegations, prophecy of Byzantium's triumph over Persia (Ar-Rum), and Jubayr ibn Mut'im deeply moved by Surah At-Tur."
+      },
+      "key_figures": [
+        "Muhammad ﷺ",
+        "Mus'ab ibn 'Umayr",
+        "Ansâr d'Al-'Aqaba",
+        "Jubayr ibn Mut'im",
+        "An-Nadr ibn al-Hârith"
+      ],
+      "matching_keywords": {
+        "ar": [
+          "بيعة العقبة",
+          "الأنصار",
+          "مصعب بن عمير",
+          "غلبة الروم",
+          "جبير بن مطعم"
+        ],
+        "fr": [
+          "Al-'Aqaba",
+          "Ansâr",
+          "Mus'ab ibn 'Umayr",
+          "Byzantins",
+          "Ar-Rûm",
+          "Jubayr ibn Mut'im"
+        ],
+        "en": [
+          "Aqabah",
+          "Ansar",
+          "Mus'ab ibn 'Umayr",
+          "Byzantines",
+          "Ar-Rum",
+          "Jubayr ibn Mut'im"
+        ]
+      },
+      "suras": [
+        "السجدة",
+        "الطور",
+        "الملك",
+        "الحاقة",
+        "المعارج",
+        "النبإ",
+        "النازعات",
+        "الروم"
+      ]
+    },
+    {
+      "event_id": "y13-hijrah-eve",
+      "bitha_year": 13,
+      "approx_ce": "622",
+      "month_hijri": null,
+      "phase_id": "makki-4",
+      "dating_confidence": "anchored_sira",
+      "location": {
+        "ar": "مكة المكرمة ← الطريق إلى يثرب",
+        "fr": "La Mecque → route vers Yathrib",
+        "en": "Makkah → road to Yathrib"
+      },
+      "title": {
+        "ar": "عشية الهجرة النبوية وختام العهد المكي",
+        "fr": "Veille de l'Hégire, épreuves finales à La Mecque et transition vers Yathrib",
+        "en": "Eve of the Hijrah, Final Meccan Trials & Transition to Yathrib"
+      },
+      "summary": {
+        "ar": "إعداد المؤمنين للثبات أمام الفتن وفتح باب الهجرة في أرض الله الواسعة (العنكبوت)، وختام السور المكية بالتصدي لغش الكيل والميزان عند مشارف يثرب (المطففين).",
+        "fr": "Préparation des croyants à l'émigration au pic des persécutions (Al-'Ankabût) et transition vers les marchés de Yathrib avec l'exigence d'honnêteté commerciale (Al-Mutaffifîn).",
+        "en": "Preparing believers for emigration amid peak persecution (Al-'Ankabut) and transitioning to Yathrib's markets with commercial integrity (Al-Mutaffifin)."
+      },
+      "key_figures": [
+        "Muhammad ﷺ",
+        "Abû Bakr as-Siddîq",
+        "'Alî ibn Abî Tâlib",
+        "Les Émigrés (Muhâjirûn)"
+      ],
+      "matching_keywords": {
+        "ar": [
+          "الهجرة",
+          "غار ثور",
+          "المهاجرون",
+          "العنكبوت",
+          "المطففين"
+        ],
+        "fr": [
+          "Hégire",
+          "émigration",
+          "grotte de Thawr",
+          "Muhâjirûn",
+          "Al-Mutaffifîn"
+        ],
+        "en": [
+          "Hijrah",
+          "migration",
+          "Cave of Thawr",
+          "Muhajirun",
+          "Al-Mutaffifin"
+        ]
+      },
+      "suras": [
+        "الإنفطار",
+        "الإنشقاق",
+        "العنكبوت",
+        "المطففين"
+      ]
+    },
+    {
+      "event_id": "y14-hijrah-madinah-foundation",
+      "bitha_year": 14,
+      "approx_ce": "622–623",
+      "month_hijri": "Rabi' I",
+      "phase_id": "madani-1",
+      "dating_confidence": "anchored_sira",
+      "location": {
+        "ar": "المدينة المنورة",
+        "fr": "Médine",
+        "en": "Madinah"
+      },
+      "title": {
+        "ar": "الوصول إلى المدينة وتأسيس المجتمع المسلم وتحويل القبلة (1 هـ)",
+        "fr": "Arrivée à Médine, fondation de la communauté et changement de la Qibla (1 H)",
+        "en": "Arrival in Madinah, Community Foundations & Change of Qiblah (1 AH)"
+      },
+      "summary": {
+        "ar": "بداية العهد المدني بنزول سورة البقرة وتأسيس المسجد والمؤاخاة وتشريعات الصيام والحج والأسرة والربا وتحويل القبلة إلى الكعبة ومحاورة أهل الكتاب.",
+        "fr": "Ouverture de la période médinoise avec Sourate Al-Baqara : construction de la mosquée, fraternisation, jeûne, lois civiles, interdiction de l'usure et changement de la Qibla vers la Kaaba.",
+        "en": "Opening of the Medinan era with Surah Al-Baqarah: building the mosque, brotherhood pact, fasting, civil/family law, banning usury, and shifting the Qiblah toward Makkah."
+      },
+      "key_figures": [
+        "Muhammad ﷺ",
+        "Muhâjirûn",
+        "Ansâr",
+        "Gens du Livre de Médine"
+      ],
+      "matching_keywords": {
+        "ar": [
+          "الهجرة إلى المدينة",
+          "بناء المسجد",
+          "المؤاخاة",
+          "تحويل القبلة",
+          "فرض الصيام",
+          "البقرة"
+        ],
+        "fr": [
+          "arrivée à Médine",
+          "mosquée du Prophète",
+          "fraternisation",
+          "changement de Qibla",
+          "jeûne",
+          "Al-Baqara"
+        ],
+        "en": [
+          "arrival in Madinah",
+          "Prophet's Mosque",
+          "brotherhood",
+          "change of Qiblah",
+          "fasting",
+          "Al-Baqarah"
+        ]
+      },
+      "suras": [
+        "البقرة"
+      ]
+    },
+    {
+      "event_id": "y15-defense-permission",
+      "bitha_year": 15,
+      "approx_ce": "623–624",
+      "month_hijri": null,
+      "phase_id": "madani-1",
+      "dating_confidence": "anchored_sira",
+      "location": {
+        "ar": "المدينة المنورة",
+        "fr": "Médine",
+        "en": "Madinah"
+      },
+      "title": {
+        "ar": "الإذن الأول بالقتال الدفاعي والتهيئة قبيل بدر (1–2 هـ)",
+        "fr": "Première autorisation d'autodéfense et préparation avant Badr (1–2 H)",
+        "en": "First Permission for Self-Defense & Pre-Badr Preparation (1–2 AH)"
+      },
+      "summary": {
+        "ar": "نزول أول إذن للمظلومين بالدفاع عن أنفسهم بعد سنوات الإخراج من الديار (الحج: 39)، وتنظيم آداب القتال والأسرى بالمنّ أو الفداء قبيل بدر (محمد).",
+        "fr": "Première permission accordée aux croyants persécutés de se défendre (Al-Hajj v. 39) et règles humaines encadrant le combat et les prisonniers avant Badr (Muhammad).",
+        "en": "First permission for persecuted believers to defend themselves (Al-Hajj v. 39) and humane rules of engagement and captives ahead of Badr (Muhammad)."
+      },
+      "key_figures": [
+        "Muhammad ﷺ",
+        "Muhâjirûn",
+        "Ansâr"
+      ],
+      "matching_keywords": {
+        "ar": [
+          "أذن للذين يقاتلون",
+          "الإذن بالقتال",
+          "الأسرى",
+          "سورة محمد",
+          "سورة الحج"
+        ],
+        "fr": [
+          "autorisation d'autodéfense",
+          "Al-Hajj",
+          "Sourate Muhammad",
+          "prisonniers"
+        ],
+        "en": [
+          "permission to fight",
+          "self-defense",
+          "Al-Hajj",
+          "Surah Muhammad",
+          "captives"
+        ]
+      },
+      "suras": [
+        "محمد",
+        "الحج"
+      ]
+    },
+    {
+      "event_id": "y15-battle-badr",
+      "bitha_year": 15,
+      "approx_ce": "624",
+      "month_hijri": "Ramadan",
+      "phase_id": "madani-1",
+      "dating_confidence": "anchored_sira",
+      "location": {
+        "ar": "بدر",
+        "fr": "Badr",
+        "en": "Badr"
+      },
+      "title": {
+        "ar": "غزوة بدر الكبرى وأحكام الغنائم والعهود (رمضان 2 هـ)",
+        "fr": "Grande bataille de Badr : victoire décisive et règles du butin (Ramadan 2 H)",
+        "en": "Battle of Badr: Decisive Victory & Rules of Spoils (Ramadan 2 AH)"
+      },
+      "summary": {
+        "ar": "أول نصر حاسم للمسلمين في رمضان من السنة الثانية للهجرة رغم قلة العدد، ونزول سورة الأنفال لضبط توزيع الغنائم والوفاء بالعهود والجنوح للسلم.",
+        "fr": "Première victoire majeure des musulmans en Ramadan 2 H malgré leur infériorité numérique ; Sourate Al-Anfâl règle le partage du butin, la fidélité aux traités et l'inclination à la paix.",
+        "en": "First decisive Muslim victory in Ramadan 2 AH despite being outnumbered; Surah Al-Anfal settles spoils, treaty fidelity, and inclining to peace."
+      },
+      "key_figures": [
+        "Muhammad ﷺ",
+        "Abû Bakr",
+        "'Umar",
+        "'Alî",
+        "Hamza",
+        "Sa'd ibn Mu'âdh",
+        "Abû Jahl"
+      ],
+      "matching_keywords": {
+        "ar": [
+          "غزوة بدر",
+          "يوم الفرقان",
+          "الأنفال",
+          "الغنائم",
+          "أسرى بدر"
+        ],
+        "fr": [
+          "bataille de Badr",
+          "Al-Anfâl",
+          "butin",
+          "prisonniers de Badr"
+        ],
+        "en": [
+          "Battle of Badr",
+          "Al-Anfal",
+          "spoils of war",
+          "captives of Badr"
+        ]
+      },
+      "suras": [
+        "الأنفال"
+      ]
+    },
+    {
+      "event_id": "y16-battle-uhud",
+      "bitha_year": 16,
+      "approx_ce": "625",
+      "month_hijri": "Shawwal",
+      "phase_id": "madani-2",
+      "dating_confidence": "anchored_sira",
+      "location": {
+        "ar": "جبل أحد، المدينة المنورة",
+        "fr": "Mont Uhud, Médine",
+        "en": "Mount Uhud, Madinah"
+      },
+      "title": {
+        "ar": "غزوة أحد ودروس الثبات والشورى ووفد نجران (شوال 3 هـ)",
+        "fr": "Bataille d'Uhud, cohésion des rangs et dialogue avec Najrân (Shawwâl 3 H)",
+        "en": "Battle of Uhud, Cohesion of Ranks & Najran Dialogue (Shawwal 3 AH)"
+      },
+      "summary": {
+        "ar": "أحداث غزوة أحد في شوال 3 هـ وقراءة دروس الابتلاء والثبات والاصطفاف والشورى (آل عمران والصف)، كما يتناول صدر آل عمران الحوار مع وفد نصارى نجران.",
+        "fr": "Bataille d'Uhud en Shawwâl 3 H, enseignements sur la persévérance, la concertation et la cohésion (Âl 'Imrân, As-Saff), ainsi que le dialogue théologique avec la délégation de Najrân.",
+        "en": "Battle of Uhud in Shawwal 3 AH, lessons in steadfastness, consultation, and unity (Ali 'Imran, As-Saf), alongside dialogue with the Najran delegation."
+      },
+      "key_figures": [
+        "Muhammad ﷺ",
+        "Hamza ibn 'Abd al-Muttalib",
+        "Mus'ab ibn 'Umayr",
+        "Délégation de Najrân"
+      ],
+      "matching_keywords": {
+        "ar": [
+          "غزوة أحد",
+          "آل عمران",
+          "وفد نجران",
+          "حمزة",
+          "الرماة",
+          "الصف"
+        ],
+        "fr": [
+          "bataille d'Uhud",
+          "Âl 'Imrân",
+          "Najrân",
+          "Hamza",
+          "archers",
+          "As-Saff"
+        ],
+        "en": [
+          "Battle of Uhud",
+          "Ali Imran",
+          "Najran",
+          "Hamzah",
+          "archers",
+          "As-Saf"
+        ]
+      },
+      "suras": [
+        "آل عمران",
+        "الصف"
+      ]
+    },
+    {
+      "event_id": "y16-post-uhud-social-law",
+      "bitha_year": 16,
+      "approx_ce": "625",
+      "month_hijri": null,
+      "phase_id": "madani-2",
+      "dating_confidence": "anchored_sira",
+      "location": {
+        "ar": "المدينة المنورة",
+        "fr": "Médine",
+        "en": "Madinah"
+      },
+      "title": {
+        "ar": "ميثاق حماية الأيتام والأرامل وتشريع المواريث بعد أحد (3–4 هـ)",
+        "fr": "Législation des orphelins, des femmes et de l'héritage après Uhud (3–4 H)",
+        "en": "Post-Uhud Orphan, Women & Inheritance Legislation (3–4 AH)"
+      },
+      "summary": {
+        "ar": "بعد كثرة الأيتام والأرامل إثر شهداء أحد، نزلت سورة النساء مفصّلةً أحكام المواريث العادلة وحقوق المرأة والأسرة والعدل في الشهادة.",
+        "fr": "Suite aux nombreux orphelins et veuves laissés par Uhud, Sourate An-Nisâ' codifie les parts successorales, les droits des femmes et la justice familiale.",
+        "en": "With many widows and orphans after Uhud, Surah An-Nisa codifies fair inheritance shares, women's and orphans' rights, and impartial justice."
+      },
+      "key_figures": [
+        "Muhammad ﷺ",
+        "Familles des martyrs d'Uhud"
+      ],
+      "matching_keywords": {
+        "ar": [
+          "المواريث",
+          "الأيتام",
+          "الأرامل",
+          "النساء",
+          "الشهادة بالقسط"
+        ],
+        "fr": [
+          "héritage",
+          "orphelins",
+          "veuves",
+          "An-Nisâ'",
+          "droits des femmes"
+        ],
+        "en": [
+          "inheritance",
+          "orphans",
+          "widows",
+          "An-Nisa",
+          "women's rights"
+        ]
+      },
+      "suras": [
+        "النساء",
+        "الزلزلة"
+      ]
+    },
+    {
+      "event_id": "y17-banu-nadir-exile",
+      "bitha_year": 17,
+      "approx_ce": "625",
+      "month_hijri": "Rabi' I",
+      "phase_id": "madani-2",
+      "dating_confidence": "anchored_sira",
+      "location": {
+        "ar": "المدينة المنورة",
+        "fr": "Médine",
+        "en": "Madinah"
+      },
+      "title": {
+        "ar": "إجلاء بني النضير وأحكام الفيء والتكافل (ربيع الأول 4 هـ)",
+        "fr": "Expulsion des Banû an-Nadîr, règles du Fay' et altruisme des Ansâr (Rabî' I 4 H)",
+        "en": "Exile of Banu an-Nadir, Fay' Rules & Altruism of the Ansar (Rabi' I 4 AH)"
+      },
+      "summary": {
+        "ar": "إجلاء بني النضير في ربيع الأول 4 هـ عقب نقضهم العهد، وتقرير أحكام الفيء والتكافل الاقتصادي والإشادة بإيثار الأنصار للمهاجرين (الحشر).",
+        "fr": "Expulsion des Banû an-Nadîr en Rabî' I 4 H après rupture de pacte, codification du Fay' et éloge de l'altruisme entre Émigrés et Auxiliaires (Al-Hashr).",
+        "en": "Exile of Banu an-Nadir in Rabi' I 4 AH after treaty breach, rules of Fay' redistribution, and praise of Ansar altruism toward Muhajirun (Al-Hashr)."
+      },
+      "key_figures": [
+        "Muhammad ﷺ",
+        "Banû an-Nadîr",
+        "Muhâjirûn",
+        "Ansâr"
+      ],
+      "matching_keywords": {
+        "ar": [
+          "بنو النضير",
+          "سورة الحشر",
+          "الفيء",
+          "الإيثار"
+        ],
+        "fr": [
+          "Banû an-Nadîr",
+          "Al-Hashr",
+          "Fay'",
+          "altruisme"
+        ],
+        "en": [
+          "Banu an-Nadir",
+          "Al-Hashr",
+          "Fay",
+          "altruism"
+        ]
+      },
+      "suras": [
+        "الحشر"
+      ]
+    },
+    {
+      "event_id": "y17-madinah-consolidation",
+      "bitha_year": 17,
+      "approx_ce": "625–626",
+      "month_hijri": null,
+      "phase_id": "madani-2",
+      "dating_confidence": "phase_estimated",
+      "location": {
+        "ar": "المدينة المنورة",
+        "fr": "Médine",
+        "en": "Madinah"
+      },
+      "title": {
+        "ar": "تربية المجتمع المدني على الإنفاق والخشوع قبل الفتح (4 هـ)",
+        "fr": "Consolidation spirituelle et appel au don avant la Conquête (4 H)",
+        "en": "Spiritual Consolidation & Generosity Ahead of the Conquest (4 AH)"
+      },
+      "summary": {
+        "ar": "حثّ المؤمنين على الإنفاق والجهاد بالمال قبل فتح مكة وتجديد رقة القلوب للذكر (الحديد)، مع السور المصنفة مدنية في ترتيب الأزهر لهذه المرحلة.",
+        "fr": "Exhortation à la dépense généreuse avant la conquête de La Mecque et à l'attendrissement des cœurs (Al-Hadîd), accompagnée des sourates rattachées à cette phase dans l'ordre d'Al-Azhar.",
+        "en": "Urging generous spending before the conquest of Makkah and softening hearts in remembrance (Al-Hadid), alongside surahs grouped in this phase in Al-Azhar's order."
+      },
+      "key_figures": [
+        "Muhammad ﷺ",
+        "Communauté de Médine"
+      ],
+      "matching_keywords": {
+        "ar": [
+          "قبل الفتح",
+          "الحديد",
+          "الإنفاق",
+          "الخشوع"
+        ],
+        "fr": [
+          "avant la Conquête",
+          "Al-Hadîd",
+          "aumône",
+          "recueillement"
+        ],
+        "en": [
+          "before the Conquest",
+          "Al-Hadid",
+          "charity",
+          "humility"
+        ]
+      },
+      "suras": [
+        "الحديد",
+        "الرعد",
+        "الرحمن",
+        "الانسان"
+      ]
+    },
+    {
+      "event_id": "y18-battle-trench-ahzab",
+      "bitha_year": 18,
+      "approx_ce": "627",
+      "month_hijri": "Shawwal",
+      "phase_id": "madani-3",
+      "dating_confidence": "anchored_sira",
+      "location": {
+        "ar": "المدينة المنورة (الخندق)",
+        "fr": "Médine (le Fossé / Al-Khandaq)",
+        "en": "Madinah (the Trench / Al-Khandaq)"
+      },
+      "title": {
+        "ar": "غزوة الخندق (الأحزاب) وبنو قريظة وتنظيم آداب الأسرة (شوال 5 هـ)",
+        "fr": "Siège du Fossé (Al-Ahzâb), Banû Qurayza et réformes familiales (Shawwâl 5 H)",
+        "en": "Battle of the Trench (Al-Ahzab), Banu Qurayzah & Family Reforms (Shawwal 5 AH)"
+      },
+      "summary": {
+        "ar": "حصار الأحزاب للمدينة في شوال 5 هـ وواقعة بني قريظة وكشف صفوف المنافقين، مع تنظيم آداب الأسرة والطلاق والعدة ومكانة أمهات المؤمنين.",
+        "fr": "Siège de Médine par les Coalisés en Shawwâl 5 H et épisode des Banû Qurayza, accompagnés des réformes familiales, du divorce (At-Talâq) et du statut des Mères des croyants.",
+        "en": "Siege of Madinah by the Confederates in Shawwal 5 AH and Banu Qurayzah, alongside family reforms, divorce law (At-Talaq), and status of the Mothers of the Believers."
+      },
+      "key_figures": [
+        "Muhammad ﷺ",
+        "Salmân al-Fârisî",
+        "Zayd ibn Hâritha",
+        "Zaynab bint Jahsh",
+        "Banû Qurayza"
+      ],
+      "matching_keywords": {
+        "ar": [
+          "غزوة الخندق",
+          "الأحزاب",
+          "بنو قريظة",
+          "سلمان الفارسي",
+          "أمهات المؤمنين",
+          "الطلاق",
+          "العدة"
+        ],
+        "fr": [
+          "Fossé",
+          "Al-Khandaq",
+          "Al-Ahzâb",
+          "Banû Qurayza",
+          "Salmân",
+          "divorce",
+          "At-Talâq"
+        ],
+        "en": [
+          "Trench",
+          "Al-Khandaq",
+          "Al-Ahzab",
+          "Banu Qurayzah",
+          "Salman",
+          "divorce",
+          "At-Talaq"
+        ]
+      },
+      "suras": [
+        "الأحزاب",
+        "الطلاق",
+        "البينة"
+      ]
+    },
+    {
+      "event_id": "y18-banu-mustaliq-ifk",
+      "bitha_year": 18,
+      "approx_ce": "627",
+      "month_hijri": "Sha'ban",
+      "phase_id": "madani-3",
+      "dating_confidence": "anchored_sira",
+      "location": {
+        "ar": "المريسيع والمدينة المنورة",
+        "fr": "Al-Muraysî' & Médine",
+        "en": "Al-Muraysi' & Madinah"
+      },
+      "title": {
+        "ar": "غزوة بني المصطلق وحادثة الإفك وبراءة السيدة عائشة (5–6 هـ)",
+        "fr": "Expédition des Banû al-Mustaliq et affaire de la calomnie (Al-Ifk) (5–6 H)",
+        "en": "Expedition of Banu al-Mustaliq & Slander Incident (Al-Ifk) (5–6 AH)"
+      },
+      "summary": {
+        "ar": "مكيدة عبد الله بن أبيّ بن سلول لإثارة الفتنة بين المهاجرين والأنصار في غزوة بني المصطلق (المنافقون)، ثم نزول براءة السيدة عائشة رضي الله عنها وآداب الاستئذان والعفاف (النور).",
+        "fr": "Propos incendiaires de 'Abd Allâh ibn Ubayy lors de l'expédition des Banû al-Mustaliq (Al-Munâfiqûn), puis innocence proclamée de 'Â'isha et éthique de l'honneur et de la pudeur (An-Nûr).",
+        "en": "'Abd Allah ibn Ubayy's divisive plot during Banu al-Mustaliq (Al-Munafiqun), followed by 'A'ishah's exoneration and laws of honor and household privacy (An-Nur)."
+      },
+      "key_figures": [
+        "Muhammad ﷺ",
+        "'Â'isha bint Abî Bakr",
+        "'Abd Allâh ibn Ubayy ibn Salûl",
+        "Zayd ibn Arqam",
+        "Safwân ibn al-Mu'attal"
+      ],
+      "matching_keywords": {
+        "ar": [
+          "بنو المصطلق",
+          "المريسيع",
+          "حادثة الإفك",
+          "عائشة",
+          "عبد الله بن أبي",
+          "المنافقون",
+          "النور"
+        ],
+        "fr": [
+          "Banû al-Mustaliq",
+          "Ifk",
+          "calomnie",
+          "'Â'isha",
+          "'Abd Allâh ibn Ubayy",
+          "An-Nûr",
+          "hypocrites"
+        ],
+        "en": [
+          "Banu al-Mustaliq",
+          "Al-Ifk",
+          "slander",
+          "Aishah",
+          "Abd Allah ibn Ubayy",
+          "An-Nur",
+          "hypocrites"
+        ]
+      },
+      "suras": [
+        "المنافقون",
+        "النور"
+      ]
+    },
+    {
+      "event_id": "y19-khawla-zihar",
+      "bitha_year": 19,
+      "approx_ce": "627–628",
+      "month_hijri": null,
+      "phase_id": "madani-3",
+      "dating_confidence": "anchored_sira",
+      "location": {
+        "ar": "المدينة المنورة",
+        "fr": "Médine",
+        "en": "Madinah"
+      },
+      "title": {
+        "ar": "شكوى خولة بنت ثعلبة وإبطال الظهار الجاهلي (5–6 هـ)",
+        "fr": "Plainte de Khawla bint Tha'laba et abolition du Zihâr (5–6 H)",
+        "en": "Plea of Khawlah bint Tha'labah & Abolition of Zihar (5–6 AH)"
+      },
+      "summary": {
+        "ar": "مجادلة خولة بنت ثعلبة للنبي ﷺ في ظهار زوجها أوس بن الصامت، فنزلت سورة المجادلة مبطلةً هذه العادة الجاهلية وواضعةً آداب المجالس والنجوى.",
+        "fr": "Recours de Khawla bint Tha'laba auprès du Prophète ﷺ contre la répudiation par Zihâr de son mari Aws ibn as-Sâmit, aboli par Sourate Al-Mujâdala.",
+        "en": "Khawlah bint Tha'labah's appeal to the Prophet ﷺ over her husband Aws ibn as-Samit's Zihar oath, abolished by Surah Al-Mujadila."
+      },
+      "key_figures": [
+        "Muhammad ﷺ",
+        "Khawla bint Tha'laba",
+        "Aws ibn as-Sâmit"
+      ],
+      "matching_keywords": {
+        "ar": [
+          "خولة بنت ثعلبة",
+          "الظهار",
+          "المجادلة",
+          "أوس بن الصامت",
+          "آداب المجالس"
+        ],
+        "fr": [
+          "Khawla bint Tha'laba",
+          "Zihâr",
+          "Al-Mujâdala",
+          "répudiation"
+        ],
+        "en": [
+          "Khawlah bint Tha'labah",
+          "Zihar",
+          "Al-Mujadila",
+          "expiation"
+        ]
+      },
+      "suras": [
+        "المجادلة"
+      ]
+    },
+    {
+      "event_id": "y19-treaty-hudaybiyah",
+      "bitha_year": 19,
+      "approx_ce": "628",
+      "month_hijri": "Dhu al-Qa'dah",
+      "phase_id": "madani-3",
+      "dating_confidence": "anchored_sira",
+      "location": {
+        "ar": "الحديبية (مشارف مكة)",
+        "fr": "Al-Hudaybiyya (abords de La Mecque)",
+        "en": "Al-Hudaybiyah (outskirts of Makkah)"
+      },
+      "title": {
+        "ar": "صلح الحديبية وبيعة الرضوان وحكم المهاجرات (ذو القعدة 6 هـ)",
+        "fr": "Traité d'Al-Hudaybiyya, serment d'Ar-Ridwân et statut des femmes émigrées (Dhû al-Qa'da 6 H)",
+        "en": "Treaty of Hudaybiyah, Pledge of Ridwan & Migrating Women (Dhu al-Qa'dah 6 AH)"
+      },
+      "summary": {
+        "ar": "بيعة الرضوان تحت الشجرة وصلح الحديبية في ذي القعدة 6 هـ الذي وصفه القرآن بالفتح المبين (الفتح)، وتنظيم قبول المهاجرات المؤمنات ومبدأ البر والقسط مع غير المحاربين (الممتحنة).",
+        "fr": "Serment sous l'arbre (Bay'at ar-Ridwân) et traité de paix d'Al-Hudaybiyya proclamé « victoire éclatante » (Al-Fath), ainsi que la protection des croyantes émigrées (Al-Mumtahana).",
+        "en": "Pledge of Pleasure beneath the tree and Treaty of Hudaybiyah hailed as a 'clear victory' (Al-Fath), alongside protection for migrating believing women (Al-Mumtahanah)."
+      },
+      "key_figures": [
+        "Muhammad ﷺ",
+        "'Uthmân ibn 'Affân",
+        "Suhayl ibn 'Amr",
+        "Umm Salama",
+        "Hâtib ibn Abî Balta'a"
+      ],
+      "matching_keywords": {
+        "ar": [
+          "صلح الحديبية",
+          "بيعة الرضوان",
+          "الشجرة",
+          "سورة الفتح",
+          "الممتحنة",
+          "المهاجرات"
+        ],
+        "fr": [
+          "Al-Hudaybiyya",
+          "Bay'at ar-Ridwân",
+          "Al-Fath",
+          "Al-Mumtahana",
+          "émigrées"
+        ],
+        "en": [
+          "Hudaybiyah",
+          "Pledge of Ridwan",
+          "Al-Fath",
+          "Al-Mumtahanah",
+          "migrating women"
+        ]
+      },
+      "suras": [
+        "الفتح",
+        "الممتحنة"
+      ]
+    },
+    {
+      "event_id": "y20-household-and-friday",
+      "bitha_year": 20,
+      "approx_ce": "628–630",
+      "month_hijri": null,
+      "phase_id": "madani-4",
+      "dating_confidence": "anchored_sira",
+      "location": {
+        "ar": "المدينة المنورة",
+        "fr": "Médine",
+        "en": "Madinah"
+      },
+      "title": {
+        "ar": "أحداث بيت النبوة وآداب صلاة الجمعة (7–8 هـ)",
+        "fr": "Épisode du foyer prophétique et éthique de la prière du vendredi (7–8 H)",
+        "en": "Prophetic Household Episode & Friday Prayer Ethics (7–8 AH)"
+      },
+      "summary": {
+        "ar": "معالجة واقعة داخل بيت النبوة في عدم تحريم ما أحلّ الله (التحريم)، والتوازن الأسري (التغابن)، وواقعة انفضاض البعض أثناء خطبة الجمعة إلى قافلة دحية الكلبي (الجمعة).",
+        "fr": "Enseignements conjugaux autour d'un épisode du foyer prophétique (At-Tahrîm), équilibre familial (At-Taghâbun) et rappel sur la prière du vendredi lors de l'arrivée de la caravane de Dihya al-Kalbî.",
+        "en": "Marital guidance from a domestic episode in the Prophet's ﷺ household (At-Tahrim), family balance (At-Taghabun), and Friday prayer etiquette around Dihyah al-Kalbi's caravan."
+      },
+      "key_figures": [
+        "Muhammad ﷺ",
+        "Hafsa bint 'Umar",
+        "'Â'isha",
+        "Mâriya al-Qibtiyya",
+        "Dihya al-Kalbî"
+      ],
+      "matching_keywords": {
+        "ar": [
+          "التحريم",
+          "حفصة",
+          "صلاة الجمعة",
+          "قافلة",
+          "دحية الكلبي"
+        ],
+        "fr": [
+          "At-Tahrîm",
+          "Hafsa",
+          "prière du vendredi",
+          "caravane",
+          "Dihya al-Kalbî"
+        ],
+        "en": [
+          "At-Tahrim",
+          "Hafsah",
+          "Friday prayer",
+          "trade caravan",
+          "Dihyah al-Kalbi"
+        ]
+      },
+      "suras": [
+        "التحريم",
+        "التغابن",
+        "الجمعة"
+      ]
+    },
+    {
+      "event_id": "y21-conquest-of-makkah",
+      "bitha_year": 21,
+      "approx_ce": "630",
+      "month_hijri": "Ramadan",
+      "phase_id": "madani-4",
+      "dating_confidence": "sira_bridge_milestone",
+      "location": {
+        "ar": "مكة المكرمة",
+        "fr": "La Mecque",
+        "en": "Makkah"
+      },
+      "title": {
+        "ar": "فتح مكة الأعظم وحادثة حاطب بن أبي بلتعة (رمضان 8 هـ)",
+        "fr": "Conquête de La Mecque (Fath Makkah) et épisode de Hâtib ibn Abî Balta'a (Ramadan 8 H)",
+        "en": "Conquest of Makkah (Fath Makkah) & Hatib ibn Abi Balta'ah (Ramadan 8 AH)"
+      },
+      "summary": {
+        "ar": "مفصل تاريخي محوري في السنة الثامنة للهجرة يرد ذكره في سياق سور الممتحنة والفتح والحديد والنصر داخل التطبيق (واقعة حاطب بن أبي بلتعة، ودخول المسجد الحرام آمنين والعفو العام)، وإن لم تُفرَد له سورة مستقلة بسنة 21 في revelation-years.json.",
+        "fr": "Pivot majeur de l'an 8 H (Ramadan) explicitement cité dans le contexte Sîra de l'application (Al-Mumtahana, Al-Fath, Al-Hadîd, An-Nasr : lettre de Hâtib, entrée pacifique à La Mecque, amnistie générale), inclus ici comme jalon pont pour la chronologie des hadiths.",
+        "en": "Major 8 AH (Ramadan) pivot explicitly cited in the app's Sirah notes (Al-Mumtahanah, Al-Fath, Al-Hadid, An-Nasr: Hatib's letter, peaceful entry into Makkah, general amnesty), included as a continuity anchor for Hadith chronology."
+      },
+      "key_figures": [
+        "Muhammad ﷺ",
+        "Hâtib ibn Abî Balta'a",
+        "Abû Sufyân",
+        "Bilâl ibn Rabâh",
+        "'Abbâs ibn 'Abd al-Muttalib"
+      ],
+      "matching_keywords": {
+        "ar": [
+          "فتح مكة",
+          "حاطب بن أبي بلتعة",
+          "أبو سفيان",
+          "اذهبوا فأنتم الطلقاء",
+          "حنين"
+        ],
+        "fr": [
+          "Conquête de La Mecque",
+          "Fath Makkah",
+          "Hâtib",
+          "Abû Sufyân",
+          "Hunayn"
+        ],
+        "en": [
+          "Conquest of Makkah",
+          "Fath Makkah",
+          "Hatib",
+          "Abu Sufyan",
+          "Hunayn"
+        ]
+      },
+      "suras": [],
+      "related_suras_canonical": [
+        60,
+        48,
+        57,
+        110
+      ]
+    },
+    {
+      "event_id": "y22-tabuk-and-delegations",
+      "bitha_year": 22,
+      "approx_ce": "630–631",
+      "month_hijri": "Rajab",
+      "phase_id": "madani-4",
+      "dating_confidence": "anchored_sira",
+      "location": {
+        "ar": "المدينة المنورة وتبوك ومكة (حج 9 هـ)",
+        "fr": "Médine, Tabûk & La Mecque (Hajj 9 H)",
+        "en": "Madinah, Tabuk & Makkah (Hajj 9 AH)"
+      },
+      "title": {
+        "ar": "غزوة تبوك وعام الوفود وإعلان البراءة (9 هـ)",
+        "fr": "Expédition de Tabûk, Année des Délégations et proclamation du Hajj de 9 H",
+        "en": "Expedition of Tabuk, Year of Delegations & 9 AH Hajj Proclamation"
+      },
+      "summary": {
+        "ar": "غزوة العسرة في تبوك (رجب 9 هـ) وقصة الثلاثة الذين خُلّفوا، وإعلان البراءة في حج السنة التاسعة بقيادة أبي بكر وعلي (التوبة)، وتوافد قبائل العرب كوفد بني تميم وصياغة ميثاق الأدب الاجتماعي (الحجرات).",
+        "fr": "Expédition de Tabûk (Rajab 9 H), repentir des trois compagnons restés en arrière et proclamation du Hajj de 9 H (At-Tawba), ainsi que l'afflux des tribus d'Arabie (« Année des Délégations », Banû Tamîm) et la charte d'éthique sociale (Al-Hujurât).",
+        "en": "Tabuk expedition (Rajab 9 AH), repentance of the three companions left behind, 9 AH Hajj proclamation (At-Tawbah), and the Year of Delegations (Banu Tamim) with the social ethics charter (Al-Hujurat)."
+      },
+      "key_figures": [
+        "Muhammad ﷺ",
+        "Ka'b ibn Mâlik",
+        "Abû Bakr as-Siddîq",
+        "'Alî ibn Abî Tâlib",
+        "Délégation des Banû Tamîm"
+      ],
+      "matching_keywords": {
+        "ar": [
+          "غزوة تبوك",
+          "جيش العسرة",
+          "الثلاثة الذين خلفوا",
+          "كعب بن مالك",
+          "عام الوفود",
+          "بنو تميم",
+          "براءة"
+        ],
+        "fr": [
+          "Tabûk",
+          "Ka'b ibn Mâlik",
+          "Année des Délégations",
+          "Banû Tamîm",
+          "Al-Hujurât",
+          "At-Tawba"
+        ],
+        "en": [
+          "Tabuk",
+          "Ka'b ibn Malik",
+          "Year of Delegations",
+          "Banu Tamim",
+          "Al-Hujurat",
+          "At-Tawbah"
+        ]
+      },
+      "suras": [
+        "التوبة",
+        "الحجرات"
+      ]
+    },
+    {
+      "event_id": "y23-farewell-pilgrimage",
+      "bitha_year": 23,
+      "approx_ce": "632",
+      "month_hijri": "Dhu al-Hijjah",
+      "phase_id": "madani-4",
+      "dating_confidence": "anchored_sira",
+      "location": {
+        "ar": "عرفة ومنى ومكة المكرمة ثم المدينة",
+        "fr": "'Arafa, Minâ, La Mecque puis Médine",
+        "en": "'Arafah, Mina, Makkah & Madinah"
+      },
+      "title": {
+        "ar": "حجة الوداع وإكمال الدين وختام الرسالة (ذو الحجة 10 هـ)",
+        "fr": "Pèlerinage d'Adieu, parachèvement de la religion et achèvement de la mission (10 H)",
+        "en": "Farewell Pilgrimage, Perfection of Religion & Completion of Mission (10 AH)"
+      },
+      "summary": {
+        "ar": "نزول آية إكمال الدين يوم عرفة في حجة الوداع والتشريعات الختامية (المائدة)، ونزول آخر سورة كاملة بمنى في أواخر العهد النبوي إشعارًا بقرب أجل النبي ﷺ (النصر).",
+        "fr": "Révélation à 'Arafa du verset parachevant la religion lors du Pèlerinage d'Adieu (Al-Mâ'ida) et descente à Minâ de la dernière sourate complète, comprise par Ibn 'Abbâs comme l'annonce de l'achèvement de la mission prophétique (An-Nasr).",
+        "en": "Revelation at 'Arafah of the verse perfecting the religion during the Farewell Pilgrimage (Al-Ma'idah) and descent at Mina of the final complete surah signaling the mission's completion (An-Nasr)."
+      },
+      "key_figures": [
+        "Muhammad ﷺ",
+        "Ibn 'Abbâs",
+        "'Umar ibn al-Khattâb",
+        "Jâbir ibn 'Abd Allâh"
+      ],
+      "matching_keywords": {
+        "ar": [
+          "حجة الوداع",
+          "يوم عرفة",
+          "اليوم أكملت لكم دينكم",
+          "منى",
+          "المائدة",
+          "النصر",
+          "نعي النبي"
+        ],
+        "fr": [
+          "Pèlerinage d'Adieu",
+          "'Arafa",
+          "parachèvement de la religion",
+          "Minâ",
+          "Al-Mâ'ida",
+          "An-Nasr"
+        ],
+        "en": [
+          "Farewell Pilgrimage",
+          "'Arafah",
+          "perfected your religion",
+          "Mina",
+          "Al-Ma'idah",
+          "An-Nasr"
+        ]
+      },
+      "suras": [
+        "المائدة",
+        "النصر"
+      ]
+    }
+  ]
+}

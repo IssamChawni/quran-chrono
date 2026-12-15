@@ -1,0 +1,72 @@
+@layer modes {
+  @media (max-width: 700px) {
+    :root[data-thematic] .sura-wall .thematic-rail {
+      padding-inline-end: 0.2rem;
+    }
+    :root[data-thematic] .leaf-with-themes,
+    :root[data-translation="only"][data-thematic] .leaf-with-themes { --marker-rail: 0px; --leaf-start: 0.55rem; --leaf-end: 0.55rem; }
+    :root[data-thematic] .shared-thematic-rail { display: block; margin-inline-start: 0; }
+    :root[data-thematic] .thematic-passage,
+    :root[data-translation="only"][data-thematic] .thematic-passage {
+      display: block;
+      margin-inline-start: 0;
+      margin-block: 0.7rem;
+    }
+    :root[data-thematic] .thematic-rail,
+    :root[data-translation="only"][data-thematic] .thematic-rail {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.2rem 0.65rem;
+      padding: 0 0.2rem 0.25rem;
+    }
+    :root[data-thematic] .thematic-title {
+      display: inline;
+      white-space: normal;
+      text-wrap: pretty;
+      overflow-wrap: break-word;
+    }
+    :root[data-thematic] .thematic-title > span { display: inline; white-space: normal; }
+  }
+  @media (max-width: 540px) {
+    .site-header { width: calc(100% - 1rem); padding-inline: 0.22rem; }
+    .wordmark { font-size: 1.45rem; }
+    .tools > a, .tools > button, .tools summary { padding-inline: 0.42rem; }
+    .reading { width: 100%; }
+    .reading-status-bar {
+      border-inline: 0;
+      padding-inline: max(0.6rem, env(safe-area-inset-left, 0px)) max(0.6rem, env(safe-area-inset-right, 0px));
+      font-size: 0.88rem;
+    }
+    .status-hizb { font-size: 0.83rem; }
+    .status-page { font-size: 0.8rem; padding-inline: 0.4rem; }
+    .leaf {
+      --leaf-start: 0.55rem;
+      --leaf-end: 0.55rem;
+      --wall-pad: 0.65rem;
+      border-inline: 0;
+    }
+    .scroll-reading .leaf { border-inline: 0; }
+    .sura-wall,
+    .leaf-heading.sura-cartouche,
+    .leaf.leaf-wall-continues-bottom > .folio {
+      margin-inline: 0;
+    }
+    .status-sura-order { font-size: 0.7rem; padding: 0.1rem 0.3rem; }
+    .status-sura-date { font-size: 0.72rem; }
+    .division-rail {
+      margin-inline: 0 0.55rem;
+      padding: 0.14rem 0.38rem;
+    }
+    .division { font-size: 0.72rem; }
+    .sura-cartouche-bar { padding: 0.25rem 0.2rem 0.45rem; gap: 0.35rem; }
+    .sura-cartouche-bar .leaf-title,
+    .sura-cartouche-bar .sura-title { font-size: 1.38rem; }
+    .sura-medallion { min-inline-size: 2.85rem; padding: 0.15rem 0.32rem; }
+    .sura-medallion-label { font-size: 0.65rem; }
+    .sura-medallion-val { font-size: 0.72rem; }
+    .resume { margin-inline: 0.75rem; }
+    .page-step, .reader-modes > * { padding-inline: 0.45rem; }
+  }
+}

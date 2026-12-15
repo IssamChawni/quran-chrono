@@ -1,0 +1,149 @@
+import assert from "node:assert/strict";
+import { beforeEach, describe, it } from "node:test";
+
+// Provide minimal browser globals before importing reader modules.
+const store = new Map();
+globalThis.localStorage = {
+  getItem: key => (store.has(key) ? store.get(key) : null),
+  setItem: (key, val) => { store.set(key, String(val)); },
+  removeItem: key => { store.delete(key); },
+  clear: () => { store.clear(); },
+};
+globalThis.__QC_CONFIG__ = {
+  storage_keys: {
+    position: "oq-pos",
+    mushaf_position: "oq-mushaf-pos",
+    mushaf_view: "oq-mushaf-view",
+    autoscroll_pace: "oq-autoscroll",
+    order: "oq-order",
+    bookmarks: "oq-bookmarks",
+    khatma: "oq-khatma",
+    khatma_progress: "oq-khatma-prog",
+    mushaf_progress: "oq-mushaf-prog",
+    riwaya: "oq-riwaya",
+    lang: "oq-lang",
+    legacy_fr_tr: "oq-legacy-fr",
+    tr_lang: "oq-tr-lang",
+    tr_mode: "oq-tr-mode",
+    theme: "oq-theme",
+    dark_palette: "oq-dark-palette",
+  },
+  tajweed_palette: {},
+  thematic_palette: {},
+};
+
+const { sliceCompactTajweed } = await import("../../src/reader/tajweed.js");
+const { normalizeArabic, normalizeSearchInput } = await import("../../src/reader/dom.js");
+const {
+  hafsAnchor,
+  getSetting,
+  saveSetting,
+  sanitizeKhatmaItem,
+  loadKhatma,
+  saveKhatma,
+  encodeVisitedPages,
+  decodeVisitedPages,
+  loadKhatmaProgress,
+  recordPageRead,
+  resetKhatmaProgress,
+} = await import("../../src/reader/state.js");
+
+describe("sliceCompactTajweed", () => {
+  it("returns empty string for empty or falsy input", () => {
+    assert.equal(sliceCompactTajweed("", 0, 10), "");
+    assert.equal(sliceCompactTajweed(null, 0, 10), "");
+  });
+
+  it("clips spans to [start, end) and rebases offsets to 0", () => {
+    const compact = "0.4.g,3.9.m,10.15.q";
+    assert.equal(sliceCompactTajweed(compact, 2, 12), "0.2.g,1.7.m,8.10.q");
+  });
+
+  it("drops spans completely outside [start, end)", () => {
+    const compact = "0.3.g,5.8.m,12.15.q";
+    assert.equal(sliceCompactTajweed(compact, 4, 10), "1.4.m");
+    assert.equal(sliceCompactTajweed(compact, 20, 30), "");
+  });
+});
+
+describe("normalizeArabic & normalizeSearchInput", () => {
+  it("strips diacritics and normalizes alef/ya/ta marbuta variants", () => {
+    assert.equal(normalizeArabic("بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ"), "بسم الله الرحمن");
+    assert.equal(normalizeArabic("أَإِآ ة ى"), "ااا ه ي");
+  });
+
+  it("normalizes search input with lowercase, stripped accents, and collapsed whitespace", () => {
+    assert.equal(normalizeSearchInput("  Al-Fâtiha   أَحَدٌ  "), "al-fatiha احد");
+  });
+});
+
+describe("hafsAnchor", () => {
+  it("strips Warsh -wN suffix while keeping Hafs anchors intact", () => {
+    assert.equal(hafsAnchor("s2-v5-w1"), "s2-v5");
+    assert.equal(hafsAnchor("s114-v6-w12"), "s114-v6");
+    assert.equal(hafsAnchor("s1-v1"), "s1-v1");
+  });
+});
+
+describe("Khatma & preferences state", () => {
+  beforeEach(() => {
+    store.clear();
+  });
+
+  it("reads and writes settings via localStorage", () => {
+    assert.equal(getSetting("oq-theme"), null);
+    saveSetting("oq-theme", "sepia");
+    assert.equal(getSetting("oq-theme"), "sepia");
+  });
+
+  it("round-trips visited pages bitset for both revelation (480) and mushaf (604)", () => {
+    const revPages = new Set([1, 2, 42, 293, 480]);
+    const revHex = encodeVisitedPages(revPages, 480);
+    assert.deepEqual(decodeVisitedPages(revHex, 480), revPages);
+
+    const mushafPages = new Set([1, 302, 604]);
+    const mushafHex = encodeVisitedPages(mushafPages, 604);
+    assert.deepEqual(decodeVisitedPages(mushafHex, 604), mushafPages);
+  });
+
+  it("sanitizes Khatma items and truncates long notes", () => {
+    assert.equal(sanitizeKhatmaItem(null), null);
+    assert.equal(sanitizeKhatmaItem({ id: "" }), null);
+
+    const longNote = "x".repeat(300);
+    const clean = sanitizeKhatmaItem({
+      id: "s1-v1",
+      sura: "الفاتحة",
+      ayah: 1,
+      page: 1,
+      order: 5,
+      year: 1,
+      text: "بسم الله",
+      note: longNote,
+    });
+    assert.ok(clean);
+    assert.equal(clean.id, "s1-v1");
+    assert.equal(clean.note.length, 180);
+  });
+
+  it("persists Khatma items and reading progress", () => {
+    saveKhatma({
+      startedAt: "2026-01-01",
+      items: [{ id: "s1-v1", sura: "الفاتحة", ayah: 1, page: 1, order: 5, year: 1, text: "بسم الله" }],
+    });
+    const loaded = loadKhatma();
+    assert.equal(loaded.startedAt, "2026-01-01");
+    assert.equal(loaded.items.length, 1);
+
+    recordPageRead(12, "revelation");
+    recordPageRead(48, "revelation");
+    const prog = loadKhatmaProgress("revelation");
+    assert.equal(prog.currentPage, 48);
+    assert.equal(prog.visited.has(12), true);
+    assert.equal(prog.visited.has(48), true);
+
+    resetKhatmaProgress("revelation");
+    const afterReset = loadKhatmaProgress("revelation");
+    assert.equal(afterReset.visited.size, 0);
+  });
+});

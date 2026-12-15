@@ -1,0 +1,5 @@
+* text=auto
+# Preserve the exact bytes of source texts, downloaded files and pinned datasets.
+source/** -text
+*.woff2 binary
+*.ttf binary

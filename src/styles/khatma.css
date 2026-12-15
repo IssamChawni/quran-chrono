@@ -1,0 +1,292 @@
+@layer components {
+  .khatma-body { display: grid; gap: 0.75rem; padding-block: 0.35rem 0.5rem; }
+  .khatma-empty { margin: 0; color: var(--muted); font-size: 0.95rem; line-height: 1.6; }
+  .khatma-summary {
+    display: grid;
+    gap: 0.6rem;
+    padding: 0.75rem 0.9rem;
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+    background: var(--desk);
+  }
+  .khatma-stats {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem 0.65rem;
+  }
+  .khatma-stat {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 0.22rem 0.6rem;
+    border: 1px solid var(--rule);
+    border-radius: 999px;
+    background: var(--paper);
+    color: var(--ink);
+    font-size: 0.88rem;
+  }
+  .khatma-stat bdi { font-family: system-ui, sans-serif; font-weight: 700; color: var(--green); }
+  .khatma-themes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 0.5rem;
+  }
+  .khatma-theme-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.2rem 0.55rem;
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    background: var(--paper);
+    color: var(--ink);
+    font-size: 0.84rem;
+  }
+  .khatma-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+  }
+  .khatma-actions { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+  .khatma-actions button,
+  .khatma-card-actions button {
+    min-height: 38px;
+    padding-inline: 0.65rem;
+    border: 1px solid var(--rule);
+    border-radius: 5px;
+    background: transparent;
+    color: var(--green);
+    font-size: 0.9rem;
+    cursor: pointer;
+  }
+  .khatma-actions button:hover,
+  .khatma-card-actions button:hover { background: var(--surface-hover); }
+  .khatma-status { margin: 0; color: var(--muted); font-size: 0.88rem; min-block-size: 1.2em; }
+  .khatma-list { display: grid; gap: 0.65rem; }
+  .khatma-card {
+    display: grid;
+    gap: 0.45rem;
+    padding: 0.75rem 0.85rem;
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+    background: var(--paper);
+  }
+  .khatma-card-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.35rem 0.65rem;
+  }
+  .contents .khatma-card-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    min-height: 36px;
+    padding: 0.15rem 0.35rem;
+    border: 0;
+    border-radius: 5px;
+    color: var(--green);
+    font-weight: 700;
+  }
+  .contents .khatma-card-link:hover { background: var(--surface-row-hover); }
+  .khatma-card-meta { color: var(--muted); font-size: 0.84rem; font-weight: 400; }
+  .khatma-progress-card {
+    display: grid;
+    gap: 0.55rem;
+    padding: 0.78rem 0.9rem;
+    border: 1px solid var(--accent-border);
+    border-radius: 7px;
+    background: var(--desk);
+  }
+  .khatma-progress-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.5rem;
+  }
+  .khatma-progress-title {
+    color: var(--green);
+    font-weight: 700;
+    font-size: 0.98rem;
+  }
+  .khatma-progress-pct {
+    color: var(--green);
+    font-weight: 700;
+    font-size: 1.05rem;
+    font-variant-numeric: tabular-nums;
+  }
+  .khatma-progress-bar {
+    inline-size: 100%;
+    block-size: 8px;
+    border: 0;
+    border-radius: 999px;
+    overflow: hidden;
+    appearance: none;
+    background: var(--surface-subtle);
+  }
+  .khatma-progress-bar::-webkit-progress-bar { background: var(--surface-subtle); border-radius: 999px; }
+  .khatma-progress-bar::-webkit-progress-value { background: var(--green); border-radius: 999px; }
+  .khatma-progress-bar::-moz-progress-bar { background: var(--green); border-radius: 999px; }
+  .khatma-progress-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 0.65rem;
+    color: var(--muted);
+    font-size: 0.88rem;
+  }
+  .khatma-progress-meta span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+  }
+  .khatma-progress-footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem 0.75rem;
+    padding-top: 0.3rem;
+    border-top: 1px solid var(--rule);
+  }
+  .khatma-pace {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.3rem;
+    font-size: 0.86rem;
+    color: var(--muted);
+  }
+  .khatma-pace button {
+    min-inline-size: 2rem;
+    min-block-size: 32px;
+    padding-inline: 0.45rem;
+    border: 1px solid var(--rule);
+    border-radius: 5px;
+    background: var(--paper);
+    color: var(--green);
+    font: 600 0.85rem/1 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    cursor: pointer;
+  }
+  .khatma-pace button[aria-pressed="true"] {
+    background: var(--green);
+    border-color: var(--green);
+    color: var(--paper);
+  }
+  .contents .khatma-resume-btn {
+    display: inline-flex;
+    align-items: center;
+    min-block-size: 36px;
+    padding: 0.2rem 0.78rem;
+    border-radius: 5px;
+    background: var(--green);
+    color: var(--paper);
+    font-size: 0.88rem;
+    font-weight: 600;
+  }
+  .contents .khatma-resume-btn:hover { background: var(--green-hover); text-decoration: none; }
+  .khatma-verse-text {
+    margin: 0;
+    color: var(--ink);
+    font-family: var(--arabic-font);
+    font-size: 1.22rem;
+    line-height: 1.85;
+  }
+  .khatma-verse-tr {
+    margin: 0;
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 0.98rem;
+    line-height: 1.62;
+  }
+  .khatma-verse-text + .khatma-verse-tr {
+    padding-top: 0.35rem;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+  }
+  .khatma-verse-tr + .khatma-verse-text {
+    padding-top: 0.35rem;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: 1.08rem;
+  }
+  .khatma-note {
+    margin: 0;
+    padding: 0.4rem 0.7rem;
+    border-inline-start: 3px solid var(--green);
+    border-radius: 4px;
+    background: var(--desk);
+    color: var(--ink);
+    font-size: 0.95rem;
+    line-height: 1.55;
+  }
+  .khatma-card-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.35rem;
+  }
+  .khatma-card-actions .bookmark-delete { margin-inline-start: auto; color: var(--muted); }
+  .khatma-inline-form {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.35rem;
+  }
+  .khatma-inline-form input {
+    flex: 1 1 14rem;
+    min-height: 38px;
+    padding-inline: 0.6rem;
+    border: 1px solid var(--rule);
+    border-radius: 5px;
+    background: var(--surface-input);
+    color: var(--ink);
+    font-size: 0.92rem;
+  }
+  .verse-search-results li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    border-block-start: 1px solid var(--rule);
+  }
+  .verse-search-results li a {
+    flex: 1 1 auto;
+    border-block-start: 0;
+  }
+  .bookmark-snippet, .verse-search-text {
+    display: block;
+    color: var(--ink);
+    font-size: 1.02rem;
+    line-height: 1.65;
+  }
+  .bookmark-delete {
+    flex: none;
+    min-height: 38px;
+    padding-inline: 0.65rem;
+    border: 1px solid var(--rule);
+    border-radius: 5px;
+    background: transparent;
+    color: var(--muted);
+    cursor: pointer;
+  }
+  .bookmark-delete:hover { background: var(--surface-hover); color: var(--ink); }
+  .verse-search-results mark {
+    background: var(--verse-highlight);
+    color: var(--ink);
+    border-radius: 3px;
+    padding-inline: 0.15em;
+  }
+  .revelation-source { border-block-start: 1px solid var(--rule); margin-block-start: 1.5rem; }
+  .revelation-source a { color: var(--green); text-decoration: underline; }
+  .page-jump > div { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .page-jump input { min-height: 44px; max-width: 9rem; width: 100%; border: 1px solid var(--rule); padding-inline: 0.5rem; background: var(--surface-input); color: var(--ink); border-radius: 5px; }
+  .page-jump button { min-height: 44px; padding-inline: 0.8rem; border: 0; border-radius: 5px; background: var(--green); color: var(--paper); cursor: pointer; }
+}
+
+@layer modes {
+  .khatma-reset-btn { color: var(--editorial-tone); }
+}
