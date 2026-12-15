@@ -84,6 +84,24 @@ test.describe("Quran Chrono E2E critical journeys", () => {
     await expect(translation).not.toContainText("Hafs");
   });
 
+  test("Translation-only hides editions and references, then restores Arabic preference", async ({ page }) => {
+    await page.goto("/index.html");
+    const settings = page.locator("details[data-settings]");
+    await settings.locator("summary").click();
+    await page.locator('[data-riwaya-choice="warsh"]').click();
+    await page.locator('[data-tr-mode-choice="only"]').click();
+    await page.locator("[data-tr-lang-select]").selectOption("fr");
+    await expect(page.locator("html")).toHaveAttribute("data-riwaya", "hafs");
+    await expect(settings.locator("[data-riwaya-options]")).toBeHidden();
+    const translation = page.locator('.tr-translation[lang="fr"]').first();
+    await expect(translation).toBeVisible();
+    await expect(translation.locator(".tr-translation-num")).toBeHidden();
+    await expect(page.locator(".tr-fn-ref:visible")).toHaveCount(0);
+    await page.locator('[data-tr-mode-choice="bilingual"]').click();
+    await expect(page.locator("html")).toHaveAttribute("data-riwaya", "warsh");
+    await expect(settings.locator("[data-riwaya-options]")).toBeVisible();
+  });
+
   test("3. switches UI language AR -> FR -> EN and RTL <-> LTR", async ({ page }) => {
     const errors = trackErrors(page);
 

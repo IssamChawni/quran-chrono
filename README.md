@@ -75,6 +75,8 @@ Sur ordinateur, les couleurs s’appuient sur CSS Custom Highlight pour préserv
 
 La traduction anglaise masque les repères de versets dans le texte affiché. Les références restent disponibles pour la navigation et la sélection.
 
+En mode traduction seule, le lecteur présente une version unique, sans sélecteur Hafs/Warsh ni repères ou notes de référence dans le texte. Le choix de lecture arabe est conservé et rétabli au retour au texte arabe. Les notes restent accessibles en mode bilingue.
+
 ## Polices de lecture
 
 Le choix de la lecture détermine la police. Hafs utilise **Scheherazade New**, en lecture classique et en lecture facilitée. Warsh utilise **KFGQPC Warsh V3**. Le lecteur conserve la taille du texte en passant de l’une à l’autre. Les anciens choix de police sont ignorés.

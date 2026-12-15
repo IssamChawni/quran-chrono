@@ -20,6 +20,7 @@ Cette édition publique génère un lecteur sans corpus de hadiths. Le point d�
 - Maintenir la sélection automatique des polices, la lecture facilitée, la lecture thématique et l’activation facultative de la coloration expérimentale Warsh.
 - Colorer le Tajwid avec CSS Custom Highlight sur ordinateur, et avec des segments de lettres liées sur écran tactile ou en l’absence de cette API, sans jamais couper la liaison des lettres arabes.
 - Les repères de versets de la traduction anglaise restent masqués dans le texte affiché. Les références internes sont conservées.
+- En mode traduction seule, masquer le choix de lecture et les références dans le texte. Conserver la préférence arabe pour le retour au mode arabe ou bilingue.
 
 ## Identité du lecteur
 

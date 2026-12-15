@@ -194,7 +194,7 @@ def header(
       <summary class="menu-trigger"><i data-icon="settings"></i><span data-i18n="settings_short">الإعدادات</span></summary>
       <div class="menu-panel settings-panel" role="region" aria-labelledby="settings-heading">
         {menu_title("settings", "إعدادات القراءة")}
-        <fieldset class="size-options">
+        <fieldset class="size-options" data-riwaya-options>
           <legend><i data-icon="riwaya"></i><span data-i18n="riwaya">الرواية</span></legend>
           <div class="reader-modes">
             <button type="button" data-riwaya-choice="hafs" data-i18n="hafs" aria-pressed="true">حفص عن عاصم</button>

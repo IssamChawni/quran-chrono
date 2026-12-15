@@ -102,14 +102,16 @@ function createPreferences(main, settings, { getActiveLeaves, getSelectedVerse, 
       button.setAttribute("aria-pressed", String(button.dataset.size === state.size));
     }
 
-    const warsh = state.riwaya === "warsh";
-    const changed = docRoot.dataset.riwaya !== state.riwaya;
-    docRoot.dataset.riwaya = state.riwaya;
-    setPressed(riwayaButtons, b => b.dataset.riwayaChoice === state.riwaya);
+    // Translations use the Hafs index; retain the Arabic reading preference for later.
+    const trOnly = state.trMode === "only";
+    const edition = trOnly ? "hafs" : state.riwaya;
+    const warsh = edition === "warsh";
+    const changed = docRoot.dataset.riwaya !== edition;
+    docRoot.dataset.riwaya = edition;
+    setPressed(riwayaButtons, b => b.dataset.riwayaChoice === edition);
     warshInfo.hidden = !warsh;
 
     const trActive = state.trMode !== "off";
-    const trOnly = state.trMode === "only";
     if (trActive) {
       docRoot.setAttribute("data-translation", state.trMode);
     } else {
