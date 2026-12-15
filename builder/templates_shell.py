@@ -35,7 +35,7 @@ def document(
     body: str,
     notice: str,
     prefix: str = "",
-    description: str = "قراءة القرآن في Quran Chrono بالصفحات أو بالتمرير المتواصل.",
+    description: str = "قراءة القرآن في القرآن المرتّب بالصفحات أو بالتمرير المتواصل.",
     prefetch_href: str = "",
     canonical: str = "",
     is_reader: bool = False,
@@ -125,7 +125,12 @@ def header(
         "</select>"
     )
     skip = '<a class="skip" href="#main" data-i18n="skip_main">انتقل إلى المحتوى</a>'
-    brand = f'<a class="wordmark" lang="en" dir="ltr" href="{home}" data-i18n="book_title">{BOOK_TITLE}</a>'
+    star = ('<svg class="wordmark-star" viewBox="0 0 32 32" aria-hidden="true" focusable="false">'
+            '<path d="M16 1l4.4 6.6L27 5l-2.6 6.6L31 16l-6.6 4.4L27 27l-6.6-2.6L16 31l-4.4-6.6L5 27l2.6-6.6L1 16l6.6-4.4L5 5l6.6 2.6z" '
+            'fill="none" stroke="currentColor" stroke-width="1.5"/>'
+            '<circle cx="16" cy="16" r="4" fill="currentColor"/></svg>')
+    brand = (f'<a class="wordmark" lang="ar" dir="rtl" href="{home}">{star}'
+             f'<span>{BOOK_TITLE}</span></a>')
     sunnah_tool = (
         f'<a href="{prefix}sunnah.html" data-i18n="sunnah_nav">السنة النبوية</a>'
         if include_hadiths

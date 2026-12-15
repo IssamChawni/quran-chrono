@@ -26,7 +26,7 @@ build.py ──▶ builder/ (validation, chunks JSON, templates HTML, CSP, PWA)
 | `builder/` (modules < 400 L) | `config.py`, `security.py`, `sources.py`, `verses.py`, `indexes.py`, `chunks.py`, `assets.py`, `templates.py`, `templates_shell.py`, `templates_reader.py`, `templates_pages.py`, `site.py`. |
 | Modules données racine | `quran_data.py` (anti-XXE, SHA-256), `warsh_data.py` (Warsh + Tajwid Warsh, SHA-256 épinglés), `reading_presentation.py` (lecture facilitée), `translations_data.py`, `export_sira_chronology.py`, `hadiths_data.py` (chargement facultatif du corpus de hadiths, absent de ce dépôt), `pwa_assets.py`. |
 | Scripts de préparation | `prepare_tajweed.py`, `prepare_warsh_tajweed.py`, `enrich_reading_punctuation.py` (génèrent/enrichissent les données dans `source/`). |
-| `src/reader/` (28 modules ES ≤ 400 L) | Client lecteur (état, i18n, traductions, Hâshiya, Tajwid, éditorial, Riwaya, scroll virtualisé, Mushaf, Khatma, recherche, PWA, sommaire). |
+| `src/reader/` (29 modules ES ≤ 400 L) | Client lecteur (état, i18n, traductions, Hâshiya, Tajwid, éditorial, Riwaya, scroll virtualisé, Mushaf, Khatma, recherche, PWA, sommaire). |
 | `src/sunnah.js` | Page `sunnah.html` (Tresse du Temps + filtres hadiths), non générée dans l'édition publique. |
 | `src/locales/{fr,en,ar}.json` | Dictionnaires i18n injectés au build dans `reader.js` et `sunnah.js`. |
 | `src/styles/` (18 modules CSS ≤ 400 L) | Couches CSS `@layer base, layout, components, modes, utilities;`, thèmes, responsive et impression. |
@@ -37,7 +37,7 @@ build.py ──▶ builder/ (validation, chunks JSON, templates HTML, CSP, PWA)
    - Validation XML anti-XXE (`parse_xml_safely`), rejet des URL non `https://`, empreintes SHA-256 épinglées dans `warsh_data.py`.
    - **CSP stricte** : empreinte `sha256` sur le script `prepaint`, aucun `unsafe-inline`, aucun attribut `style="..."` inline dans le HTML généré.
 2. **Tajwid sans casser la ligature arabe** :
-   - Utilisation de la **CSS Custom Highlight API** sur des plages texte sans découper les nœuds DOM. Repli gracieux sans coloration si l'API n'est pas supportée.
+   - Utilisation de la **CSS Custom Highlight API** sur des plages texte sans découper les nœuds DOM. Sur écran tactile ou sans cette API, repli par segments de lettres liées (`src/reader/tajweed-fallback.js`).
 3. **Double rendu Python / JS** :
    - Le rendu des versets, de la couche éditoriale et de Warsh existe à la fois dans `builder/` (pages statiques) et dans `src/reader/` (défilement continu, Mushaf, bascule Warsh). Toute évolution du rendu doit maintenir la parité des deux côtés.
 4. **Remplacement atomique de `dist/`** :

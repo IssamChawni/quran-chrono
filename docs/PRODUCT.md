@@ -21,7 +21,7 @@ Quran Chrono est un lecteur statique et PWA hors-ligne pour la lecture du Coran,
 
 ## Tajwid et lecture facilitée
 
-- **Tajwid Hafs** : coloration sur les versets Hafs via la CSS Custom Highlight API (préserve la liaison des lettres arabes ; repli lisible sans coloration si l'API est absente).
+- **Tajwid Hafs** : coloration sur les versets Hafs via la CSS Custom Highlight API sur ordinateur, et par segments de lettres liées sur écran tactile ou sans cette API (la liaison des lettres arabes est toujours préservée).
 - **Tajwid Warsh · bêta** : désactivé par défaut, mémorisé séparément du réglage Hafs. Généré à partir de `source/warsh/tajweed.json` (7e couleur dédiée au naql, taqlīl, tashīl et ibdāl). Aide partielle supposant un arrêt en fin de verset Warsh.
 - **Lecture facilitée** : couche éditoriale projective (ponctuation éditoriale Hafs, projetée sur Warsh via `warsh_editorial_insertions` / `data-warsh-ins`) sans jamais altérer le texte coranique source.
 

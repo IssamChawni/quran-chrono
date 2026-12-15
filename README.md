@@ -1,4 +1,4 @@
-# Quran Chrono
+# القرآن المرتّب · Quran Chrono
 
 **Lecteur du Coran en arabe, français et anglais.** Choisissez Hafs ou Warsh, puis parcourez les 480 huitièmes de l’ordre chronologique proposé ou les 604 pages du Mushaf. Le lecteur conserve les repères de navigation au changement de lecture.
 
@@ -71,7 +71,7 @@ Si le résultat change, contrôler les différences avant de mettre à jour `TAJ
 
 ## Rendu du Tajwid
 
-Les couleurs s’appuient sur CSS Custom Highlight pour préserver les liaisons entre les lettres arabes. Si le navigateur ne prend pas en charge cette fonction, le texte s’affiche sans coloration.
+Sur ordinateur, les couleurs s’appuient sur CSS Custom Highlight pour préserver les liaisons entre les lettres arabes. Sur écran tactile ou sans cette fonction, le lecteur colore des segments de lettres liées. Le Tajwid Warsh reste disponible dans les réglages en tant que fonctionnalité bêta.
 
 ## Polices de lecture
 

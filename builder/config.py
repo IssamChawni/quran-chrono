@@ -11,7 +11,7 @@ from reading_presentation import ReadingPresentation
 ROOT = Path(__file__).resolve().parent.parent
 DIST = ROOT / "dist"
 SOURCE = ROOT / "source" / "quran_morattab.xml"
-BOOK_TITLE = "Quran Chrono"
+BOOK_TITLE = "القرآن المرتّب"
 MAKKI_END_YEAR = 13
 LAST_REVELATION_YEAR = 23
 CHUNK_SIZE = 8  # 8 Thomons = 1 Hizb (60 chunks total)

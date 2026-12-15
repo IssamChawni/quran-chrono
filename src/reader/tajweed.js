@@ -1,3 +1,5 @@
+import { paintTajweedFallback } from "./tajweed-fallback.js";
+
 function lastVerseMarker(aya) {
   const marker = aya.nextElementSibling;
   const extra = marker.nextElementSibling;
@@ -44,21 +46,27 @@ function scheduleHighlightCleanup() {
 }
 
 function populateTajweed(container) {
-  // Painting ranges leaves Arabic text in one node so the browser can shape it as a whole.
-  // Without the Highlight API, keep the text intact and omit the colors.
-  if (!globalThis.CSS?.highlights || typeof Highlight === "undefined") return;
+  // Use inline runs on touch devices where highlight painting can be unavailable or invisible.
+  const compactScreen = globalThis.matchMedia?.("(pointer: coarse), (max-width: 700px)").matches;
+  const supportsHighlights = Boolean(!compactScreen && globalThis.CSS?.highlights && typeof Highlight !== "undefined" &&
+    CSS.supports?.("selector(::highlight(tajweed-m))"));
   for (const marked of container.querySelectorAll("[data-tajweed]")) {
+    const intervals = marked.dataset.tajweed.split(",").map(interval => {
+      const [first, last, group] = interval.split(".");
+      return [Number(first), Number(last), group];
+    }).filter(([first, last, group]) => Number.isInteger(first) && Number.isInteger(last) &&
+      first >= 0 && first < last && last <= marked.textContent.length && /^[a-z]$/.test(group));
+    if (!supportsHighlights) {
+      paintTajweedFallback(marked, intervals);
+      continue;
+    }
     const previous = entriesByElement.get(marked);
     if (previous?.textNode === marked.firstChild && previous.annotations === marked.dataset.tajweed) continue;
     if (previous) removeHighlightEntry(previous);
     if (marked.childNodes.length !== 1 || marked.firstChild.nodeType !== Node.TEXT_NODE) continue;
     const textNode = marked.firstChild;
     const entry = { element: marked, textNode, annotations: marked.dataset.tajweed, ranges: [] };
-    for (const interval of entry.annotations.split(",")) {
-      const [first, last, group] = interval.split(".");
-      const start = Number(first), end = Number(last);
-      if (!/^[a-z]$/.test(group) || !Number.isInteger(start) || !Number.isInteger(end) ||
-          start < 0 || start >= end || end > textNode.length) continue;
+    for (const [start, end, group] of intervals) {
       const name = `tajweed-${group}`;
       let highlight = CSS.highlights.get(name);
       if (!highlight) {

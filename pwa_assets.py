@@ -31,7 +31,7 @@ def _png_chunk(kind: bytes, data: bytes) -> bytes:
 
 
 def render_app_icon_png(size: int, maskable: bool = False) -> bytes:
-    """Render a crisp Quran Chrono emblem (green badge + open book) as an RGBA PNG."""
+    """Render a crisp القرآن المرتّب emblem (green badge + open book) as an RGBA PNG."""
     bg = (0x23, 0x4A, 0x3A, 255)
     paper = (0xFF, 0xFD, 0xF5, 255)
     line = (0x23, 0x4A, 0x3A, 255)
@@ -120,7 +120,7 @@ def build_manifest(book_title: str) -> bytes:
     payload = {
         "name": book_title,
         "short_name": book_title,
-        "description": "قراءة القرآن في Quran Chrono وفق ترتيب النزول بالصفحات أو بالتمرير المتواصل دون اتصال.",
+        "description": "قراءة القرآن في القرآن المرتّب وفق ترتيب النزول بالصفحات أو بالتمرير المتواصل دون اتصال.",
         "lang": "ar",
         "dir": "rtl",
         "start_url": "./index.html",
@@ -141,7 +141,7 @@ def build_manifest(book_title: str) -> bytes:
 def build_service_worker(cache_name: str, precache_urls: list, offline_urls: list) -> bytes:
     precache_json = json.dumps(precache_urls, ensure_ascii=False)
     offline_json = json.dumps(offline_urls, ensure_ascii=False)
-    sw = f'''/* Quran Chrono Offline Service Worker */
+    sw = f'''/* القرآن المرتّب Offline Service Worker */
 const CACHE_NAME = {json.dumps(cache_name)};
 const PRECACHE_URLS = {precache_json};
 const OFFLINE_URLS = {offline_json};

@@ -69,7 +69,7 @@ function syncVerseButtonLabels(scope = document) {
 
 function updateDocumentTitle(pageOverride = null) {
   const ui = currentUiLang();
-  const book = "Quran Chrono";
+  const book = "القرآن المرتّب";
   const main = document.getElementById("main");
   const kind = main?.dataset.pageKind || main?.dataset.reader || "";
   if (kind === "sommaire") {

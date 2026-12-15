@@ -40,7 +40,7 @@ export function buildPlainTextBilan(khatma, sortMode) {
     const madani = ordered.filter(it => it.year > MAKKI_END_YEAR).length;
     const lines = ui === "fr"
       ? [
-          `Bilan de la Khatma — Quran Chrono (${khatma.startedAt || todayIsoDate()})`,
+          `Bilan de la Khatma — القرآن المرتّب (${khatma.startedAt || todayIsoDate()})`,
           `Versets retenus : ${ordered.length} · Sourates : ${suraCount}` +
             (makki || madani ? ` · Mecquois : ${makki} · Médinois : ${madani}` : ""),
           "────────────────────────────",
@@ -48,14 +48,14 @@ export function buildPlainTextBilan(khatma, sortMode) {
         ]
       : ui === "en"
         ? [
-            `Khatma Reflections — Quran Chrono (${khatma.startedAt || todayIsoDate()})`,
+            `Khatma Reflections — القرآن المرتّب (${khatma.startedAt || todayIsoDate()})`,
             `Saved verses: ${ordered.length} · Surahs: ${suraCount}` +
               (makki || madani ? ` · Meccan: ${makki} · Medinan: ${madani}` : ""),
             "────────────────────────────",
             "",
           ]
         : [
-            `حصيلة الختمة — Quran Chrono (${khatma.startedAt || todayIsoDate()})`,
+            `حصيلة الختمة — القرآن المرتّب (${khatma.startedAt || todayIsoDate()})`,
             `الآيات المختارة: ${ordered.length} · السور: ${suraCount}` +
               (makki || madani ? ` · مكية: ${makki} · مدنية: ${madani}` : ""),
             "────────────────────────────",

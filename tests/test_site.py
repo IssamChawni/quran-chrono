@@ -325,8 +325,8 @@ class BuiltSiteVerificationTests(unittest.TestCase):
 
         # Verify PWA manifest icons exist in dist/
         manifest_json = json.loads((dist / "manifest.webmanifest").read_bytes())
-        self.assertEqual(manifest_json["name"], "Quran Chrono")
-        self.assertEqual(manifest_json["short_name"], "Quran Chrono")
+        self.assertEqual(manifest_json["name"], "القرآن المرتّب")
+        self.assertEqual(manifest_json["short_name"], "القرآن المرتّب")
         self.assertIn('const CACHE_NAME = "quran-chrono-', (dist / "sw.js").read_text(encoding="utf-8"))
         self.assertEqual(manifest_json["dir"], "rtl")
         for icon_entry in manifest_json["icons"]:
@@ -339,8 +339,9 @@ class BuiltSiteVerificationTests(unittest.TestCase):
             self.assertIn("viewport-fit=cover", html, rel)
             self.assertIn('name="apple-mobile-web-app-capable" content="yes"', html, rel)
             self.assertIn("manifest.webmanifest", html, rel)
-            self.assertIn('name="apple-mobile-web-app-title" content="Quran Chrono"', html, rel)
-            self.assertIn('data-i18n="book_title">Quran Chrono</a>', html, rel)
+            self.assertIn('name="apple-mobile-web-app-title" content="القرآن المرتّب"', html, rel)
+            self.assertIn('class="wordmark" lang="ar" dir="rtl"', html, rel)
+            self.assertIn('<span>القرآن المرتّب</span></a>', html, rel)
             self.assertIn("favicon.svg", html, rel)
             self.assertNotIn('style="', html, f"Unexpected inline style attribute in {rel}")
             self.assertNotIn("data-thematic-example", html, rel)

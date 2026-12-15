@@ -12,6 +12,7 @@
     background: var(--bar-color);
     color: var(--bar-text);
     display: grid;
+    direction: ltr;
     grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
     flex-wrap: nowrap;
     gap: 12px;
@@ -27,17 +28,20 @@
   }
   html[data-menu-open] [data-menu-host],
   html [data-menu-host]:focus-within { transform: none; pointer-events: auto; }
+  :root[dir="rtl"] [data-menu-host] :is(.reader-menu, .tools) { direction: rtl; }
   .menu-brand { display: contents; }
   .menu-brand .wordmark {
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: end;
     display: flex;
     align-items: center;
     gap: 9px;
     color: inherit;
     font-size: 1.48rem;
   }
-  .menu-brand .wordmark::before { content: "۞"; color: #dab779; font: 1.7rem/1 var(--arabic-font); }
-  :root .menu-brand .wordmark { font: 600 1.1rem/1.2 Georgia, serif; }
-  .menu-brand .tools { justify-self: end; grid-column: 3; grid-row: 1; }
+  :root .menu-brand .wordmark { font: 400 1.55rem/1.3 var(--arabic-font); }
+  .menu-brand .tools { justify-self: start; grid-column: 1; grid-row: 1; }
   .menu-brand .lang-select { background: transparent; padding-inline: 5px; border: 0; color: inherit; }
   .menu-brand .lang-select option { color: var(--ink); background: var(--paper); }
   .menu-brand .lang-select:hover { background: #ffffff19; }
@@ -277,6 +281,8 @@
     html [data-menu-host].site-header { display: contents; pointer-events: auto; }
     [data-menu-host] .menu-brand {
       display: flex;
+      direction: ltr;
+      flex-direction: row-reverse;
       align-items: center;
       justify-content: space-between;
       position: sticky;

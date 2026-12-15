@@ -18,11 +18,11 @@ Cette édition publique génère un lecteur sans corpus de hadiths. Le point d�
 - Conserver les textes originaux. Appliquer ponctuation et coloration séparément. Vérifier la provenance et le détail des écarts avant de mettre à jour des empreintes.
 - Préserver la protection XML, la politique CSP, la mise en cache hors connexion et les mentions de licence.
 - Maintenir la sélection automatique des polices, la lecture facilitée, la lecture thématique et l’activation facultative de la coloration expérimentale Warsh.
-- Utiliser CSS Custom Highlight pour colorer le Tajwid sans couper les lettres arabes. Préserver le texte sans coloration dans les navigateurs qui ne prennent pas en charge cette fonction.
+- Colorer le Tajwid avec CSS Custom Highlight sur ordinateur, et avec des segments de lettres liées sur écran tactile ou en l’absence de cette API, sans jamais couper la liaison des lettres arabes.
 
 ## Identité du lecteur
 
-Utiliser **Quran Chrono** dans les trois langues et `quran-chrono` pour les paquets et nouveaux réglages. Le préfixe historique de `pwa_assets.py` sert uniquement à importer les préférences et à retirer les anciens caches.
+Afficher **القرآن المرتّب** dans les trois langues avec l’étoile dorée à droite. La marque reste en haut à droite dans toutes les langues. Conserver `quran-chrono` pour les paquets et nouveaux réglages. Le préfixe historique de `pwa_assets.py` sert uniquement à importer les préférences et à retirer les anciens caches.
 
 ## Documentation
 

@@ -99,7 +99,7 @@ def scroll_reader(ctx: BuildContext) -> str:
         f"القراءة المتواصلة · {BOOK_TITLE}",
         body,
         ctx.reader_notice,
-        description="القراءة المتواصلة في Quran Chrono — 480 ثمنًا و6236 آية وفق ترتيب النزول.",
+        description="القراءة المتواصلة في القرآن المرتّب — 480 ثمنًا و6236 آية وفق ترتيب النزول.",
         is_reader=True,
     )
 
@@ -328,7 +328,7 @@ def sunnah_page(ctx: BuildContext) -> str:
 <main id="main" class="sunnah-page" data-page-kind="sunnah">
   <section class="sunnah-hero">
     <h1 data-i18n="sunnah_page_title">السنة النبوية المرتّبة تاريخياً</h1>
-    <p data-i18n="sunnah_page_intro">موسوعة «معالم السنة النبوية» للشيخ صالح أحمد الشامي ({ctx.hadiths_total} حديثاً) موزّعة على ٤ مراحل تاريخية + قسم الشمائل والأدب، ومضبوطة بـ ٦ مصادر أصولية ومربوطة بسور Quran Chrono.</p>
+    <p data-i18n="sunnah_page_intro">موسوعة «معالم السنة النبوية» للشيخ صالح أحمد الشامي ({ctx.hadiths_total} حديثاً) موزّعة على ٤ مراحل تاريخية + قسم الشمائل والأدب، ومضبوطة بـ ٦ مصادر أصولية ومربوطة بسور القرآن المرتّب.</p>
   </section>
   <div id="sunnah-app">جارٍ تحميل مسار السنة النبوية…</div>
 </main>'''
@@ -352,7 +352,7 @@ def tajweed_guide(source: str, include_hadiths: bool = True) -> str:
   <p><span data-i18n="tajweed_src_1">بيانات التجويد برواية حفص عن عاصم من</span> <bdi lang="en">Tajweed Rule Corpus (© 2026 Quranpedia)</bdi>،
   <a href="{safe_https_url(source)}" data-i18n="tajweed_src_ver">الإصدار v0.4.3 المنشور لدى Quran.ws</a>،
   <span data-i18n="tajweed_src_lic">بترخيص</span> <a href="https://creativecommons.org/licenses/by/4.0/"><bdi>CC BY 4.0</bdi></a>.
-  <span data-i18n="tajweed_src_2">طابَق تطبيق Quran Chrono مواضع العلامات مع نص تنزيل المبسّط، وجمع قواعد التجويد في ست مجموعات لونية.</span></p>
+  <span data-i18n="tajweed_src_2">طابَق تطبيق القرآن المرتّب مواضع العلامات مع نص تنزيل المبسّط، وجمع قواعد التجويد في ست مجموعات لونية.</span></p>
   <p><a href="tajweed-annotations-LICENSE.txt" data-i18n="tajweed_lic_ann">إشعار ترخيص العلامات</a> ·
   <a href="tajweed-rules-LICENSE.txt" data-i18n="tajweed_lic_rules">إشعار ترخيص القواعد</a></p>
   <p><span data-i18n="tajweed_tanzil">النص العربي من</span> <a href="https://tanzil.net/" lang="en">Tanzil</a>.

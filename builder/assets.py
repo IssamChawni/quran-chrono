@@ -74,8 +74,8 @@ def build_css_bytes() -> bytes:
     colors = "\n".join(
         f":root[data-tajweed-colors] .tajweed-color-{key}{{color:{light}}}"
         f':root[data-theme="dark"][data-tajweed-colors] .tajweed-color-{key}{{color:{dark}}}'
-        f":root[data-tajweed-colors]::highlight(tajweed-{key}){{color:{light}}}"
-        f':root[data-theme="dark"][data-tajweed-colors]::highlight(tajweed-{key}){{color:{dark}}}'
+        f":root[data-tajweed-colors] [data-tajweed]::highlight(tajweed-{key}){{color:{light}}}"
+        f':root[data-theme="dark"][data-tajweed-colors] [data-tajweed]::highlight(tajweed-{key}){{color:{dark}}}'
         f".tajweed-swatch-{key}{{--swatch:{light}}}"
         f':root[data-theme="dark"] .tajweed-swatch-{key}{{--swatch:{dark}}}'
         for key, _, light, dark in TAJWEED_PALETTE.values()
