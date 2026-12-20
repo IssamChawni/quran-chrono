@@ -8,6 +8,8 @@ from _build_fixture import get_no_hadith_dist
 
 CONTENTS = {
     "index.html": "sommaire.html",
+    "fatiha.html": "sommaire.html",
+    "khatm.html": "sommaire.html",
     "pages/2.html": "../sommaire.html",
     "scroll.html": "sommaire.html?mode=scroll",
     "mushaf.html": "sommaire.html?order=mushaf",
@@ -76,7 +78,7 @@ class ReaderMenuTests(unittest.TestCase):
                     self.assertEqual(len(menu.find("data-share", "data-share-" + action)), 1, action)
                 for action in ("data-offline-download", "data-pwa-install"):
                     self.assertEqual(len(menu.find("data-more", action)), 1, action)
-                if page != "sommaire.html":
+                if page not in ("sommaire.html", "index.html"):
                     self.assertEqual(len(menu.find("data-more", "data-print")), 1)
 
     def test_switch_to_scroll_preserves_current_page(self):

@@ -47,7 +47,7 @@ function initWakeLock(settings) {
 
 
 function initKeyboardPagination(main, onStep = null) {
-  if (main.dataset.reader !== "pages" && !onStep) return;
+  if (main.dataset.reader !== "pages" && !main.dataset.specialPage && !onStep) return;
   document.addEventListener("keydown", event => {
     if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
     if (menuIsOpen()) return;
@@ -72,7 +72,7 @@ function initKeyboardPagination(main, onStep = null) {
 }
 
 function initSwipePagination(main, onStep = null) {
-  if (main.dataset.reader !== "pages" && !onStep) return;
+  if (main.dataset.reader !== "pages" && !main.dataset.specialPage && !onStep) return;
   let startX = 0;
   let startY = 0;
   let startTime = 0;

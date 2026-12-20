@@ -27,7 +27,10 @@ from builder.config import (
 from builder.sources import index_quran_pages, load_core_sources
 from builder.templates import (
     contents,
+    cover_page,
     document,
+    fatiha_page,
+    khatm_page,
     mushaf_reader,
     reader_page,
     scroll_reader,
@@ -170,6 +173,15 @@ def main(script: str = "standard", include_hadiths: bool = True, dist_dir: Path 
         hadith_slice_files = []
         hadiths_total = 0
 
+    khatm_dua = json.loads((ROOT / "source" / "khatm-dua.json").read_text(encoding="utf-8"))
+    khatm_dua_bytes = compact_json_bytes(khatm_dua)
+    introduction = json.loads((ROOT / "source" / "introduction.json").read_text(encoding="utf-8"))
+    introduction_bytes = compact_json_bytes(introduction)
+    plate_images = (
+        ("cover-page.jpg", (ROOT / "source" / "images" / "cover-page.jpg").read_bytes()),
+        ("fatiha-coufique.jpg", (ROOT / "source" / "images" / "fatiha-coufique.jpg").read_bytes()),
+    )
+
     qalam_sura = next(sura for sura in suras if sura.canonical_index == 68)
     baqara_sura = next(sura for sura in suras if sura.canonical_index == 2)
     showcase_links = {
@@ -215,6 +227,8 @@ def main(script: str = "standard", include_hadiths: bool = True, dist_dir: Path 
         hadiths_total=hadiths_total,
         verse_html=build_verse_cache(quran, tajweed, edition_tajweed, presentation, warsh),
         showcase_links=showcase_links,
+        khatm_dua=khatm_dua,
+        introduction=introduction,
     )
 
     target_dist.parent.mkdir(parents=True, exist_ok=True)
@@ -236,6 +250,8 @@ def main(script: str = "standard", include_hadiths: bool = True, dist_dir: Path 
         ornament_assets = render_andalus_ornaments()
         for oname, obytes in ornament_assets.items():
             (staging / "assets" / oname).write_bytes(obytes)
+        for img_name, img_bytes in plate_images:
+            (staging / "assets" / img_name).write_bytes(img_bytes)
         (staging / "assets" / "icon-192.png").write_bytes(render_app_icon_png(192))
         (staging / "assets" / "icon-512.png").write_bytes(render_app_icon_png(512))
         (staging / "assets" / "icon-512-maskable.png").write_bytes(
@@ -285,7 +301,9 @@ def main(script: str = "standard", include_hadiths: bool = True, dist_dir: Path 
             (staging / "pages" / f"{number}.html").write_text(
                 reader_page(ctx, number, "../"), encoding="utf-8"
             )
-        (staging / "index.html").write_text(reader_page(ctx, 1, "", home=True), encoding="utf-8")
+        (staging / "index.html").write_text(cover_page(ctx), encoding="utf-8")
+        (staging / "fatiha.html").write_text(fatiha_page(ctx), encoding="utf-8")
+        (staging / "khatm.html").write_text(khatm_page(ctx), encoding="utf-8")
         (staging / "scroll.html").write_text(scroll_reader(ctx), encoding="utf-8")
         (staging / "mushaf.html").write_text(mushaf_reader(ctx), encoding="utf-8")
         (staging / "sommaire.html").write_text(
@@ -324,6 +342,7 @@ def main(script: str = "standard", include_hadiths: bool = True, dist_dir: Path 
         (staging / "manifest.webmanifest").write_bytes(build_manifest(BOOK_TITLE))
         ornament_digest_bytes = b"".join(ornament_assets[k] for k in sorted(ornament_assets))
         tr_manifest_digest = b"".join(mf_bytes for _, mf_bytes in tr_manifest_blobs)
+        plate_digest_bytes = b"".join(img_bytes for _, img_bytes in plate_images)
         cache_version = content_hash(
             css_bytes
             + js_bytes
@@ -336,12 +355,17 @@ def main(script: str = "standard", include_hadiths: bool = True, dist_dir: Path 
             + sura_context_bytes
             + hadiths_manifest_bytes
             + timeline_bytes
+            + khatm_dua_bytes
+            + introduction_bytes
+            + plate_digest_bytes
             + b"".join((fonts_dir / name).read_bytes() for name in font_assets)
             + ornament_digest_bytes
             + (b"hadith" if include_hadiths else b"no-hadith")
         )
         precache_urls = [
             "./index.html",
+            "./fatiha.html",
+            "./khatm.html",
             "./scroll.html",
             "./mushaf.html",
             "./sommaire.html",
@@ -352,6 +376,7 @@ def main(script: str = "standard", include_hadiths: bool = True, dist_dir: Path 
             f"./assets/{js_file}",
             *([f"./assets/{sunnah_js_file}"] if include_hadiths else []),
             "./assets/favicon.svg",
+            *[f"./assets/{img_name}" for img_name, _ in plate_images],
             *[f"./assets/{k}" for k in sorted(ornament_assets)],
             *[f"./assets/fonts/{name}" for name in font_assets],
             f"./data/{scroll_manifest_file}",

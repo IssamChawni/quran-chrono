@@ -81,6 +81,8 @@ class BuildContext:
     hadiths_total: int
     verse_html: dict
     showcase_links: dict
+    khatm_dua: dict
+    introduction: dict
 
 
 def revelation_year(name: str, revelation: dict) -> int:

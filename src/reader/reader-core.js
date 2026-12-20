@@ -38,6 +38,8 @@ function initReader(main) {
   const resume = document.querySelector("[data-resume]");
   const settings = document.querySelector("[data-settings]");
   const leaves = main.querySelectorAll("[data-thomon]");
+  const fatihaSlot = main.querySelector('[data-special-slot="fatiha"]');
+  const khatmSlot = main.querySelector('[data-special-slot="khatm"]');
   const modeLink = document.querySelector("[data-mode-link]");
   const orderSwitchLink = document.querySelector("[data-order-link]");
   const mushafPrevBtn = main.querySelector("[data-mushaf-prev]");
@@ -160,8 +162,10 @@ function initReader(main) {
     ? rel => {
         if (mushafView !== "pages") return false;
         const delta = rel === "next" ? 1 : -1;
+        const minPage = fatihaSlot ? 0 : 1;
+        const maxPage = khatmSlot ? total + 1 : total;
         const next = mushafActivePage + delta;
-        if (next < 1 || next > total) return false;
+        if (next < minPage || next > maxPage) return false;
         showMushafPage(next, "", true);
         return true;
       }
@@ -181,6 +185,12 @@ function initReader(main) {
     isMushaf,
     total,
     leaves,
+    fatihaSlot,
+    khatmSlot,
+    statusSura,
+    statusPageBdi,
+    statusHizb,
+    statusProgress,
     orderSwitchLink,
     mushafPrevBtn,
     mushafNextBtn,
@@ -240,11 +250,15 @@ function initReader(main) {
     selection.updateActionBar();
   });
 
+  const savedMushaf = isMushaf ? savedPosition(total, "mushaf") : null;
+  const startMushafOnFatiha = isMushaf && !window.location.hash && !savedMushaf && Boolean(fatihaSlot);
   const targetId = window.location.hash.slice(1);
   const target = !isVirtualized ? document.getElementById(isWarsh() ? targetId : hafsAnchor(targetId)) : null;
   const targetLeaf = target?.closest("[data-thomon]");
   const targetVerse = target?.classList.contains("aya") ? target.id : "";
-  setPosition(targetLeaf || leaves[0], targetVerse, true);
+  if (!startMushafOnFatiha) {
+    setPosition(targetLeaf || leaves[0], targetVerse, true);
+  }
   refreshResume();
 
   const navigation = performance.getEntriesByType("navigation")[0];
@@ -281,6 +295,9 @@ function initReader(main) {
     const line = Math.min(window.innerHeight / 3, Math.max(32, statusBottom + 16));
     const atEnd = window.scrollY > 0 &&
       window.scrollY + window.innerHeight >= document.scrollingElement.scrollHeight - 2;
+    if (isMushaf && mushafView === "pages" && (mushafActivePage === 0 || mushafActivePage === total + 1)) {
+      return;
+    }
     const leaf = (isMushaf && mushafView === "pages")
       ? (leaves[mushafActivePage - 1] || leaves[0])
       : (atEnd ? leaves[leaves.length - 1] : leafAtReadingLine(leaves, line));
@@ -345,11 +362,15 @@ function initReader(main) {
     if (window.location.hash) {
       jumpVirtualizedToHash(window.location.hash);
     } else {
-      const savedMushaf = savedPosition(total, "mushaf");
-      const startPage = savedMushaf?.page || 1;
+      const startPage = savedMushaf?.page ?? (fatihaSlot ? 0 : 1);
       const startAnchor = savedMushaf?.verse || "";
       if (mushafView === "pages") {
         showMushafPage(startPage, startAnchor, false);
+      } else if (startPage === 0) {
+        Promise.all([vScroll.hydratePage(1), vScroll.hydratePage(2)]).then(() => {
+          mobileChrome.update();
+          scheduleFrame();
+        });
       } else {
         jumpVirtualizedToHash(startAnchor ? `#${startAnchor}` : `#p-${startPage}`);
       }

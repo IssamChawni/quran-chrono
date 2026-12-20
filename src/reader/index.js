@@ -4,6 +4,7 @@ import { initLanguageSwitcher } from "./i18n.js";
 import { initOfflineDownload, initPwaInstall, initServiceWorker } from "./pwa.js";
 import { initReader } from "./reader-core.js";
 import { initSommaire } from "./sommaire.js";
+import { initSpecialPage } from "./special-pages.js";
 import { getSetting, saveSetting } from "./state.js";
 
 if (new URLSearchParams(location.search).get("riwaya") === "warsh") {
@@ -16,7 +17,9 @@ initLanguageSwitcher();
 applyThemeToDocument(getSetting(THEME_KEY) || "auto", getSetting(DARK_PALETTE_KEY) || "nuit-bleue");
 const swReady = initServiceWorker();
 const main = document.querySelector("[data-reader]");
+const specialMain = document.querySelector("[data-page-kind='cover'], [data-special-page]");
 if (main) initReader(main);
+else if (specialMain) initSpecialPage(specialMain);
 else initSommaire();
 initOfflineDownload(swReady);
 initPwaInstall();

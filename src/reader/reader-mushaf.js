@@ -1,5 +1,6 @@
 import { MUSHAF_VIEW_KEY } from "./config.js";
 import { setPressed } from "./dom.js";
+import { trStr } from "./i18n.js";
 import { saveSetting } from "./state.js";
 
 export function createMushafHelpers({
@@ -7,6 +8,12 @@ export function createMushafHelpers({
   isMushaf,
   total,
   leaves,
+  fatihaSlot,
+  khatmSlot,
+  statusSura,
+  statusPageBdi,
+  statusHizb,
+  statusProgress,
   orderSwitchLink,
   mushafPrevBtn,
   mushafNextBtn,
@@ -37,21 +44,59 @@ export function createMushafHelpers({
   function updateMushafButtons() {
     if (!isMushaf) return;
     const { mushafActivePage } = getState();
+    const minPage = fatihaSlot ? 0 : 1;
+    const maxPage = khatmSlot ? total + 1 : total;
     if (mushafPrevBtn) {
-      mushafPrevBtn.disabled = mushafActivePage <= 1;
-      mushafPrevBtn.setAttribute("aria-disabled", String(mushafActivePage <= 1));
+      mushafPrevBtn.disabled = mushafActivePage <= minPage;
+      mushafPrevBtn.setAttribute("aria-disabled", String(mushafActivePage <= minPage));
     }
     if (mushafNextBtn) {
-      mushafNextBtn.disabled = mushafActivePage >= total;
-      mushafNextBtn.setAttribute("aria-disabled", String(mushafActivePage >= total));
+      mushafNextBtn.disabled = mushafActivePage >= maxPage;
+      mushafNextBtn.setAttribute("aria-disabled", String(mushafActivePage >= maxPage));
+    }
+  }
+
+  function updateSpecialStatus(pageNum) {
+    const isFatiha = pageNum === 0;
+    if (statusSura) {
+      statusSura.textContent = isFatiha
+        ? trStr("سورة الفاتحة", "Sourate Al-Fâtiha", "Surah Al-Fatihah")
+        : trStr("دعاء ختم القرآن", "Invocation de clôture", "Closing supplication");
+    }
+    if (statusPageBdi) {
+      statusPageBdi.textContent = isFatiha
+        ? trStr("الفاتحة", "Al-Fâtiha", "Al-Fatihah")
+        : trStr("الختم", "Khatm", "Khatm");
+    }
+    if (statusHizb) statusHizb.textContent = "";
+    if (statusProgress) {
+      statusProgress.value = isFatiha ? 0 : total;
+      statusProgress.max = total;
     }
   }
 
   async function showMushafPage(pageNum, anchor = "", updateHistory = false) {
     const vScroll = getVScroll();
     if (!isMushaf || !vScroll) return;
-    const clamped = Math.max(1, Math.min(total, Math.round(pageNum)));
+    const minPage = fatihaSlot ? 0 : 1;
+    const maxPage = khatmSlot ? total + 1 : total;
+    const clamped = Math.max(minPage, Math.min(maxPage, Math.round(pageNum)));
     setState({ mushafActivePage: clamped });
+    if (clamped === 0 || clamped === total + 1) {
+      for (const slot of leaves) slot.removeAttribute("data-active-page");
+      fatihaSlot?.toggleAttribute("data-active-page", clamped === 0);
+      khatmSlot?.toggleAttribute("data-active-page", clamped === total + 1);
+      updateMushafButtons();
+      updateSpecialStatus(clamped);
+      window.scrollTo({ top: 0, behavior: "instant" });
+      if (updateHistory) {
+        const nextHash = clamped === 0 ? "#fatiha-opening" : "#khatm-dua";
+        try { history.replaceState(null, "", nextHash); } catch { /* Local file */ }
+      }
+      return;
+    }
+    fatihaSlot?.removeAttribute("data-active-page");
+    khatmSlot?.removeAttribute("data-active-page");
     for (const slot of leaves) {
       const isTarget = Number(slot.dataset.thomon) === clamped;
       if (isTarget) slot.setAttribute("data-active-page", "");
@@ -88,20 +133,27 @@ export function createMushafHelpers({
     main.dataset.mushafMode = mushafView;
     saveSetting(MUSHAF_VIEW_KEY, mushafView);
     for (const btn of mushafViewButtons) {
-      setPressed([btn], btn.dataset.mushafView === mushafView);
+      setPressed([btn], () => btn.dataset.mushafView === mushafView);
     }
     if (mushafView === "pages") {
       getAutoScroll()?.stop();
       const { activeLeaf, mushafActivePage } = getState();
-      const currentPage = Number(activeLeaf?.dataset.thomon || mushafActivePage || 1);
+      const currentPage = mushafActivePage === 0 || mushafActivePage === total + 1
+        ? mushafActivePage
+        : Number(activeLeaf?.dataset.thomon || mushafActivePage || 1);
       showMushafPage(currentPage);
     } else {
+      fatihaSlot?.removeAttribute("data-active-page");
+      khatmSlot?.removeAttribute("data-active-page");
       for (const slot of leaves) {
         slot.removeAttribute("data-active-page");
       }
       const { mushafActivePage } = getState();
-      if (scrollToActive && leaves[mushafActivePage - 1]) {
-        leaves[mushafActivePage - 1].scrollIntoView({ block: "start", behavior: "instant" });
+      if (scrollToActive) {
+        const target = mushafActivePage === 0
+          ? fatihaSlot
+          : (mushafActivePage === total + 1 ? khatmSlot : leaves[mushafActivePage - 1]);
+        target?.scrollIntoView({ block: "start", behavior: "instant" });
       }
       refreshPosition();
     }
@@ -111,6 +163,25 @@ export function createMushafHelpers({
   async function jumpVirtualizedToHash(hash) {
     const vScroll = getVScroll();
     if (!vScroll) return;
+    const clean = String(hash || "").replace(/^#/, "");
+    if (clean === "fatiha" || clean === "fatiha-opening" || clean === "fatiha-opening-slot") {
+      const { mushafView } = getState();
+      if (isMushaf && mushafView === "pages") {
+        await showMushafPage(0, "", false);
+      } else {
+        (fatihaSlot || document.getElementById("fatiha-opening"))?.scrollIntoView({ block: "start" });
+      }
+      return;
+    }
+    if (clean === "khatm" || clean === "khatm-dua" || clean === "khatm-dua-slot") {
+      const { mushafView } = getState();
+      if (isMushaf && mushafView === "pages") {
+        await showMushafPage(total + 1, "", false);
+      } else {
+        (khatmSlot || document.getElementById("khatm-dua"))?.scrollIntoView({ block: "start" });
+      }
+      return;
+    }
     try {
       const { page, anchor } = await vScroll.resolvePageForHash(hash);
       const { mushafView } = getState();
@@ -136,6 +207,20 @@ export function createMushafHelpers({
     } finally {
       setState({ aligning: false });
       scheduleFrame();
+    }
+  }
+
+  if (isMushaf) {
+    mushafPrevBtn?.addEventListener("click", () => {
+      const { mushafActivePage } = getState();
+      showMushafPage(mushafActivePage - 1, "", true);
+    });
+    mushafNextBtn?.addEventListener("click", () => {
+      const { mushafActivePage } = getState();
+      showMushafPage(mushafActivePage + 1, "", true);
+    });
+    for (const btn of mushafViewButtons) {
+      btn.addEventListener("click", () => applyMushafView(btn.dataset.mushafView));
     }
   }
 

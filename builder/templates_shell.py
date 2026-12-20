@@ -149,7 +149,7 @@ def header(
         mode_pages = '<button type="button" data-index-mode="pages" data-i18n="mode_pages" aria-pressed="true">صفحات</button>'
         mode_scroll = '<button type="button" data-index-mode="scroll" data-i18n="mode_scroll" aria-pressed="false">تمرير</button>'
     elif order == "mushaf":
-        order_rev = f'<a href="{prefix}index.html" data-order-link="revelation" data-i18n="order_rev">ترتيب النزول</a>'
+        order_rev = f'<a href="{prefix}pages/1.html" data-order-link="revelation" data-i18n="order_rev">ترتيب النزول</a>'
         order_mushaf = '<span aria-current="true" data-i18n="order_mushaf">ترتيب المصحف</span>'
         mode_pages = '<button type="button" data-mushaf-view="pages" aria-pressed="true" data-i18n="mode_pages">صفحات</button>'
         mode_scroll = '<button type="button" data-mushaf-view="scroll" aria-pressed="false" data-i18n="mode_scroll">تمرير</button>'

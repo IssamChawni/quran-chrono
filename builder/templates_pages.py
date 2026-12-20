@@ -20,6 +20,7 @@ from builder.templates_reader import (
     verse_action_bar,
 )
 from builder.templates_shell import document, header, link_to
+from builder.templates_special import fatiha_opening_leaf, introduction_panel, khatm_dua_leaf
 from quran_data import safe_https_url
 from reading_presentation import SCRIPT_LABELS
 from translations_data import ENGLISH_SURA_NAMES, FRENCH_SURA_NAMES, TRANSLATION_SPECS
@@ -34,12 +35,12 @@ def reader_page(ctx: BuildContext, number: int, prefix: str, home: bool = False)
     prev_link = (
         f'<a class="page-step" rel="prev" href="{link_to(number - 1, prefix)}" data-i18n="prev">السابق</a>'
         if number > 1
-        else '<span class="page-step" aria-disabled="true" data-i18n="prev">السابق</span>'
+        else f'<a class="page-step" rel="prev" href="{prefix}fatiha.html" data-i18n="prev">السابق</a>'
     )
     next_link = (
         f'<a class="page-step" rel="next" href="{link_to(number + 1, prefix)}" data-i18n="next">التالي</a>'
         if number < total
-        else '<span class="page-step" aria-disabled="true" data-i18n="next">التالي</span>'
+        else f'<a class="page-step" rel="next" href="{prefix}khatm.html" data-i18n="khatm_dua_nav">دعاء الختم</a>'
     )
     resume = '<a class="resume" data-resume data-i18n="resume" hidden>متابعة القراءة</a>' if home else ""
     body = f'''{header(prefix + "index.html", prefix + "sommaire.html", reading=True, print_in_header=True, page_number=number, prefix=prefix, continuous=False, include_hadiths=ctx.include_hadiths)}
@@ -55,8 +56,8 @@ def reader_page(ctx: BuildContext, number: int, prefix: str, home: bool = False)
   </nav>
 </main>
 {reader_footer(prefix)}'''
-    prefetch_href = link_to(number + 1, prefix) if number < total else ""
-    canonical = "../index.html" if (not home and number == 1) else ""
+    prefetch_href = link_to(number + 1, prefix) if number < total else f"{prefix}khatm.html"
+    canonical = ""
     description = f"صفحة {number} من {BOOK_TITLE} (سورة {first_sura_name}) — قراءة بالصفحات أو بالتمرير المتواصل."
     return document(
         ctx,
@@ -87,7 +88,9 @@ def scroll_reader(ctx: BuildContext) -> str:
   {reading_status_bar(first_sura_name, first_division, 1, total, continuous=True, year=first_year, sura_order=int(ctx.pages[1][0][0]["index"]), autoscroll=True)}
   {autoscroll_overlay()}
   <noscript><p class="noscript-note">يتطلب وضع التمرير المتواصل تفعيل JavaScript. يمكنك القراءة مباشرة عبر <a href="pages/1.html">وضع الصفحات</a> أو <a href="sommaire.html">الفهرس</a>.</p></noscript>
+  {fatiha_opening_leaf("", heading_tag="h2")}
 {slots}
+  {khatm_dua_leaf(ctx.khatm_dua, heading_tag="h2")}
   {verse_action_bar(continuous=True)}
   <nav class="pagination scroll-toolbar" id="reading-mode" aria-label="التنقّل وطريقة القراءة" data-i18n-aria="aria_pagination">
     {reading_controls(1, total, continuous=True, autoscroll=True)}
@@ -118,7 +121,9 @@ def mushaf_reader(ctx: BuildContext) -> str:
   {reading_status_bar("الفاتحة", "الحزب 1", 1, total, continuous=False, year=revelation_year("الفاتحة", ctx.revelation), autoscroll=True).replace('href="sommaire.html"', f'href="{index_href}"')}
   {autoscroll_overlay()}
   <noscript><p class="noscript-note">يتطلب وضع ترتيب المصحف تفعيل JavaScript. يمكنك القراءة مباشرة عبر <a href="pages/1.html">ترتيب النزول</a> أو <a href="sommaire.html">الفهرس</a>.</p></noscript>
+  <div class="leaf-slot leaf-special-slot" id="fatiha-opening-slot" data-special-slot="fatiha">{fatiha_opening_leaf("", heading_tag="h2")}</div>
 {slots}
+  <div class="leaf-slot leaf-special-slot" id="khatm-dua-slot" data-special-slot="khatm">{khatm_dua_leaf(ctx.khatm_dua, heading_tag="h2")}</div>
   {verse_action_bar().replace('href="sommaire.html#khatma-bilan"', 'href="sommaire.html?order=mushaf#khatma-bilan"')}
   <nav class="pagination" id="reading-mode" aria-label="التنقّل بين الصفحات" data-i18n-aria="aria_pagination">
     <button type="button" class="page-step" data-mushaf-prev disabled aria-disabled="true" data-i18n="prev">السابق</button>
@@ -208,6 +213,7 @@ def contents(ctx: BuildContext) -> str:
     <div><input type="number" inputmode="numeric" id="page-number" min="1" max="{total}" placeholder="1–{total}" required>
     <button type="submit" data-i18n="jump_go">انتقال</button></div>
   </form>
+{introduction_panel(ctx.introduction)}
   <details class="khatma-panel" id="khatma-bilan" data-bookmarks-section data-khatma-section hidden open><summary><span data-i18n="khatma_title">حصيلة الختمة</span> (<bdi data-bookmarks-count>0</bdi>)</summary>
     <div class="khatma-body">
       <div class="khatma-progress-card" data-khatma-progress hidden>
@@ -225,8 +231,13 @@ def contents(ctx: BuildContext) -> str:
             <button type="button" data-khatma-pace="16" aria-pressed="false">2</button>
             <span class="khatma-pace-unit" data-i18n="khatma_pace_unit">حزب/يوم</span>
           </div>
-          <a class="khatma-resume-btn" data-khatma-resume href="index.html" data-i18n="resume">متابعة القراءة</a>
+          <a class="khatma-resume-btn" data-khatma-resume href="pages/1.html" data-i18n="resume">متابعة القراءة</a>
         </div>
+      </div>
+      <div class="khatma-quick-links">
+        <a class="khatma-quick-link" href="index.html" data-i18n="cover_page_label">صفحة الغلاف</a>
+        <a class="khatma-quick-link" href="fatiha.html" data-i18n="fatiha_opening_short">الفاتحة</a>
+        <a class="khatma-quick-link" href="khatm.html" data-i18n="khatm_dua_nav">دعاء الختم</a>
       </div>
       <p class="khatma-empty" data-khatma-empty data-i18n="khatma_empty">لم تُضِف بعد أي آية إلى حصيلة ختمتك. اضغط على أي آية أثناء القراءة ثم اختر «+ حصيلة الختمة» لحفظ الآيات التي استوقفتك مع خاطرة قصيرة اختيارية.</p>
       <div class="khatma-summary" data-khatma-summary hidden>

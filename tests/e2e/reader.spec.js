@@ -12,15 +12,23 @@ function trackErrors(page) {
 }
 
 test.describe("Quran Chrono E2E critical journeys", () => {
-  test("1. loads index.html and navigates to pages/2.html", async ({ page }) => {
+  test("1. loads cover page, opens Kufic Fatiha, and navigates to pages/1.html and pages/2.html", async ({ page }) => {
     const errors = trackErrors(page);
 
     await page.goto("/index.html");
+    await expect(page.locator(".cover-image")).toBeVisible();
+    await page.locator(".cover-cta-primary").click();
+
+    await expect(page).toHaveURL(/\/fatiha\.html$/);
+    await expect(page.locator(".fatiha-image")).toBeVisible();
+    await page.locator('a[rel="next"]').click();
+
+    await expect(page).toHaveURL(/\/pages\/1\.html$/);
     await expect(page.locator("#page-title")).toBeVisible();
     await expect(page.locator("#s1-v1")).toBeVisible();
 
     const nextLink = page.locator('a[rel="next"]');
-    await expect(nextLink).toHaveAttribute("href", "pages/2.html");
+    await expect(nextLink).toHaveAttribute("href", "../pages/2.html");
     await nextLink.click();
 
     await expect(page).toHaveURL(/\/pages\/2\.html$/);
@@ -28,10 +36,24 @@ test.describe("Quran Chrono E2E critical journeys", () => {
     expect(errors).toEqual([]);
   });
 
+  test("1b. navigates from pages/480.html to Khatm closing invocation", async ({ page }) => {
+    const errors = trackErrors(page);
+
+    await page.goto("/pages/480.html");
+    const nextLink = page.locator('a[rel="next"]');
+    await expect(nextLink).toHaveAttribute("href", "../khatm.html");
+    await nextLink.click();
+
+    await expect(page).toHaveURL(/\/khatm\.html$/);
+    await expect(page.locator(".leaf-khatm")).toBeVisible();
+    await expect(page.locator(".khatm-title")).toContainText("دُعَاءُ خَتْمِ الْقُرْآنِ");
+    expect(errors).toEqual([]);
+  });
+
   test("2. toggles Hafs <-> Warsh, Warsh Tajwid, and Easy Reading", async ({ page }) => {
     const errors = trackErrors(page);
 
-    await page.goto("/index.html");
+    await page.goto("/pages/1.html");
     const root = page.locator("html");
 
     // Open settings panel
@@ -72,7 +94,7 @@ test.describe("Quran Chrono E2E critical journeys", () => {
   });
 
   test("English translation omits repeated Hafs labels in Warsh", async ({ page }) => {
-    await page.goto("/index.html");
+    await page.goto("/pages/1.html");
     const settings = page.locator("details[data-settings]");
     await settings.locator("summary").click();
     await page.locator('[data-riwaya-choice="warsh"]').click();
@@ -85,7 +107,7 @@ test.describe("Quran Chrono E2E critical journeys", () => {
   });
 
   test("Translation-only hides editions and references, then restores Arabic preference", async ({ page }) => {
-    await page.goto("/index.html");
+    await page.goto("/pages/1.html");
     const settings = page.locator("details[data-settings]");
     await settings.locator("summary").click();
     await page.locator('[data-riwaya-choice="warsh"]').click();
@@ -105,7 +127,7 @@ test.describe("Quran Chrono E2E critical journeys", () => {
   test("3. switches UI language AR -> FR -> EN and RTL <-> LTR", async ({ page }) => {
     const errors = trackErrors(page);
 
-    await page.goto("/index.html");
+    await page.goto("/pages/1.html");
     const root = page.locator("html");
     const langSelect = page.locator("[data-lang-select]");
 
@@ -150,7 +172,7 @@ test.describe("Quran Chrono E2E critical journeys", () => {
   test("5. adds a verse to Khatma Bilan and persists across reload", async ({ page }) => {
     const errors = trackErrors(page);
 
-    await page.goto("/index.html");
+    await page.goto("/pages/1.html");
     // Select verse 1 via its verse-number button
     await page.locator('button.verse-number[aria-controls="s1-v1"]').click();
 
@@ -173,14 +195,21 @@ test.describe("Quran Chrono E2E critical journeys", () => {
     expect(errors).toEqual([]);
   });
 
-  test("6. opens and hydrates continuous scroll.html and mushaf.html readers", async ({ page }) => {
+  test("6. opens and hydrates continuous scroll.html and mushaf.html readers with Fatiha & Khatm", async ({ page }) => {
     const errors = trackErrors(page);
 
     await page.goto("/scroll.html");
+    await expect(page.locator("#fatiha-opening .fatiha-image")).toBeVisible();
     await expect(page.locator("article.leaf .aya").first()).toBeVisible();
+    await expect(page.locator("#khatm-dua")).toBeAttached();
 
     await page.goto("/mushaf.html");
+    await expect(page.locator("#fatiha-opening .fatiha-image")).toBeVisible();
+    await page.locator("[data-mushaf-next]").click();
     await expect(page.locator("article.leaf .aya").first()).toBeVisible();
+
+    await page.goto("/mushaf.html#khatm-dua");
+    await expect(page.locator("#khatm-dua")).toBeVisible();
 
     expect(errors).toEqual([]);
   });
@@ -246,4 +275,68 @@ test.describe("Quran Chrono E2E critical journeys", () => {
 
     expect(errors).toEqual([]);
   });
- });
+
+  test("9. adapts cover page and Kufic Fatiha for desktop while preserving mobile layout", async ({ page }) => {
+    const errors = trackErrors(page);
+
+    await page.setViewportSize({ width: 1280, height: 800 });
+    await page.goto("/index.html");
+    await expect(page.locator(".cover-desktop-intro")).toBeVisible();
+    const coverFrame = await page.locator(".cover-frame").boundingBox();
+    const coverPanel = await page.locator(".cover-panel").boundingBox();
+    expect(coverFrame).not.toBeNull();
+    expect(coverPanel).not.toBeNull();
+    expect(Math.abs(coverFrame.x - coverPanel.x)).toBeGreaterThan(150);
+
+    await page.goto("/fatiha.html");
+    const fatihaBox = await page.locator(".fatiha-image").boundingBox();
+    expect(fatihaBox).not.toBeNull();
+    expect(fatihaBox.width).toBeGreaterThan(550);
+
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto("/index.html");
+    await expect(page.locator(".cover-desktop-intro")).toBeHidden();
+    await expect(page.locator(".cover-image")).toBeVisible();
+
+    await page.goto("/fatiha.html");
+    await expect(page.locator(".fatiha-image")).toBeVisible();
+
+    expect(errors).toEqual([]);
+  });
+
+  test("10. displays introduction in sommaire.html and switches AR <-> FR <-> EN", async ({ page }) => {
+    const errors = trackErrors(page);
+
+    await page.goto("/sommaire.html");
+    const intro = page.locator("details#introduction");
+    await expect(intro).toBeVisible();
+    await intro.locator("summary").click();
+    await expect(intro).toHaveAttribute("open", "");
+
+    const arIntro = intro.locator('[data-intro-lang="ar"]');
+    const frIntro = intro.locator('[data-intro-lang="fr"]');
+    const enIntro = intro.locator('[data-intro-lang="en"]');
+
+    await expect(arIntro).toBeVisible();
+    await expect(frIntro).toBeHidden();
+    await expect(enIntro).toBeHidden();
+
+    const langSelect = page.locator("[data-lang-select]");
+    await langSelect.selectOption("fr");
+    await expect(arIntro).toBeHidden();
+    await expect(frIntro).toBeVisible();
+    await expect(enIntro).toBeHidden();
+
+    await langSelect.selectOption("en");
+    await expect(arIntro).toBeHidden();
+    await expect(frIntro).toBeHidden();
+    await expect(enIntro).toBeVisible();
+
+    await langSelect.selectOption("ar");
+    await expect(arIntro).toBeVisible();
+    await expect(frIntro).toBeHidden();
+    await expect(enIntro).toBeHidden();
+
+    expect(errors).toEqual([]);
+  });
+});
