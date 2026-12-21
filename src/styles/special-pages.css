@@ -11,25 +11,7 @@
     border: 0;
   }
 
-  /* Cover page (Page de garde) — Full-page luminous beige marble */
-  body:has(> .cover-page) {
-    background-color: #f4ece0;
-    background-image:
-      radial-gradient(ellipse 85% 65% at 18% 12%, rgba(255, 253, 249, 0.85) 0%, rgba(255, 253, 249, 0) 62%),
-      radial-gradient(ellipse 70% 55% at 85% 82%, rgba(255, 252, 246, 0.72) 0%, rgba(255, 252, 246, 0) 60%),
-      linear-gradient(128deg, rgba(226, 211, 190, 0.34) 0%, rgba(255, 252, 247, 0.25) 26%, rgba(214, 196, 172, 0.28) 48%, rgba(253, 249, 242, 0.45) 66%, rgba(222, 206, 184, 0.32) 86%, rgba(255, 253, 248, 0.5) 100%),
-      linear-gradient(38deg, rgba(255, 253, 249, 0.55) 0%, rgba(218, 202, 180, 0.24) 35%, rgba(250, 244, 234, 0.4) 55%, rgba(210, 191, 166, 0.22) 78%, rgba(255, 253, 248, 0.45) 100%);
-    background-attachment: fixed;
-  }
-  body:has(> .cover-page) .site-header {
-    background: rgba(248, 242, 233, 0.82);
-    backdrop-filter: blur(8px);
-    border-block-end-color: rgba(166, 130, 54, 0.22);
-  }
-  body:has(> .cover-page) .site-footer {
-    background: transparent;
-    border-block-start-color: rgba(166, 130, 54, 0.22);
-  }
+  /* Cover page (Page de garde) — Mobile-first (preserved as-is on mobile) */
   .cover-page {
     display: flex;
     flex-direction: column;
@@ -53,68 +35,24 @@
   }
   .cover-frame {
     margin: 0;
-    padding: 0;
-    border: 0;
+    padding: 0.45rem;
+    border: 1px solid var(--rule);
     border-radius: 14px;
-    background: transparent;
-    box-shadow: none;
+    background: var(--paper);
+    box-shadow: 0 14px 36px rgba(24, 42, 34, 0.12), 0 2px 8px rgba(24, 42, 34, 0.06);
   }
   .cover-image-link {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0.4rem;
-    padding: 0.35rem 0.5rem 0.55rem;
+    display: block;
     border-radius: 10px;
-    background: transparent;
-    text-decoration: none;
     overflow: hidden;
-  }
-  .cover-card-ar {
-    color: #1f3c24;
-    font-family: "Scheherazade New", var(--arabic-font);
-    font-size: clamp(2.1rem, 7.5vw, 2.85rem);
-    font-weight: 700;
-    line-height: 1.2;
   }
   .cover-image {
     display: block;
     inline-size: auto;
-    max-inline-size: min(82vw, 20rem);
-    max-block-size: min(46vh, 24rem);
+    max-inline-size: min(86vw, 24rem);
+    max-block-size: min(68vh, 38rem);
     block-size: auto;
-    border-radius: 12px;
-    mix-blend-mode: multiply;
-    -webkit-mask-image: radial-gradient(ellipse 92% 94% at 50% 50%, #000 78%, transparent 100%);
-    mask-image: radial-gradient(ellipse 92% 94% at 50% 50%, #000 78%, transparent 100%);
-  }
-  .cover-card-latin {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0.18rem;
-    margin-block-start: 0.15rem;
-  }
-  .cover-card-quran {
-    color: #1f3c24;
-    font: 600 clamp(1.55rem, 5.5vw, 2.1rem)/1.05 Georgia, "Times New Roman", serif;
-    letter-spacing: 0.1em;
-  }
-  .cover-card-chrono {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.6rem;
-    color: #a46834;
-    font: 500 0.82rem/1.2 Georgia, "Times New Roman", serif;
-    letter-spacing: 0.34em;
-    padding-inline-start: 0.34em;
-  }
-  .cover-card-chrono::before,
-  .cover-card-chrono::after {
-    content: "";
-    inline-size: 2rem;
-    block-size: 1px;
-    background: #c58a4c;
+    border-radius: 10px;
   }
   .cover-actions {
     display: flex;
@@ -353,16 +291,15 @@
       gap: clamp(2rem, 4.5vw, 4rem);
     }
     .cover-frame {
-      padding: 0;
+      padding: 0.55rem;
       border-radius: 16px;
-      box-shadow: none;
-    }
-    .cover-image-link {
-      padding: 0.5rem 0.75rem 0.75rem;
+      box-shadow:
+        0 20px 48px rgba(24, 42, 34, 0.14),
+        0 4px 12px rgba(24, 42, 34, 0.08);
     }
     .cover-image {
-      max-inline-size: min(34vw, 21rem);
-      max-block-size: min(48vh, 25rem);
+      max-inline-size: min(34vw, 20rem);
+      max-block-size: min(72vh, 36rem);
     }
     .cover-panel {
       align-items: stretch;
@@ -403,10 +340,9 @@
     }
     .cover-highlights li {
       padding: 0.24rem 0.72rem;
-      border: 1px solid rgba(166, 130, 54, 0.28);
+      border: 1px solid var(--rule);
       border-radius: 999px;
-      background: rgba(255, 253, 248, 0.68);
-      backdrop-filter: blur(6px);
+      background: var(--paper);
       color: var(--ink);
       font: 500 0.84rem/1.35 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
     }
@@ -428,10 +364,9 @@
       justify-content: center;
       min-block-size: 2.55rem;
       padding: 0.45rem 0.85rem;
-      border: 1px solid rgba(166, 130, 54, 0.28);
+      border: 1px solid var(--rule);
       border-radius: 10px;
-      background: rgba(255, 253, 248, 0.72);
-      backdrop-filter: blur(6px);
+      background: var(--paper);
       color: var(--ink);
       text-align: center;
       transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
@@ -465,34 +400,14 @@
     direction: rtl;
     text-align: center;
   }
-  :root[data-theme="dark"] body:has(> .cover-page) {
-    background-color: var(--desk);
-    background-image:
-      radial-gradient(ellipse 80% 60% at 20% 15%, rgba(255, 255, 255, 0.04) 0%, transparent 60%),
-      linear-gradient(135deg, rgba(255, 255, 255, 0.02) 0%, transparent 50%, rgba(0, 0, 0, 0.16) 100%);
-  }
-  :root[data-theme="dark"] body:has(> .cover-page) .site-header {
-    background: var(--paper);
-    border-block-end-color: var(--rule);
-  }
   :root[data-theme="dark"] .cover-frame {
-    padding: 0.45rem;
     background: var(--sura-card);
-    border: 1px solid var(--rule);
+    border-color: var(--rule);
     box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
   }
-  :root[data-theme="dark"] .cover-image-link {
-    padding: 0.85rem 1rem 1rem;
-    background: #ebe4d9;
-  }
-  :root[data-theme="dark"] .cover-image {
-    mix-blend-mode: normal;
-    -webkit-mask-image: none;
-    mask-image: none;
-    filter: brightness(0.92) contrast(1.02);
-  }
+  :root[data-theme="dark"] .cover-image,
   :root[data-theme="dark"] .fatiha-image {
-    filter: brightness(0.92) contrast(1.02);
+    filter: brightness(0.9) contrast(1.02);
   }
   :root[data-theme="dark"] .cover-cta-primary {
     background: var(--btn-bg);
