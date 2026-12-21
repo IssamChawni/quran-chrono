@@ -42,17 +42,58 @@
     box-shadow: 0 14px 36px rgba(24, 42, 34, 0.12), 0 2px 8px rgba(24, 42, 34, 0.06);
   }
   .cover-image-link {
-    display: block;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.85rem 0.9rem 1rem;
     border-radius: 10px;
+    background: #f5efe6;
+    text-decoration: none;
     overflow: hidden;
+  }
+  .cover-card-ar {
+    color: #1f3c24;
+    font-family: "Scheherazade New", var(--arabic-font);
+    font-size: clamp(2rem, 7vw, 2.75rem);
+    font-weight: 700;
+    line-height: 1.2;
   }
   .cover-image {
     display: block;
     inline-size: auto;
-    max-inline-size: min(86vw, 24rem);
-    max-block-size: min(68vh, 38rem);
+    max-inline-size: min(76vw, 19rem);
+    max-block-size: min(44vh, 23rem);
     block-size: auto;
-    border-radius: 10px;
+    border-radius: 8px;
+  }
+  .cover-card-latin {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.18rem;
+    margin-block-start: 0.15rem;
+  }
+  .cover-card-quran {
+    color: #1f3c24;
+    font: 600 clamp(1.55rem, 5.5vw, 2.1rem)/1.05 Georgia, "Times New Roman", serif;
+    letter-spacing: 0.1em;
+  }
+  .cover-card-chrono {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    color: #a46834;
+    font: 500 0.82rem/1.2 Georgia, "Times New Roman", serif;
+    letter-spacing: 0.34em;
+    padding-inline-start: 0.34em;
+  }
+  .cover-card-chrono::before,
+  .cover-card-chrono::after {
+    content: "";
+    inline-size: 2rem;
+    block-size: 1px;
+    background: #c58a4c;
   }
   .cover-actions {
     display: flex;
@@ -297,9 +338,12 @@
         0 20px 48px rgba(24, 42, 34, 0.14),
         0 4px 12px rgba(24, 42, 34, 0.08);
     }
+    .cover-image-link {
+      padding: 1rem 1.25rem 1.15rem;
+    }
     .cover-image {
-      max-inline-size: min(34vw, 20rem);
-      max-block-size: min(72vh, 36rem);
+      max-inline-size: min(32vw, 19rem);
+      max-block-size: min(46vh, 23rem);
     }
     .cover-panel {
       align-items: stretch;
@@ -405,9 +449,12 @@
     border-color: var(--rule);
     box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
   }
+  :root[data-theme="dark"] .cover-image-link {
+    background: #ebe4d9;
+  }
   :root[data-theme="dark"] .cover-image,
   :root[data-theme="dark"] .fatiha-image {
-    filter: brightness(0.9) contrast(1.02);
+    filter: brightness(0.92) contrast(1.02);
   }
   :root[data-theme="dark"] .cover-cta-primary {
     background: var(--btn-bg);

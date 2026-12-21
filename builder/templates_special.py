@@ -53,7 +53,12 @@ def cover_page(ctx: BuildContext) -> str:
   <div class="cover-stage">
     <figure class="cover-frame">
       <a class="cover-image-link" href="fatiha.html" aria-label="ابدأ القراءة" data-i18n-aria="start_reading">
+        <span class="cover-card-ar" lang="ar" dir="rtl">{BOOK_TITLE}</span>
         <img class="cover-image" src="assets/cover-page.jpg" alt="القرآن المرتّب — Quran Chrono" decoding="async">
+        <span class="cover-card-latin" dir="ltr" lang="en">
+          <span class="cover-card-quran">QURAN</span>
+          <span class="cover-card-chrono">CHRONO</span>
+        </span>
       </a>
     </figure>
     <div class="cover-panel">
