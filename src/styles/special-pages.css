@@ -440,4 +440,20 @@
   :root[data-theme="dark"] .intro-quote {
     background: var(--surface-subtle);
   }
+  @media (max-width: 700px) {
+    .special-reading > .pagination.special-pagination {
+      position: sticky;
+      inset-block-end: 0;
+      transform: none;
+      opacity: 1;
+      pointer-events: auto;
+      padding-block: 0.45rem calc(0.45rem + env(safe-area-inset-bottom, 0px));
+      padding-inline: max(0.65rem, env(safe-area-inset-left, 0px)) max(0.65rem, env(safe-area-inset-right, 0px));
+    }
+    .special-reading > .pagination.special-pagination .page-step {
+      min-height: 42px;
+      padding-inline: 0.85rem;
+      font-size: 0.92rem;
+    }
+  }
 }
