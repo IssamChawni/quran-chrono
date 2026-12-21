@@ -37,6 +37,7 @@ function initKhatmaPanel(mode, getOrder = () => "revelation") {
   const progressCard = document.querySelector("[data-khatma-progress]");
   const progressBar = document.querySelector("[data-khatma-progress-bar]");
   const progressPct = document.querySelector("[data-khatma-progress-pct] bdi");
+  const progressHeadline = document.querySelector("[data-khatma-progress-headline]");
   const progressMeta = document.querySelector("[data-khatma-progress-meta]");
   const paceButtons = document.querySelectorAll("[data-khatma-pace]");
   const resumeBtn = document.querySelector("[data-khatma-resume]");
@@ -65,6 +66,7 @@ function initKhatmaPanel(mode, getOrder = () => "revelation") {
     progressCard,
     progressBar,
     progressPct,
+    progressHeadline,
     progressMeta,
     paceButtons,
     resumeBtn,
@@ -113,14 +115,15 @@ function initKhatmaPanel(mode, getOrder = () => "revelation") {
               [String(items.length), "آية مختارة"],
               [String(suraCount), "سورة"],
             ];
-      if (makki) statDefs.push([String(makki), trStr("مكية", "mecquois", "Meccan")]);
-      if (madani) statDefs.push([String(madani), trStr("مدنية", "médinois", "Medinan")]);
+      if (makki) statDefs.push([String(makki), trStr("مكية", "mecquois", "Meccan"), "makki"]);
+      if (madani) statDefs.push([String(madani), trStr("مدنية", "médinois", "Medinan"), "madani"]);
       if (khatma.startedAt) statDefs.push([khatma.startedAt, trStr("بدء الختمة", "début", "started")]);
 
       const statsFrag = document.createDocumentFragment();
-      for (const [val, label] of statDefs) {
+      for (const [val, label, period] of statDefs) {
         const pill = document.createElement("span");
         pill.className = "khatma-stat";
+        if (period) pill.dataset.period = period;
         const bdi = document.createElement("bdi");
         bdi.textContent = val;
         pill.append(bdi, " ", label);
@@ -172,17 +175,30 @@ function initKhatmaPanel(mode, getOrder = () => "revelation") {
       if (item.riwaya === "warsh") refText.textContent += trStr(" · ورش", " · Warsh", " · Warsh");
       const meta = document.createElement("span");
       meta.className = "khatma-card-meta";
-      let periodStr = "";
-      if (item.year > MAKKI_END_YEAR) {
-        periodStr = trStr(
-          `مدنية (${item.year - MAKKI_END_YEAR} هـ)`,
-          `Médinoise (${item.year - MAKKI_END_YEAR} H)`,
-          `Medinan (${item.year - MAKKI_END_YEAR} AH)`
+      if (item.order >= 1 && item.order <= 114) {
+        const rankSpan = document.createElement("span");
+        rankSpan.className = "sura-rev-rank";
+        rankSpan.textContent = trStr(
+          `النزول ${item.order} / 114`,
+          `Révélation n°${item.order} / 114`,
+          `Revelation #${item.order} / 114`
         );
-      } else if (item.year > 0) {
-        periodStr = trStr(`مكية · السنة ~${item.year}`, `Mecquoise · ~An ${item.year}`, `Meccan · ~Year ${item.year}`);
+        meta.append(rankSpan);
       }
-      meta.textContent = `${periodStr ? `${periodStr} · ` : ""}${trStr(`صفحة ${item.page}`, `Page ${item.page}`, `Page ${item.page}`)}`;
+      if (item.year > 0) {
+        const isMadani = item.year > MAKKI_END_YEAR;
+        const periodKey = isMadani ? "madani" : "makki";
+        const periodBadge = document.createElement("span");
+        periodBadge.className = `period-badge period-badge-${periodKey}`;
+        periodBadge.dataset.period = periodKey;
+        periodBadge.textContent = isMadani
+          ? trStr(`مدنية (${item.year - MAKKI_END_YEAR} هـ)`, `Médinoise (${item.year - MAKKI_END_YEAR} H)`, `Medinan (${item.year - MAKKI_END_YEAR} AH)`)
+          : trStr(`مكية · السنة ~${item.year}`, `Mecquoise · ~An ${item.year}`, `Meccan · ~Year ${item.year}`);
+        meta.append(periodBadge);
+      }
+      const pageSpan = document.createElement("span");
+      pageSpan.textContent = trStr(`صفحة ${item.page}`, `Page ${item.page}`, `Page ${item.page}`);
+      meta.append(pageSpan);
       link.append(refText, meta);
       head.append(link);
 

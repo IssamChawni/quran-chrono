@@ -189,6 +189,15 @@ function encodeVisitedPages(pages, maxPages = TOTAL_THOMONS) {
   return hex;
 }
 
+function currentSessionTime() {
+  try {
+    const now = new Date();
+    return `${String(now.getHours()).padStart(2, "0")}:${String(now.getMinutes()).padStart(2, "0")}`;
+  } catch {
+    return "08:00";
+  }
+}
+
 function loadKhatmaProgress(order = "revelation") {
   const isMushaf = order === "mushaf";
   const maxPages = isMushaf ? TOTAL_MUSHAF_PAGES : TOTAL_THOMONS;
@@ -205,7 +214,9 @@ function loadKhatmaProgress(order = "revelation") {
       const pace = VALID_KHATMA_PACES.has(Number(parsed?.pace)) ? Number(parsed.pace) : 8;
       const startedAt = typeof parsed?.startedAt === "string" && /^\d{4}-\d{2}-\d{2}$/.test(parsed.startedAt)
         ? parsed.startedAt : todayIsoDate();
-      return { startedAt, currentPage, furthestPage, pace, visited };
+      const sessionTime = typeof parsed?.sessionTime === "string" && /^\d{2}:\d{2}$/.test(parsed.sessionTime)
+        ? parsed.sessionTime : "08:00";
+      return { startedAt, currentPage, furthestPage, pace, visited, sessionTime };
     }
   } catch {
     // Fallback below.
@@ -220,6 +231,7 @@ function loadKhatmaProgress(order = "revelation") {
     furthestPage: page,
     pace: 8,
     visited,
+    sessionTime: "08:00",
   };
 }
 
@@ -234,6 +246,8 @@ function saveKhatmaProgress(prog, order = "revelation") {
     furthestPage: Number.isInteger(prog?.furthestPage) ? prog.furthestPage : 0,
     pace: VALID_KHATMA_PACES.has(Number(prog?.pace)) ? Number(prog.pace) : 8,
     visited: encodeVisitedPages(prog?.visited instanceof Set ? prog.visited : new Set(), maxPages),
+    sessionTime: typeof prog?.sessionTime === "string" && /^\d{2}:\d{2}$/.test(prog.sessionTime)
+      ? prog.sessionTime : "08:00",
   };
   saveSetting(key, JSON.stringify(payload));
 }
@@ -246,6 +260,7 @@ function recordPageRead(page, order = "revelation") {
   prog.currentPage = page;
   if (page > prog.furthestPage) prog.furthestPage = page;
   prog.visited.add(page);
+  prog.sessionTime = currentSessionTime();
   saveKhatmaProgress(prog, order);
 }
 
@@ -257,6 +272,7 @@ function resetKhatmaProgress(order = "revelation") {
     furthestPage: 0,
     pace: prog.pace,
     visited: new Set(),
+    sessionTime: prog.sessionTime || "08:00",
   }, order);
 }
 

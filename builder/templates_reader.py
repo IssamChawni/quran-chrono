@@ -72,6 +72,7 @@ def revelation_label(name: str, revelation: dict) -> str:
 def revelation_progress(year: int, prefix: str = "") -> str:
     total = LAST_REVELATION_YEAR
     period = revelation_period_text(year)
+    period_key = "madani" if year > MAKKI_END_YEAR else "makki"
     valuetext = (
         f"مدنية · نحو السنة {year} من {total} ({year - MAKKI_END_YEAR} هـ)"
         if year > MAKKI_END_YEAR
@@ -80,7 +81,7 @@ def revelation_progress(year: int, prefix: str = "") -> str:
     return f'''<div class="revelation-progress" data-revelation-progress data-year="{year}" role="progressbar" aria-label="تقدير زمن نزول السورة"
     aria-valuemin="0" aria-valuemax="{total}" aria-valuenow="{year}" aria-valuetext="{valuetext}">
     <div class="revelation-progress-caption">
-      <span><span data-rev-prefix>تقدير نزول السورة</span> (<span data-revelation-period>{period}</span>) <a class="revelation-info" data-rev-info href="{prefix}sommaire.html#revelation-years" aria-label="توضيح تقدير سنوات النزول">؟</a></span>
+      <span><span data-rev-prefix>تقدير نزول السورة</span> <span class="period-badge period-badge-{period_key}" data-period="{period_key}" data-revelation-period>{period}</span> <a class="revelation-info" data-rev-info href="{prefix}sommaire.html#revelation-years" aria-label="توضيح تقدير سنوات النزول">؟</a></span>
       <bdi dir="ltr">~{year} / {total}</bdi>
     </div>
     <div class="revelation-progress-track"></div>
@@ -99,6 +100,7 @@ def sura_cartouche_heading(
     id_attr = f' id="{title_id}"' if title_id else ""
     title_cls = "leaf-title" if tag == "h1" else "sura-title"
     is_madani = year > MAKKI_END_YEAR
+    period_key = "madani" if is_madani else "makki"
     period_word = "مدنية" if is_madani else "مكية"
     period_val = f"{year - MAKKI_END_YEAR} هـ" if is_madani else f"~{year}"
     return (
@@ -109,7 +111,7 @@ def sura_cartouche_heading(
         f'<bdi class="sura-medallion-val">{verse_count}</bdi>'
         f"</span>"
         f'<{tag} class="{title_cls}"{id_attr}>سورة {escape(name)}</{tag}>'
-        f'<span class="sura-medallion">'
+        f'<span class="sura-medallion" data-period="{period_key}">'
         f'<span class="sura-medallion-label">{period_word}</span>'
         f'<bdi class="sura-medallion-val" dir="ltr">{period_val}</bdi>'
         f"</span>"
@@ -224,8 +226,9 @@ def reading_status_bar(
     index = prefix + ("sommaire.html?mode=scroll" if continuous else "sommaire.html")
     year_attr = f' data-year="{year}"' if 1 <= year <= LAST_REVELATION_YEAR else ""
     if 1 <= sura_order <= 114:
+        period_key = "madani" if year > MAKKI_END_YEAR else "makki"
         date_html = (
-            f'<span class="status-sura-date">{abbrev_revelation_date(year)}</span>'
+            f'<span class="status-sura-date" data-period="{period_key}">{abbrev_revelation_date(year)}</span>'
             if 1 <= year <= LAST_REVELATION_YEAR
             else ""
         )

@@ -106,11 +106,31 @@ function syncIndexCounts() {
     const count = isWarsh() ? warshCounts[Number(rank) - 1] : verses;
     const year = Number(li.dataset.year);
     const h = year - MAKKI_END_YEAR;
-    const period = h > 0
-      ? trStr(`مدنية · السنة ~${year} (${h} هـ)`, `Médinoise · ~An ${year} (${h} H)`, `Medinan · ~Year ${year} (${h} AH)`)
-      : trStr(`مكية · السنة ~${year}`, `Mecquoise · ~An ${year}`, `Meccan · ~Year ${year}`);
-    meta.textContent = trStr(`المصحف ${canon} · ${count} آية · ${period}`,
-      `Mushaf ${canon} · ${count} versets · ${period}`, `Mushaf ${canon} · ${count} verses · ${period}`);
+    const isMadani = h > 0;
+    const periodKey = isMadani ? "madani" : "makki";
+    const revSpan = dom("span", {
+      cls: "sura-rev-rank",
+      text: trStr(`النزول ${rank} / 114`, `Révélation n°${rank} / 114`, `Revelation #${rank} / 114`),
+    });
+    const sep1 = dom("span", { "aria-hidden": "true", text: "·" });
+    const mushafSpan = dom("span", {
+      text: trStr(`المصحف ${canon}`, `Mushaf n°${canon}`, `Mushaf #${canon}`),
+    });
+    const sep2 = dom("span", { "aria-hidden": "true", text: "·" });
+    const countSpan = dom("span", {
+      text: trStr(`${count} آية`, `${count} versets`, `${count} verses`),
+    });
+    const badge = dom("span", {
+      cls: `period-badge period-badge-${periodKey}`,
+      data: { period: periodKey },
+      text: isMadani ? trStr("مدنية", "Médinoise", "Medinan") : trStr("مكية", "Mecquoise", "Meccan"),
+    });
+    const yearSpan = dom("span", {
+      text: isMadani
+        ? trStr(`السنة ~${year} (${h} هـ)`, `~An ${year} (${h} H)`, `~Year ${year} (${h} AH)`)
+        : trStr(`السنة ~${year}`, `~An ${year}`, `~Year ${year}`),
+    });
+    meta.replaceChildren(revSpan, sep1, mushafSpan, sep2, countSpan, badge, yearSpan);
   }
 }
 

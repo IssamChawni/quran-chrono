@@ -59,7 +59,10 @@ function buildLeafElement(leafData, easyMode, bookmarkedIds) {
   const prefixSpan = document.createElement("span");
   prefixSpan.setAttribute("data-rev-prefix", "");
   prefixSpan.textContent = trStr("تقدير نزول السورة", "Révélation estimée", "Estimated revelation");
+  const periodKey = leafData.y > MAKKI_END_YEAR ? "madani" : "makki";
   const periodSpan = document.createElement("span");
+  periodSpan.className = `period-badge period-badge-${periodKey}`;
+  periodSpan.dataset.period = periodKey;
   periodSpan.setAttribute("data-revelation-period", "");
   periodSpan.textContent = leafPeriod;
   const infoLink = document.createElement("a");
@@ -71,7 +74,7 @@ function buildLeafElement(leafData, easyMode, bookmarkedIds) {
     trStr("توضيح تقدير سنوات النزول", "Explication de la chronologie de révélation", "Explanation of revelation chronology")
   );
   infoLink.textContent = isLtrUi() ? "?" : "؟";
-  capLabel.append(prefixSpan, " (", periodSpan, ") ", infoLink);
+  capLabel.append(prefixSpan, " ", periodSpan, " ", infoLink);
   const capVal = document.createElement("bdi");
   capVal.dir = "ltr";
   capVal.textContent = `~${leafData.y} / 23`;
@@ -187,9 +190,10 @@ function buildSuraCartoucheHeader(tagName, suraName, year, verseCount, titleId, 
   const bar = document.createElement("div");
   bar.className = "sura-cartouche-bar";
 
-  const makeMedallion = (labelText, valueText, isLtr = false) => {
+  const makeMedallion = (labelText, valueText, isLtr = false, period = "") => {
     const wrap = document.createElement("span");
     wrap.className = "sura-medallion";
+    if (period) wrap.dataset.period = period;
     const lbl = document.createElement("span");
     lbl.className = "sura-medallion-label";
     lbl.textContent = labelText;
@@ -210,7 +214,12 @@ function buildSuraCartoucheHeader(tagName, suraName, year, verseCount, titleId, 
   bar.append(
     makeMedallion("آياتها", String(verseCount || "")),
     heading,
-    makeMedallion(isMadani ? "مدنية" : "مكية", isMadani ? `${Number(year) - MAKKI_END_YEAR} هـ` : `~${year}`, true)
+    makeMedallion(
+      isMadani ? "مدنية" : "مكية",
+      isMadani ? `${Number(year) - MAKKI_END_YEAR} هـ` : `~${year}`,
+      true,
+      isMadani ? "madani" : "makki"
+    )
   );
   const ctxDet = document.createElement("details");
   ctxDet.className = "sura-context";

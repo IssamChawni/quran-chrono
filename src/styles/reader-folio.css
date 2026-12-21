@@ -11,8 +11,8 @@
     border-inline: 2px solid var(--green);
     border-block-start: 2px solid var(--green);
     border-block-end: 0;
-    border-start-start-radius: 10px;
-    border-start-end-radius: 10px;
+    border-start-start-radius: var(--radius-md);
+    border-start-end-radius: var(--radius-md);
     box-shadow:
       inset 4px 0 0 -3px var(--wall-inner),
       inset -4px 0 0 -3px var(--wall-inner),
@@ -103,8 +103,8 @@
   }
   .sura-wall.sura-opens {
     border-block-start: 2px solid var(--green);
-    border-start-start-radius: 10px;
-    border-start-end-radius: 10px;
+    border-start-start-radius: var(--radius-md);
+    border-start-end-radius: var(--radius-md);
     padding-block-start: 0.72rem;
     box-shadow:
       inset 4px 0 0 -3px var(--wall-inner),
@@ -113,8 +113,8 @@
   }
   .sura-wall.sura-closes {
     border-block-end: 2px solid var(--green);
-    border-end-start-radius: 10px;
-    border-end-end-radius: 10px;
+    border-end-start-radius: var(--radius-md);
+    border-end-end-radius: var(--radius-md);
     padding-block-end: 0.65rem;
     box-shadow:
       inset 4px 0 0 -3px var(--wall-inner),
@@ -229,13 +229,13 @@
   }
   .sura-context-body {
     margin: 0.45rem 0 0;
-    padding: 0.65rem 0.9rem;
+    padding: var(--pad-card);
     border: 1px solid var(--rule);
     border-inline-start: 3px solid var(--ornament-gold);
-    border-radius: 6px;
+    border-radius: var(--radius-sm);
     background: var(--desk);
     color: var(--ink);
-    font: 400 0.96rem/1.68 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font: 400 var(--text-body)/1.68 var(--font-ui);
     text-align: start;
   }
   .sura-context-body[lang="ar"] {
@@ -263,11 +263,27 @@
     justify-items: center;
     align-content: center;
     min-inline-size: 3.4rem;
-    padding: 0.18rem 0.45rem;
+    padding: 0.2rem 0.5rem;
     border: 1px solid var(--rule);
-    border-radius: 6px;
+    border-radius: var(--radius-xs);
     background: var(--desk);
     line-height: 1.25;
+  }
+  .sura-medallion[data-period="makki"] {
+    background: var(--makki-bg);
+    border-color: var(--makki-border);
+  }
+  .sura-medallion[data-period="makki"] .sura-medallion-label,
+  .sura-medallion[data-period="makki"] .sura-medallion-val {
+    color: var(--makki-fg);
+  }
+  .sura-medallion[data-period="madani"] {
+    background: var(--madani-bg);
+    border-color: var(--madani-border);
+  }
+  .sura-medallion[data-period="madani"] .sura-medallion-label,
+  .sura-medallion[data-period="madani"] .sura-medallion-val {
+    color: var(--madani-fg);
   }
   .sura-medallion-label {
     color: var(--muted);

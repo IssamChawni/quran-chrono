@@ -195,20 +195,24 @@ function initInteractiveTimeline(container, mode) {
       ctx.fill();
     }
 
-    // Top orientation labels (Start, Madani pivot #87 Al-Baqara, End)
-    ctx.fillStyle = isDark ? "#a4b5c7" : "#455f50";
+    // Top orientation labels (Start, Madani pivot #87 Al-Baqara, End) using strict Meccan/Medinan CSS tokens
+    const rootStyle = getComputedStyle(document.documentElement);
+    const makkiColor = rootStyle.getPropertyValue("--makki-accent").trim() || (isDark ? "#f0b27a" : "#9a521b");
+    const madaniColor = rootStyle.getPropertyValue("--madani-accent").trim() || (isDark ? "#6dd4a6" : "#1d6447");
     ctx.font = isLtrUi()
       ? '600 12.5px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif'
       : '700 14px "Scheherazade New", serif';
+    ctx.fillStyle = makkiColor;
     ctx.textAlign = "right";
-    ctx.fillText(trStr("بداية الوحي (العلق) ◄", "◄ Début de la révélation", "◄ Start of revelation"), width - 10, 17);
+    ctx.fillText(trStr("◆ بداية العهد المكي (العلق) ◄", "◄ Période mecquoise (Al-'Alaq)", "◄ Meccan era (Al-'Alaq)"), width - 10, 17);
+    ctx.fillStyle = madaniColor;
     ctx.textAlign = "left";
     ctx.fillText(trStr("◄ آخر السور (النصر)", "Final (An-Nasr) ◄", "Final (An-Nasr) ◄"), 10, 17);
 
     // Mark Medinan pivot (#87 Al-Baqara) on top rail
     const baqaraMeta = surasMeta.find(s => s.sura === "البقرة");
     if (baqaraMeta) {
-      ctx.fillStyle = isDark ? "#e0b868" : "#9c7224";
+      ctx.fillStyle = madaniColor;
       ctx.textAlign = "right";
       ctx.fillText(trStr("◆ بداية العهد المدني (البقرة)", "◆ Période médinoise (Al-Baqara)", "◆ Medinan era (Al-Baqarah)"), baqaraMeta.x1 - 4, 17);
     }
@@ -275,18 +279,35 @@ function initInteractiveTimeline(container, mode) {
     const swatch = document.createElement("span");
     swatch.className = `thematic-swatch thematic-${seg.theme}`;
     swatch.setAttribute("aria-hidden", "true");
+    const suraMeta = surasMeta.find(s => s.sura === seg.sura);
+    const revOrder = suraMeta?.order || 0;
+    const suraNode = revOrder ? document.querySelector(`[data-sura-list] > li[data-revelation-order="${revOrder}"]`) : null;
+    const canonNum = suraNode?.dataset.canonicalIndex || "";
+    const isMadani = suraNode ? suraNode.dataset.madani === "1" : revOrder >= 87;
+    const periodKey = isMadani ? "madani" : "makki";
+    const periodBadge = document.createElement("span");
+    periodBadge.className = `period-badge period-badge-${periodKey}`;
+    periodBadge.dataset.period = periodKey;
+    periodBadge.textContent = isMadani ? trStr("مدنية", "Médinoise", "Medinan") : trStr("مكية", "Mecquoise", "Meccan");
     const info = document.createElement("span");
     const trTitle = isLtrUi() ? trData.getTopicTitle(seg.title, ui) : "";
     const [start, end] = isWarsh() ? seg.warsh : [seg.start, seg.end];
+    const rankPrefix = revOrder
+      ? trStr(
+          `النزول ${revOrder} / 114${canonNum ? ` · المصحف ${canonNum}` : ""} · `,
+          `Révélation n°${revOrder} / 114${canonNum ? ` · Mushaf n°${canonNum}` : ""} · `,
+          `Revelation #${revOrder} / 114${canonNum ? ` · Mushaf #${canonNum}` : ""} · `
+        )
+      : "";
     info.textContent = ui === "fr"
-      ? `${trData.formatSuraUi(seg.sura)} · Versets ${start}–${end} · ${trTitle ? `${trTitle} (${tLabel})` : tLabel}`
+      ? `${rankPrefix}${trData.formatSuraUi(seg.sura)} · Versets ${start}–${end} · ${trTitle ? `${trTitle} (${tLabel})` : tLabel}`
       : ui === "en"
-        ? `${trData.formatSuraUi(seg.sura)} · Verses ${start}–${end} · ${trTitle ? `${trTitle} (${tLabel})` : tLabel}`
-        : `سورة ${seg.sura} · الآيات ${start}–${end} · ${seg.title} (${tLabel})`;
+        ? `${rankPrefix}${trData.formatSuraUi(seg.sura)} · Verses ${start}–${end} · ${trTitle ? `${trTitle} (${tLabel})` : tLabel}`
+        : `${rankPrefix}سورة ${seg.sura} · الآيات ${start}–${end} · ${seg.title} (${tLabel})`;
     const link = document.createElement("a");
     link.href = href;
     link.textContent = trStr(`افتح الصفحة ${seg.page}`, `Ouvrir la page ${seg.page}`, `Open page ${seg.page}`);
-    fragment.append(swatch, info, link);
+    fragment.append(swatch, periodBadge, info, link);
     readout.replaceChildren(fragment);
   }
 

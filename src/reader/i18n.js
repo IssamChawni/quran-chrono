@@ -297,7 +297,12 @@ function syncRevelationProgressLang(scope = document) {
       }
       progress.setAttribute("aria-valuetext", vt);
       const periodEl = progress.querySelector("[data-revelation-period]");
-      if (periodEl) periodEl.textContent = formatRevelationPeriod(num);
+      if (periodEl) {
+        const periodKey = num > MAKKI_END_YEAR ? "madani" : "makki";
+        periodEl.className = `period-badge period-badge-${periodKey}`;
+        periodEl.dataset.period = periodKey;
+        periodEl.textContent = formatRevelationPeriod(num);
+      }
     }
     const prefixEl = progress.querySelector("[data-rev-prefix]");
     if (prefixEl) prefixEl.textContent = trStr("تقدير نزول السورة", "Révélation estimée", "Estimated revelation");

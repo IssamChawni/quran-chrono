@@ -2,6 +2,11 @@ import assert from "node:assert/strict";
 import { beforeEach, describe, it } from "node:test";
 
 // Provide minimal browser globals before importing reader modules.
+globalThis.document = {
+  documentElement: { dataset: {} },
+  querySelector: () => null,
+  querySelectorAll: () => [],
+};
 const store = new Map();
 globalThis.localStorage = {
   getItem: key => (store.has(key) ? store.get(key) : null),
@@ -35,6 +40,10 @@ globalThis.__QC_CONFIG__ = {
 const { sliceCompactTajweed } = await import("../../src/reader/tajweed.js");
 const { ICONS_FILLED, ICONS_OUTLINE } = await import("../../src/reader/icons.js");
 const { normalizeArabic, normalizeSearchInput } = await import("../../src/reader/dom.js");
+const {
+  countReadSurahs,
+  formatProgressHeadline,
+} = await import("../../src/reader/khatma-progress.js");
 const {
   hafsAnchor,
   getSetting,
@@ -146,6 +155,26 @@ describe("Khatma & preferences state", () => {
     resetKhatmaProgress("revelation");
     const afterReset = loadKhatmaProgress("revelation");
     assert.equal(afterReset.visited.size, 0);
+  });
+
+  it("formats explicit progress counters with temporal context", () => {
+    const sampleSuras = [{ revPage: 1, mushafPage: 597 }, { revPage: 2, mushafPage: 564 }, { revPage: 5, mushafPage: 574 }];
+    assert.equal(countReadSurahs(0, 480, false, sampleSuras), 0);
+    assert.equal(countReadSurahs(2, 480, false, sampleSuras), 2);
+    assert.equal(countReadSurahs(480, 480, false, sampleSuras), 114);
+
+    assert.equal(
+      formatProgressHeadline({ readSurahs: 12, activePage: 24, sessionTime: "07:30", isMushafOrder: false, uiLang: "fr" }),
+      "12/114 sourates révélées lues • Prochaine session prévue demain à 07:30",
+    );
+    assert.equal(
+      formatProgressHeadline({ readSurahs: 114, activePage: 480, sessionTime: "20:15", isMushafOrder: false, uiLang: "fr" }),
+      "114/114 sourates révélées lues • Prochaine session prévue demain à 20:15",
+    );
+    assert.equal(
+      formatProgressHeadline({ readSurahs: 0, activePage: 0, sessionTime: "08:00", isMushafOrder: false, uiLang: "en" }),
+      "0/114 revealed surahs read • First session scheduled today at 08:00",
+    );
   });
 });
 

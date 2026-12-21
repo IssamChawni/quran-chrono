@@ -95,12 +95,55 @@ export function buildPlainTextBilan(khatma, sortMode) {
   }
 
 
+export function countReadSurahs(activePage, maxPages, isMushafOrder, suraItems = null) {
+  if (!Number.isFinite(activePage) || activePage <= 0) return 0;
+  if (activePage >= maxPages) return 114;
+  if (suraItems && suraItems.length) {
+    let count = 0;
+    for (const item of suraItems) {
+      const startPage = Number(
+        item?.dataset
+          ? (isMushafOrder ? item.dataset.mushafPage : item.dataset.revPage)
+          : (isMushafOrder ? item?.mushafPage : item?.revPage)
+      );
+      if (Number.isFinite(startPage) && startPage > 0 && startPage <= activePage) {
+        count += 1;
+      }
+    }
+    return Math.min(114, Math.max(1, count));
+  }
+  return Math.min(114, Math.max(1, Math.round((activePage / maxPages) * 114)));
+}
+
+export function formatProgressHeadline({ readSurahs, activePage, sessionTime = "08:00", isMushafOrder = false, uiLang = null }) {
+  const lang = uiLang || currentUiLang();
+  const time = typeof sessionTime === "string" && /^\d{2}:\d{2}$/.test(sessionTime) ? sessionTime : "08:00";
+  const count = Math.min(114, Math.max(0, Number(readSurahs) || 0));
+  if (lang === "fr") {
+    const scope = isMushafOrder ? "sourates lues" : "sourates révélées lues";
+    return activePage > 0
+      ? `${count}/114 ${scope} • Prochaine session prévue demain à ${time}`
+      : `0/114 ${scope} • Première session prévue aujourd'hui à ${time}`;
+  }
+  if (lang === "en") {
+    const scope = isMushafOrder ? "surahs read" : "revealed surahs read";
+    return activePage > 0
+      ? `${count}/114 ${scope} • Next session scheduled tomorrow at ${time}`
+      : `0/114 ${scope} • First session scheduled today at ${time}`;
+  }
+  const scope = isMushafOrder ? "سورة مقروءة" : "سورة منزلة مقروءة";
+  return activePage > 0
+    ? `${count}/114 ${scope} • الجلسة القادمة غدًا الساعة ${time}`
+    : `0/114 ${scope} • الجلسة الأولى اليوم الساعة ${time}`;
+}
+
 export function createProgressRenderer({
   mode,
   getOrder,
   progressCard,
   progressBar,
   progressPct,
+  progressHeadline,
   progressMeta,
   paceButtons,
   resumeBtn,
@@ -121,6 +164,11 @@ export function createProgressRenderer({
     const pagesPerDay = isMushafOrder ? (prog.pace * (TOTAL_MUSHAF_PAGES / TOTAL_THOMONS)) : prog.pace;
     const remainingDays = remainingPages > 0 ? Math.ceil(remainingPages / pagesPerDay) : 0;
     const isMadani = !isMushafOrder && activePage >= MADANI_START_PAGE;
+    const suraNodes = typeof document !== "undefined"
+      ? Array.from(document.querySelectorAll("[data-sura-list] > li"))
+      : [];
+    const readSurahs = countReadSurahs(activePage, maxPages, isMushafOrder, suraNodes);
+    const sessionTime = prog.sessionTime || "08:00";
 
     if (progressBar) {
       progressBar.value = activePage;
@@ -129,6 +177,14 @@ export function createProgressRenderer({
     if (progressPct) {
       progressPct.textContent = `${pct}%`;
     }
+    if (progressHeadline) {
+      progressHeadline.textContent = formatProgressHeadline({
+        readSurahs,
+        activePage,
+        sessionTime,
+        isMushafOrder,
+      });
+    }
     for (const btn of paceButtons) {
       btn.setAttribute("aria-pressed", String(Number(btn.dataset.khatmaPace) === prog.pace));
     }
@@ -136,40 +192,53 @@ export function createProgressRenderer({
     if (progressMeta) {
       const chips = [];
       if (activePage > 0) {
-        chips.push(trStr(
-          `الصفحة ${activePage} / ${maxPages}`,
-          `Page ${activePage} / ${maxPages}`,
-          `Page ${activePage} / ${maxPages}`
-        ));
-        chips.push(trStr(`الحزب ${hizb} / 60`, `Hizb ${hizb} / 60`, `Hizb ${hizb} / 60`));
+        chips.push({
+          text: trStr(
+            `الصفحة ${activePage} / ${maxPages}`,
+            `Page ${activePage} / ${maxPages}`,
+            `Page ${activePage} / ${maxPages}`
+          ),
+        });
+        chips.push({ text: trStr(`الحزب ${hizb} / 60`, `Hizb ${hizb} / 60`, `Hizb ${hizb} / 60`) });
         if (!isMushafOrder) {
-          chips.push(
-            isMadani
+          chips.push({
+            text: isMadani
               ? trStr("العهد المدني", "Période médinoise", "Medinan period")
-              : trStr("العهد المكي", "Période mecquoise", "Meccan period")
-          );
+              : trStr("العهد المكي", "Période mecquoise", "Meccan period"),
+            period: isMadani ? "madani" : "makki",
+          });
         } else {
-          chips.push(trStr("ترتيب المصحف", "Ordre du Mushaf", "Mushaf order"));
+          chips.push({ text: trStr("ترتيب المصحف", "Ordre du Mushaf", "Mushaf order") });
         }
         if (prog.visited.size > 1 && prog.visited.size !== activePage) {
-          chips.push(trStr(
-            `${prog.visited.size} صفحة مقروءة`,
-            `${prog.visited.size} pages lues`,
-            `${prog.visited.size} pages read`
-          ));
+          chips.push({
+            text: trStr(
+              `${prog.visited.size} صفحة مقروءة`,
+              `${prog.visited.size} pages lues`,
+              `${prog.visited.size} pages read`
+            ),
+          });
         }
         if (remainingDays > 0) {
-          chips.push(trStr(
-            `~${remainingDays} يومًا متبقيًا`,
-            `~${remainingDays} j restants`,
-            `~${remainingDays} days left`
-          ));
+          chips.push({
+            text: trStr(
+              `~${remainingDays} يومًا متبقيًا`,
+              `~${remainingDays} j restants`,
+              `~${remainingDays} days left`
+            ),
+          });
         } else {
-          chips.push(trStr("أتممتَ الختمة بحمد الله", "Khatma achevée", "Khatma completed"));
+          chips.push({
+            text: trStr(
+              `114/114 سورة مكتملة · الجلسة القادمة غدًا ${sessionTime}`,
+              `114/114 sourates achevées · Prochaine session demain à ${sessionTime}`,
+              `114/114 surahs completed · Next session tomorrow at ${sessionTime}`
+            ),
+          });
         }
       } else {
-        chips.push(
-          isMushafOrder
+        chips.push({
+          text: isMushafOrder
             ? trStr(
                 "ابدأ من الصفحة 1 (سورة الفاتحة) لتتبّع تقدّم ختمتك في ترتيب المصحف.",
                 "Commencez à la page 1 (Sourate Al-Fâtiha) pour suivre votre avancée dans l'ordre du Mushaf.",
@@ -179,11 +248,11 @@ export function createProgressRenderer({
                 "ابدأ من الصفحة 1 (سورة العلق) لتتبّع تقدّم ختمتك تلقائيًا.",
                 "Commencez à la page 1 (Sourate Al-'Alaq) pour suivre votre avancée automatiquement.",
                 "Start at Page 1 (Surah Al-'Alaq) to track your Khatma progress automatically."
-              )
-        );
+              ),
+        });
       }
       const frag = document.createDocumentFragment();
-      chips.forEach((text, idx) => {
+      chips.forEach((chip, idx) => {
         if (idx > 0) {
           const dot = document.createElement("span");
           dot.setAttribute("aria-hidden", "true");
@@ -191,7 +260,11 @@ export function createProgressRenderer({
           frag.append(dot);
         }
         const span = document.createElement("span");
-        span.textContent = text;
+        if (chip.period) {
+          span.className = `period-badge period-badge-${chip.period}`;
+          span.dataset.period = chip.period;
+        }
+        span.textContent = chip.text;
         frag.append(span);
       });
       progressMeta.replaceChildren(frag);

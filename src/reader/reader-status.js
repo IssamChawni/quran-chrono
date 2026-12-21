@@ -71,6 +71,7 @@ export function createReadingStatusUpdater({
         if (abbrevDate) {
           const dateSpan = document.createElement("span");
           dateSpan.className = "status-sura-date";
+          dateSpan.dataset.period = revYear > 13 ? "madani" : "makki";
           dateSpan.textContent = abbrevDate;
           frag.append(dateSpan);
         }

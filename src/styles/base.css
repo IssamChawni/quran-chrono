@@ -39,6 +39,31 @@
     border-radius: 3px;
     background: var(--thematic-paper);
   }
+  .period-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 0.1rem 0.5rem;
+    border-radius: var(--radius-pill);
+    border: 1px solid var(--rule);
+    font-family: var(--font-ui);
+    font-size: var(--text-badge);
+    font-weight: 700;
+    line-height: 1.35;
+    white-space: nowrap;
+  }
+  .period-badge-makki,
+  [data-period="makki"].period-badge {
+    background: var(--makki-bg);
+    border-color: var(--makki-border);
+    color: var(--makki-fg);
+  }
+  .period-badge-madani,
+  [data-period="madani"].period-badge {
+    background: var(--madani-bg);
+    border-color: var(--madani-border);
+    color: var(--madani-fg);
+  }
 }
 
 @layer components {

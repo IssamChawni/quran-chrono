@@ -527,8 +527,24 @@
         const sTile = el("div", "braid-sura-tile");
         const sHead = el("div", "braid-sura-head");
         const sName = el("strong", "braid-sura-name", L === "ar" ? `سورة ${sObj.name_ar}` : `${L === "fr" ? sObj.name_fr : sObj.name_en} (${sObj.name_ar})`);
-        const sRank = el("span", "braid-sura-rank", `#${sObj.revelation_order}`);
+        const isMadani = Number(sObj.revelation_order) >= 87;
+        const periodKey = isMadani ? "madani" : "makki";
+        const periodBadge = el(
+          "span",
+          `period-badge period-badge-${periodKey}`,
+          isMadani
+            ? (L === "fr" ? "Médinoise" : L === "en" ? "Medinan" : "مدنية")
+            : (L === "fr" ? "Mecquoise" : L === "en" ? "Meccan" : "مكية")
+        );
+        periodBadge.dataset.period = periodKey;
+        const rankText = L === "fr"
+          ? `Révélation n°${sObj.revelation_order} / 114 · Mushaf n°${sObj.canonical_number}`
+          : L === "en"
+            ? `Revelation #${sObj.revelation_order} / 114 · Mushaf #${sObj.canonical_number}`
+            : `النزول ${sObj.revelation_order} / 114 · المصحف ${sObj.canonical_number}`;
+        const sRank = el("span", "braid-sura-rank", rankText);
         sHead.appendChild(sName);
+        sHead.appendChild(periodBadge);
         sHead.appendChild(sRank);
         sTile.appendChild(sHead);
 

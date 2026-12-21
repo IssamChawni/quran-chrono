@@ -148,6 +148,7 @@ def contents(ctx: BuildContext) -> str:
     sura_items = []
     for sura in ctx.suras:
         period_word = "مدنية" if sura.is_madani else "مكية"
+        period_key = "madani" if sura.is_madani else "makki"
         fr_period = "medinoise" if sura.is_madani else "mecquoise"
         en_period = "medinan" if sura.is_madani else "meccan"
         fr_name, fr_meaning = FRENCH_SURA_NAMES[sura.canonical_index]
@@ -174,10 +175,12 @@ def contents(ctx: BuildContext) -> str:
             f'<span class="sura-rank"><bdi>{sura.revelation_order}</bdi></span>'
             f'<span class="sura-item-text">'
             f'<span class="sura-item-name">سورة {escape(sura.name)}</span>'
-            f'<span class="sura-item-meta">المصحف <bdi>{sura.canonical_index}</bdi>'
+            f'<span class="sura-item-meta">'
+            f'<b class="sura-rev-rank">النزول {sura.revelation_order} / 114</b>'
+            f" · المصحف <bdi>{sura.canonical_index}</bdi>"
             f" · <bdi>{sura.verse_count}</bdi> آية"
-            f" · {period_word}"
-            f' · السنة <bdi dir="ltr">~{sura.year}</bdi>{hijri_suffix}</span>'
+            f' <b class="period-badge" data-period="{period_key}">{period_word}</b>'
+            f' السنة <bdi dir="ltr">~{sura.year}</bdi>{hijri_suffix}</span>'
             f"</span></span>"
             f'<bdi class="sura-item-page">{sura.page}</bdi></a></li>'
         )
@@ -223,6 +226,7 @@ def contents(ctx: BuildContext) -> str:
           <span class="khatma-progress-pct" data-khatma-progress-pct><bdi>0%</bdi></span>
         </div>
         <progress class="khatma-progress-bar" data-khatma-progress-bar value="0" max="{total}" aria-label="نسبة إنجاز الختمة" data-i18n-aria="aria_khatma_progress"></progress>
+        <p class="khatma-progress-headline" data-khatma-progress-headline></p>
         <div class="khatma-progress-meta" data-khatma-progress-meta></div>
         <div class="khatma-progress-footer">
           <div class="khatma-pace" role="group" aria-label="وتيرة الختمة" data-i18n-aria="aria_khatma_pace">

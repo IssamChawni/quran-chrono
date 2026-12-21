@@ -3,11 +3,12 @@
   .khatma-empty { margin: 0; color: var(--muted); font-size: 0.95rem; line-height: 1.6; }
   .khatma-summary {
     display: grid;
-    gap: 0.6rem;
-    padding: 0.75rem 0.9rem;
+    gap: 0.65rem;
+    padding: var(--pad-card);
     border: 1px solid var(--rule);
-    border-radius: 8px;
+    border-radius: var(--radius-md);
     background: var(--desk);
+    box-shadow: var(--shadow-sm);
   }
   .khatma-stats {
     display: flex;
@@ -19,14 +20,26 @@
     display: inline-flex;
     align-items: center;
     gap: 0.3rem;
-    padding: 0.22rem 0.6rem;
+    padding: 0.22rem 0.62rem;
     border: 1px solid var(--rule);
-    border-radius: 999px;
+    border-radius: var(--radius-pill);
     background: var(--paper);
     color: var(--ink);
-    font-size: 0.88rem;
+    font-size: var(--text-meta);
   }
-  .khatma-stat bdi { font-family: system-ui, sans-serif; font-weight: 700; color: var(--green); }
+  .khatma-stat bdi { font-family: var(--font-ui); font-weight: 700; color: var(--green); }
+  .khatma-stat[data-period="makki"] {
+    background: var(--makki-bg);
+    border-color: var(--makki-border);
+    color: var(--makki-fg);
+  }
+  .khatma-stat[data-period="makki"] bdi { color: var(--makki-fg); }
+  .khatma-stat[data-period="madani"] {
+    background: var(--madani-bg);
+    border-color: var(--madani-border);
+    color: var(--madani-fg);
+  }
+  .khatma-stat[data-period="madani"] bdi { color: var(--madani-fg); }
   .khatma-themes {
     display: flex;
     flex-wrap: wrap;
@@ -54,25 +67,26 @@
   .khatma-actions button,
   .khatma-card-actions button {
     min-height: 38px;
-    padding-inline: 0.65rem;
+    padding-inline: 0.68rem;
     border: 1px solid var(--rule);
-    border-radius: 5px;
+    border-radius: var(--radius-xs);
     background: transparent;
     color: var(--green);
-    font-size: 0.9rem;
+    font-size: var(--text-meta);
     cursor: pointer;
   }
   .khatma-actions button:hover,
   .khatma-card-actions button:hover { background: var(--surface-hover); }
-  .khatma-status { margin: 0; color: var(--muted); font-size: 0.88rem; min-block-size: 1.2em; }
-  .khatma-list { display: grid; gap: 0.65rem; }
+  .khatma-status { margin: 0; color: var(--muted); font-size: var(--text-meta); min-block-size: 1.2em; }
+  .khatma-list { display: grid; gap: 0.7rem; }
   .khatma-card {
     display: grid;
-    gap: 0.45rem;
-    padding: 0.75rem 0.85rem;
+    gap: 0.5rem;
+    padding: var(--pad-card);
     border: 1px solid var(--rule);
-    border-radius: 8px;
+    border-radius: var(--radius-md);
     background: var(--paper);
+    box-shadow: var(--shadow-sm);
   }
   .khatma-card-head {
     display: flex;
@@ -93,14 +107,23 @@
     font-weight: 700;
   }
   .contents .khatma-card-link:hover { background: var(--surface-row-hover); }
-  .khatma-card-meta { color: var(--muted); font-size: 0.84rem; font-weight: 400; }
+  .khatma-card-meta {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.3rem;
+    color: var(--muted);
+    font-size: var(--text-meta);
+    font-weight: 400;
+  }
   .khatma-progress-card {
     display: grid;
-    gap: 0.55rem;
-    padding: 0.78rem 0.9rem;
+    gap: 0.65rem;
+    padding: var(--pad-card);
     border: 1px solid var(--accent-border);
-    border-radius: 7px;
+    border-radius: var(--radius-md);
     background: var(--desk);
+    box-shadow: var(--shadow-sm);
   }
   .khatma-progress-head {
     display: flex;
@@ -111,13 +134,21 @@
   .khatma-progress-title {
     color: var(--green);
     font-weight: 700;
-    font-size: 0.98rem;
+    font-size: var(--text-h3);
   }
   .khatma-progress-pct {
     color: var(--green);
     font-weight: 700;
-    font-size: 1.05rem;
+    font-size: var(--text-h3);
     font-variant-numeric: tabular-nums;
+  }
+  .khatma-progress-headline {
+    margin: 0;
+    color: var(--ink);
+    font-family: var(--font-ui);
+    font-size: var(--text-body);
+    font-weight: 600;
+    line-height: 1.5;
   }
   .khatma-progress-bar {
     inline-size: 100%;
@@ -165,10 +196,10 @@
     min-block-size: 32px;
     padding-inline: 0.45rem;
     border: 1px solid var(--rule);
-    border-radius: 5px;
+    border-radius: var(--radius-xs);
     background: var(--paper);
     color: var(--green);
-    font: 600 0.85rem/1 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font: 600 0.85rem/1 var(--font-ui);
     cursor: pointer;
   }
   .khatma-pace button[aria-pressed="true"] {
@@ -180,11 +211,11 @@
     display: inline-flex;
     align-items: center;
     min-block-size: 36px;
-    padding: 0.2rem 0.78rem;
-    border-radius: 5px;
+    padding: 0.25rem 0.85rem;
+    border-radius: var(--radius-xs);
     background: var(--green);
     color: var(--paper);
-    font-size: 0.88rem;
+    font-size: var(--text-meta);
     font-weight: 600;
   }
   .contents .khatma-resume-btn:hover { background: var(--green-hover); text-decoration: none; }
@@ -283,8 +314,8 @@
   .revelation-source { border-block-start: 1px solid var(--rule); margin-block-start: 1.5rem; }
   .revelation-source a { color: var(--green); text-decoration: underline; }
   .page-jump > div { display: flex; flex-wrap: wrap; gap: 0.5rem; }
-  .page-jump input { min-height: 44px; max-width: 9rem; width: 100%; border: 1px solid var(--rule); padding-inline: 0.5rem; background: var(--surface-input); color: var(--ink); border-radius: 5px; }
-  .page-jump button { min-height: 44px; padding-inline: 0.8rem; border: 0; border-radius: 5px; background: var(--green); color: var(--paper); cursor: pointer; }
+  .page-jump input { min-height: 44px; max-width: 9rem; width: 100%; border: 1px solid var(--rule); padding-inline: 0.65rem; background: var(--surface-input); color: var(--ink); border-radius: var(--radius-xs); }
+  .page-jump button { min-height: 44px; padding-inline: 0.9rem; border: 0; border-radius: var(--radius-xs); background: var(--green); color: var(--paper); cursor: pointer; }
 }
 
 @layer modes {

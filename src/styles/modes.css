@@ -42,16 +42,16 @@
   }
   :root[data-theme="dark"] .leaf-heading.sura-cartouche,
   :root[data-theme="dark"] .sura-wall.sura-opens {
-    border-start-start-radius: 14px;
-    border-start-end-radius: 14px;
+    border-start-start-radius: var(--radius-md);
+    border-start-end-radius: var(--radius-md);
   }
   :root[data-theme="dark"] .leaf-heading.sura-cartouche + .sura-wall.sura-opens {
     border-start-start-radius: 0;
     border-start-end-radius: 0;
   }
   :root[data-theme="dark"] .sura-wall.sura-closes {
-    border-end-start-radius: 14px;
-    border-end-end-radius: 14px;
+    border-end-start-radius: var(--radius-md);
+    border-end-end-radius: var(--radius-md);
   }
   :root[data-theme="dark"][data-dark-palette="lecture-lit"] .sura-wall,
   :root[data-theme="dark"][data-dark-palette="lecture-lit"] .leaf-heading.sura-cartouche,
@@ -68,7 +68,7 @@
   :root[data-theme="dark"][data-dark-palette="lecture-lit"] .sura-wall.sura-closes {
     border-block-end: 1px solid #1C1A17;
   }
-  :root[data-theme="dark"] .sura-medallion,
+  :root[data-theme="dark"] .sura-medallion:not([data-period]),
   :root[data-theme="dark"] .sura-context > summary,
   :root[data-theme="dark"] .sura-context-body {
     background: var(--surface-subtle);

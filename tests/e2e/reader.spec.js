@@ -392,4 +392,50 @@ test.describe("Quran Chrono E2E critical journeys", () => {
 
     expect(errors).toEqual([]);
   });
+
+  test("12. harmonizes Meccan/Medinan color code, surah revelation ranks, and explicit Khatma progress", async ({ page }) => {
+    const errors = trackErrors(page);
+
+    await page.goto("/sommaire.html");
+    await page.locator("[data-lang-select]").selectOption("fr");
+
+    // Surah cards systematically show revelation rank alongside Mushaf number
+    const firstSura = page.locator("[data-sura-list] > li").first();
+    await expect(firstSura.locator(".sura-item-meta")).toContainText("Révélation n°1 / 114");
+    await expect(firstSura.locator(".sura-item-meta")).toContainText("Mushaf n°96");
+
+    // Explicit Khatma progress headline with temporal context
+    const headline = page.locator("[data-khatma-progress-headline]");
+    await expect(headline).toContainText("0/114 sourates révélées lues");
+    await expect(headline).toContainText("session");
+
+    // Strict identical Meccan & Medinan colors on Sommaire
+    const sommaireMakkiColor = await page
+      .locator('[data-sura-list] .period-badge[data-period="makki"]')
+      .first()
+      .evaluate((el) => getComputedStyle(el).color);
+    const sommaireMadaniColor = await page
+      .locator('[data-sura-list] .period-badge[data-period="madani"]')
+      .first()
+      .evaluate((el) => getComputedStyle(el).color);
+    expect(sommaireMakkiColor).not.toBe(sommaireMadaniColor);
+
+    // Verify identical Meccan color in Reader (page 1 = Al-Alaq, Meccan)
+    await page.goto("/pages/1.html");
+    const readerMakkiColor = await page
+      .locator('.sura-medallion[data-period="makki"] .sura-medallion-label')
+      .first()
+      .evaluate((el) => getComputedStyle(el).color);
+    expect(readerMakkiColor).toBe(sommaireMakkiColor);
+
+    // Verify identical Medinan color in Reader (page 293 = Al-Baqara, Medinan)
+    await page.goto("/pages/293.html");
+    const readerMadaniColor = await page
+      .locator('.sura-medallion[data-period="madani"] .sura-medallion-label')
+      .first()
+      .evaluate((el) => getComputedStyle(el).color);
+    expect(readerMadaniColor).toBe(sommaireMadaniColor);
+
+    expect(errors).toEqual([]);
+  });
 });

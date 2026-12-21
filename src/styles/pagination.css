@@ -15,7 +15,7 @@
     align-items: center;
     justify-content: center;
     min-height: 44px;
-    border-radius: 5px;
+    border-radius: var(--radius-xs);
     white-space: nowrap;
   }
   .page-step { padding-inline: 0.85rem; }
@@ -30,11 +30,11 @@
   .reader-navigation, .reader-display { display: contents; }
   .page-position { padding-inline: 0.35rem; }
   .page-position:hover { text-decoration: underline; }
-  .reader-modes { display: inline-flex; padding: 0.18rem; border-radius: 7px; background: var(--surface-subtle); }
+  .reader-modes { display: inline-flex; padding: 0.18rem; border-radius: var(--radius-sm); background: var(--surface-subtle); }
   .reader-modes > * { padding-inline: 0.64rem; }
   .reader-modes button { border: 0; font: inherit; background: transparent; color: var(--green); cursor: pointer; }
   .reader-modes [aria-current],
-  .reader-modes button[aria-pressed="true"] { background: var(--paper); color: var(--ink); box-shadow: 0 1px 2px var(--shadow-color); }
+  .reader-modes button[aria-pressed="true"] { background: var(--paper); color: var(--ink); box-shadow: var(--shadow-sm); }
   .reader-modes a { color: var(--green); }
   .reader-modes a:hover,
   .reader-modes button:not([aria-pressed="true"]):hover { background: var(--surface-subtle-hover); }

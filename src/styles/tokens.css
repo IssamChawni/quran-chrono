@@ -53,6 +53,33 @@
     --ornament-gold: #a68236;
     --wall-inner: var(--ornament-gold);
     --ornament-ayah-img: url("ornament-ayah.svg");
+    /* Strict Meccan / Medinan period color code (two shades of same green; Madani much darker) */
+    --makki-accent: #4c7c68;
+    --makki-fg: #44705d;
+    --makki-bg: #eef5f1;
+    --makki-border: #bdd6c8;
+    --madani-accent: #275644;
+    --madani-fg: #f6fbf8;
+    --madani-bg: #356854;
+    --madani-border: #2a5544;
+    /* Unified UI geometry, spacing, shadows & typographic scale */
+    --radius-xs: 6px;
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --radius-pill: 999px;
+    --pad-card: clamp(0.85rem, 2.2vw, 1.15rem) clamp(0.95rem, 2.6vw, 1.25rem);
+    --pad-panel: clamp(1rem, 3.2vw, 1.5rem);
+    --shadow-sm: 0 1px 3px var(--shadow-color);
+    --shadow-md: 0 4px 14px var(--shadow-color);
+    --shadow-lg: 0 14px 36px var(--shadow-color);
+    --font-ui: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --text-h1: clamp(1.45rem, 3vw, 2rem);
+    --text-h2: clamp(1.18rem, 2.2vw, 1.4rem);
+    --text-h3: 1.05rem;
+    --text-body: 0.96rem;
+    --text-meta: 0.84rem;
+    --text-badge: 0.76rem;
     --verse-size: var(--reader-preferred-size, clamp(1.65rem, 2.9vw, 2.08rem));
     --tr-verse-size: clamp(1.22rem, 2.1vw, 1.44rem);
     font-family: var(--arabic-font);
@@ -77,6 +104,14 @@
     --verse-target: #e4eadb;
     --progress-track: #dfd5be;
     --ornament-gold: #9a7428;
+    --makki-accent: #4d7861;
+    --makki-fg: #466e59;
+    --makki-bg: #e7efe4;
+    --makki-border: #b8ccb6;
+    --madani-accent: #295542;
+    --madani-fg: #faf5e8;
+    --madani-bg: #386853;
+    --madani-border: #2d5543;
   }
   :root[data-theme="dark"] {
     color-scheme: dark;
@@ -111,6 +146,14 @@
     --ornament-gold: #c9b27a;
     --wall-inner: #394552;
     --ornament-ayah-img: url("ornament-ayah-dark.svg");
+    --makki-accent: #a6c7fa;
+    --makki-fg: #cfe0fc;
+    --makki-bg: #294673;
+    --makki-border: #5a82bd;
+    --madani-accent: #6e9be3;
+    --madani-fg: #a8c7fa;
+    --madani-bg: #182c4f;
+    --madani-border: #3a5d94;
   }
   :root[data-theme="dark"][data-dark-palette="sepia-nuit"] {
     /* Palette B · Sépia nuit (option confort) */
@@ -143,6 +186,14 @@
     --editorial-quote: #C29A55;
     --ornament-gold: #C29A55;
     --wall-inner: #3D3329;
+    --makki-accent: #e4c990;
+    --makki-fg: #ebd5a7;
+    --makki-bg: #3b3022;
+    --makki-border: #786244;
+    --madani-accent: #b39158;
+    --madani-fg: #d6b67c;
+    --madani-bg: #261f16;
+    --madani-border: #5c4b35;
   }
   :root[data-theme="dark"][data-dark-palette="lecture-lit"] {
     /* Palette C · Lecture au lit (lumière minimale) */
@@ -175,6 +226,14 @@
     --editorial-quote: #B08A4E;
     --ornament-gold: #B08A4E;
     --wall-inner: #24211D;
+    --makki-accent: #c7a66e;
+    --makki-fg: #d1b482;
+    --makki-bg: #292218;
+    --makki-border: #5c4b32;
+    --madani-accent: #947442;
+    --madani-fg: #b89359;
+    --madani-bg: #1c1711;
+    --madani-border: #453827;
   }
 
   :root[data-font-size="small"] { --reader-preferred-size: clamp(1.42rem, 2.5vw, 1.78rem); --tr-verse-size: clamp(1.08rem, 1.8vw, 1.24rem); }

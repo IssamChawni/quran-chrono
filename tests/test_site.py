@@ -267,7 +267,7 @@ class BuiltSiteVerificationTests(unittest.TestCase):
         self.assertIn("leaf-wall-continues-top", page240_html)
         self.assertIn("leaf-wall-continues-bottom", page240_html)
         self.assertIn('<span class="status-sura-order"><bdi>70</bdi></span>', page240_html)
-        self.assertIn('<span class="status-sura-date">مكية ~11</span>', page240_html)
+        self.assertIn('<span class="status-sura-date" data-period="makki">مكية ~11</span>', page240_html)
         self.assertIn('<bdi>240 / 480</bdi>', page240_html)
         self.assertIn("data-status-hizb", scroll_html)
         self.assertIn("data-header-toggle", scroll_html)
