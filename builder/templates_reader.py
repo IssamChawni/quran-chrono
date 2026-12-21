@@ -9,6 +9,7 @@ from builder.config import (
     MAKKI_END_YEAR,
     SAJDA_MARK,
     BuildContext,
+    outline_icon_svg,
     revelation_year,
 )
 from builder.templates_shell import division_node_html
@@ -238,17 +239,14 @@ def reading_status_bar(
     play_btn = (
         '\n    <button type="button" class="status-autoscroll-btn" data-autoscroll-start '
         'aria-label="بدء التمرير التلقائي" data-i18n-aria="aria_autoscroll_start" '
-        'title="تمرير تلقائي" hidden>'
-        '<svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true">'
-        '<path d="M4.2 2.8a1 1 0 0 1 1.5-.86l8.1 5.2a1 1 0 0 1 0 1.72l-8.1 5.2a1 1 0 0 1-1.5-.86V2.8z" fill="currentColor"/>'
-        "</svg></button>"
+        f'title="تمرير تلقائي" hidden>{outline_icon_svg("play")}</button>'
         if autoscroll
         else ""
     )
     return f'''<div class="reading-status-bar" data-reading-status{year_attr} role="region" aria-label="موضع القراءة الحالي" data-i18n-aria="aria_reading_status">
   <span class="status-start">
     <button type="button" class="status-menu-btn" data-header-toggle aria-expanded="true" aria-label="إظهار الفهرس وإعدادات القراءة" data-i18n-aria="aria_header_toggle" title="الفهرس وإعدادات القراءة" hidden>
-      <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 3.5h12M2 8h12M2 12.5h12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      {outline_icon_svg("menu")}
     </button>
     <span class="status-sura" data-status-sura>{sura_html}</span>
   </span>
@@ -305,8 +303,8 @@ def reading_controls(
 ) -> str:
     index = prefix + ("sommaire.html?mode=scroll" if continuous else "sommaire.html")
     autoscroll_btn = (
-        '\n  <button class="reading-toggle autoscroll-toggle" type="button" data-autoscroll-start '
-        'data-i18n="autoscroll_btn" hidden>تمرير تلقائي</button>'
+        '\n  <button class="reading-toggle autoscroll-toggle" type="button" data-autoscroll-start hidden>'
+        f'{outline_icon_svg("play")}<span data-i18n="autoscroll_btn">تمرير تلقائي</span></button>'
         if autoscroll
         else ""
     )
@@ -327,33 +325,26 @@ def reading_controls(
 
 def autoscroll_overlay() -> str:
     """Floating Hizb countdown HUD and bottom glass control dock for continuous auto-scroll."""
-    return '''<div class="autoscroll-hud" data-autoscroll-hud role="status" aria-live="off" hidden>
+    return f'''<div class="autoscroll-hud" data-autoscroll-hud role="status" aria-live="off" hidden>
   <svg class="autoscroll-ring" width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
-    <circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="1.8"/>
+    <circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="1.5"/>
     <path data-autoscroll-pie d="" fill="currentColor"/>
   </svg>
   <span class="autoscroll-countdown" data-autoscroll-countdown></span>
 </div>
 <div class="autoscroll-dock" data-autoscroll-dock dir="ltr" role="region" aria-label="التحكم في التمرير التلقائي" data-i18n-aria="aria_autoscroll_dock" hidden>
   <button type="button" class="autoscroll-btn autoscroll-playpause" data-autoscroll-playpause data-state="playing" aria-label="إيقاف مؤقت">
-    <svg class="icon-pause" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">
-      <rect x="3.5" y="2.5" width="4" height="13" rx="1.2" fill="currentColor"/>
-      <rect x="10.5" y="2.5" width="4" height="13" rx="1.2" fill="currentColor"/>
-    </svg>
-    <svg class="icon-play" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">
-      <path d="M5 3.1a1 1 0 0 1 1.52-.85l8.8 5.9a1 1 0 0 1 0 1.7l-8.8 5.9A1 1 0 0 1 5 14.9V3.1z" fill="currentColor"/>
-    </svg>
+    {outline_icon_svg("pause", "icon-svg icon-pause")}
+    {outline_icon_svg("play", "icon-svg icon-play")}
   </button>
   <span class="autoscroll-stepper" role="group" aria-label="سرعة التمرير التلقائي">
-    <button type="button" class="autoscroll-step" data-autoscroll-slower aria-label="تبطيء (+1 دقيقة/حزب)">−</button>
+    <button type="button" class="autoscroll-step" data-autoscroll-slower aria-label="تبطيء (+1 دقيقة/حزب)">{outline_icon_svg("minus")}</button>
     <span class="autoscroll-step-sep" aria-hidden="true"></span>
-    <button type="button" class="autoscroll-step" data-autoscroll-faster aria-label="تسريع (-1 دقيقة/حزب)">+</button>
+    <button type="button" class="autoscroll-step" data-autoscroll-faster aria-label="تسريع (-1 دقيقة/حزب)">{outline_icon_svg("plus")}</button>
   </span>
   <span class="autoscroll-pace" data-autoscroll-pace><bdi>8 د/حزب</bdi></span>
   <button type="button" class="autoscroll-btn autoscroll-stop" data-autoscroll-stop aria-label="إنهاء التمرير التلقائي">
-    <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
-      <rect x="2.5" y="2.5" width="11" height="11" rx="2.2" fill="currentColor"/>
-    </svg>
+    {outline_icon_svg("stop")}
   </button>
 </div>'''
 

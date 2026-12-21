@@ -339,4 +339,57 @@ test.describe("Quran Chrono E2E critical journeys", () => {
 
     expect(errors).toEqual([]);
   });
+
+  test("11. enforces uniform 1.5px Heroicons, 24px Tab Bar outline->filled active switch, and 20px card icons", async ({
+    page,
+  }) => {
+    const errors = trackErrors(page);
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto("/sommaire.html");
+
+    const indexTrigger = page.locator('.reader-menu > a.menu-trigger[aria-current="page"]');
+    const settingsSummary = page.locator(".reader-menu > details[data-settings] > summary.menu-trigger");
+    const shareSummary = page.locator(".reader-menu > details[data-share] > summary.menu-trigger");
+    const moreSummary = page.locator(".reader-menu > details[data-more] > summary.menu-trigger");
+
+    // Active tab (index) shows filled variant; inactive tabs show outline variant
+    await expect(indexTrigger.locator(".icon-filled")).toBeVisible();
+    await expect(indexTrigger.locator(".icon-outline")).toBeHidden();
+    for (const inactive of [settingsSummary, shareSummary, moreSummary]) {
+      await expect(inactive.locator(".icon-outline")).toBeVisible();
+      await expect(inactive.locator(".icon-filled")).toBeHidden();
+      await expect(inactive.locator(".icon-outline")).toHaveAttribute("stroke-width", "1.5");
+    }
+
+    // All Tab Bar icons are strictly 24x24px
+    for (const trigger of [indexTrigger, settingsSummary, shareSummary, moreSummary]) {
+      const box = await trigger.locator("[data-icon]").boundingBox();
+      expect(box).not.toBeNull();
+      expect(Math.round(box.width)).toBe(24);
+      expect(Math.round(box.height)).toBe(24);
+    }
+
+    // Opening settings switches settings to filled + accent color, and index back to outline
+    await settingsSummary.click();
+    await expect(settingsSummary.locator(".icon-filled")).toBeVisible();
+    await expect(settingsSummary.locator(".icon-outline")).toBeHidden();
+    await expect(indexTrigger.locator(".icon-outline")).toBeVisible();
+    await expect(indexTrigger.locator(".icon-filled")).toBeHidden();
+
+    // Panel / card icons are strictly 20x20px with 1.5px stroke
+    const themeCardIcon = page.locator('.theme-sample [data-icon="light"]').first();
+    const themeBox = await themeCardIcon.boundingBox();
+    expect(themeBox).not.toBeNull();
+    expect(Math.round(themeBox.width)).toBe(20);
+    expect(Math.round(themeBox.height)).toBe(20);
+    await expect(themeCardIcon.locator("svg")).toHaveAttribute("stroke-width", "1.5");
+
+    const legendIcon = page.locator('.settings-panel legend [data-icon="riwaya"]');
+    const legendBox = await legendIcon.boundingBox();
+    expect(legendBox).not.toBeNull();
+    expect(Math.round(legendBox.width)).toBe(20);
+    expect(Math.round(legendBox.height)).toBe(20);
+
+    expect(errors).toEqual([]);
+  });
 });

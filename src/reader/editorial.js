@@ -1,5 +1,6 @@
 import { MAKKI_END_YEAR } from "./config.js";
 import { dom } from "./dom.js";
+import { createOutlineIcon } from "./icons.js";
 import { currentUiLang, formatDivisionUi, formatRevelationPeriod } from "./i18n.js";
 import { sliceCompactTajweed } from "./tajweed.js";
 
@@ -45,21 +46,16 @@ function buildDivisionNode(tagName, kind, label) {
     el.className = "division division-sajda";
     el.setAttribute("data-sajda-marker", "");
     el.title = "سجدة تلاوة";
-    const svgNS = "http://www.w3.org/2000/svg";
-    const svg = document.createElementNS(svgNS, "svg");
-    svg.setAttribute("class", "sajda-icon");
-    svg.setAttribute("width", "13");
-    svg.setAttribute("height", "13");
-    svg.setAttribute("viewBox", "0 0 16 16");
-    svg.setAttribute("aria-hidden", "true");
-    const path = document.createElementNS(svgNS, "path");
-    path.setAttribute("d", "M2.5 13.5V7.5C2.5 4.2 5.2 2 8 1.5c2.8.5 5.5 2.7 5.5 6v6h-2.2V8c0-2-1.5-3.4-3.3-3.8C6.2 4.6 4.7 6 4.7 8v5.5H2.5zm3.4 0h4.2v-1.8H5.9v1.8z");
-    path.setAttribute("fill", "currentColor");
-    svg.append(path);
+    const svg = createOutlineIcon("sajda", "sajda-icon icon-svg");
+    if (svg) {
+      svg.setAttribute("width", "16");
+      svg.setAttribute("height", "16");
+    }
     const lbl = document.createElement("span");
     lbl.className = "sajda-label";
     lbl.textContent = "سجدة";
-    el.append(svg, lbl);
+    if (svg) el.append(svg, lbl);
+    else el.append(lbl);
     return el;
   }
   el.className = "division";

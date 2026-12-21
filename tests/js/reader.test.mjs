@@ -33,6 +33,7 @@ globalThis.__QC_CONFIG__ = {
 };
 
 const { sliceCompactTajweed } = await import("../../src/reader/tajweed.js");
+const { ICONS_FILLED, ICONS_OUTLINE } = await import("../../src/reader/icons.js");
 const { normalizeArabic, normalizeSearchInput } = await import("../../src/reader/dom.js");
 const {
   hafsAnchor,
@@ -145,5 +146,22 @@ describe("Khatma & preferences state", () => {
     resetKhatmaProgress("revelation");
     const afterReset = loadKhatmaProgress("revelation");
     assert.equal(afterReset.visited.size, 0);
+  });
+});
+
+describe("Unified Heroicons catalog", () => {
+  it("provides outline and filled variants for all Tab Bar icons and outline paths for panel/control icons", () => {
+    for (const tab of ["index", "settings", "share", "more"]) {
+      assert.ok(typeof ICONS_OUTLINE[tab] === "string" && ICONS_OUTLINE[tab].length > 0, `outline ${tab}`);
+      assert.ok(Array.isArray(ICONS_FILLED[tab]) && ICONS_FILLED[tab].length > 0, `filled ${tab}`);
+    }
+    for (const icon of [
+      "close", "riwaya", "order", "book", "language", "size", "theme",
+      "auto", "light", "sepia", "dark", "copy", "print", "download",
+      "install", "message", "send", "chat", "menu", "play", "pause",
+      "stop", "minus", "plus", "chevron-down", "sajda",
+    ]) {
+      assert.ok(typeof ICONS_OUTLINE[icon] === "string" && ICONS_OUTLINE[icon].length > 0, `outline ${icon}`);
+    }
   });
 });

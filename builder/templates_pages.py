@@ -8,6 +8,7 @@ from builder.config import (
     TAJWEED_PALETTE,
     THEMATIC_PALETTE,
     BuildContext,
+    outline_icon_svg,
     revelation_year,
 )
 from builder.security import normalize_arabic_search, normalize_latin_search
@@ -206,7 +207,7 @@ def contents(ctx: BuildContext) -> str:
   <button type="button" class="order-summary" data-show-settings hidden>
     <span data-i18n="order_rev_full" data-index-order="revelation">ترتيب النزول (480 ثمنًا)</span>
     <span data-i18n="order_mushaf_full" data-index-order="mushaf" hidden>ترتيب المصحف (604 صفحة)</span>
-    <span aria-hidden="true">⌄</span>
+    {outline_icon_svg("chevron-down")}
   </button>{sunnah_cta}
   <form class="page-jump" data-jump hidden>
     <label for="page-number" data-i18n="jump_label">انتقل إلى صفحة</label>

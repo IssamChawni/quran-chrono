@@ -1,10 +1,8 @@
 @layer components {
   .autoscroll-toggle { gap: 0.35rem; }
-  .autoscroll-toggle::before {
-    content: "▶";
-    font-size: 0.72em;
-    line-height: 1;
-  }
+  .autoscroll-toggle .icon-svg,
+  .autoscroll-btn .icon-svg,
+  .autoscroll-step .icon-svg { flex: none; width: 20px; height: 20px; }
   .autoscroll-hud {
     position: fixed;
     inset-block-start: 3.15rem;

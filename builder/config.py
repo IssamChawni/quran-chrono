@@ -19,11 +19,30 @@ MUSHAF_CHUNK_SIZE = 10  # 10 Madinah Mushaf pages per chunk (61 chunks for 604 p
 HAFS_FONT = "ScheherazadeNew-Regular.woff2"
 DIVISION_TAGS = ("juzu", "hizb", "nisf", "rubu")
 SAJDA_MARK = "\u06e9"
-SAJDA_ICON_SVG = (
-    '<svg class="sajda-icon" width="13" height="13" viewBox="0 0 16 16" aria-hidden="true">'
-    '<path d="M2.5 13.5V7.5C2.5 4.2 5.2 2 8 1.5c2.8.5 5.5 2.7 5.5 6v6h-2.2V8c0-2-1.5-3.4-3.3-3.8C6.2 4.6 4.7 6 4.7 8v5.5H2.5zm3.4 0h4.2v-1.8H5.9v1.8z" fill="currentColor"/>'
-    "</svg>"
-)
+HEROICON_OUTLINE_PATHS = {
+    "menu": "M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5",
+    "play": "M5.25 5.653c0-.856.917-1.398 1.667-.986l11.54 6.347a1.125 1.125 0 0 1 0 1.972l-11.54 6.347a1.125 1.125 0 0 1-1.667-.986V5.653Z",
+    "pause": "M15.75 5.25v13.5m-7.5-13.5v13.5",
+    "stop": "M5.25 7.5A2.25 2.25 0 0 1 7.5 5.25h9a2.25 2.25 0 0 1 2.25 2.25v9a2.25 2.25 0 0 1-2.25 2.25h-9a2.25 2.25 0 0 1-2.25-2.25v-9Z",
+    "minus": "M5 12h14",
+    "plus": "M12 4.5v15m7.5-7.5h-15",
+    "chevron-down": "m19.5 8.25-7.5 7.5-7.5-7.5",
+    "sajda": "M5 20.25V11a7 7 0 0 1 14 0v9.25M3.75 20.25h16.5M9.5 20.25v-4.5a2.5 2.5 0 0 1 5 0v4.5",
+}
+
+
+def outline_icon_svg(name: str, css_class: str = "icon-svg", size: int = 20) -> str:
+    """Return a unified Heroicons v2 24x24 outline SVG (1.5px stroke)."""
+    d = HEROICON_OUTLINE_PATHS[name]
+    return (
+        f'<svg class="{css_class}" width="{size}" height="{size}" viewBox="0 0 24 24" '
+        'fill="none" stroke="currentColor" stroke-width="1.5" '
+        'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+        f'<path d="{d}"/></svg>'
+    )
+
+
+SAJDA_ICON_SVG = outline_icon_svg("sajda", "sajda-icon icon-svg", size=16)
 SHARED_CONFIG = json.loads((ROOT / "source" / "shared-config.json").read_text(encoding="utf-8"))
 STORAGE_KEYS = SHARED_CONFIG["storage_keys"]
 TAJWEED_PALETTE = {

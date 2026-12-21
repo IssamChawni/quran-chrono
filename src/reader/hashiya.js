@@ -1,5 +1,6 @@
 import { lastVerseMarker } from "./tajweed.js";
 import { currentUiLang, trStr } from "./i18n.js";
+import { createOutlineIcon } from "./icons.js";
 import { isWarsh } from "./riwaya.js";
 import { trData } from "./translations.js";
 
@@ -172,7 +173,8 @@ export function createHashiya({ loadHadithManifest, loadSuraHadiths, preferredLa
     closeBtn.type = "button";
     closeBtn.className = "hashiya-close";
     closeBtn.setAttribute("aria-label", trStr("إغلاق", "Fermer", "Close"));
-    closeBtn.textContent = "✕";
+    const closeIcon = createOutlineIcon("close", "icon-svg");
+    if (closeIcon) closeBtn.appendChild(closeIcon);
     closeBtn.addEventListener("click", closeHashiya);
 
     head.appendChild(titleWrap);

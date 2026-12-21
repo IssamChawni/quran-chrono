@@ -124,16 +124,20 @@
     line-height: 1.35;
   }
   .hashiya-close {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     flex: none;
     inline-size: 2.1rem;
     block-size: 2.1rem;
+    padding: 0;
     border: 1px solid var(--rule);
     border-radius: 999px;
     background: var(--surface-input);
     color: var(--muted);
-    font-size: 0.95rem;
     cursor: pointer;
   }
+  .hashiya-close .icon-svg { width: 20px; height: 20px; }
   .hashiya-close:hover { background: var(--surface-hover); color: var(--ink); }
   .hashiya-controls {
     display: flex;

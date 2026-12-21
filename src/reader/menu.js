@@ -1,32 +1,10 @@
 import { isWarsh } from "./riwaya.js";
 import { copyText, dom, warshLink } from "./dom.js";
+import { ICONS_OUTLINE, renderIconSlot } from "./icons.js";
 import { trStr } from "./i18n.js";
 import { trData } from "./translations.js";
 
-const MENU_ICONS = {
-  "riwaya": "M5 4h14v16H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm-2 14a2 2 0 0 1 2-2h14M12 7l3 3-3 3-3-3Z",
-  "index": "M8 5h13M8 12h13M8 19h13M3 5h.3M3 12h.3M3 19h.3",
-  "settings": "M3 6h4m4 0h10M3 18h10m4 0h4M7 6a2 2 0 1 0 4 0 2 2 0 1 0-4 0M13 18a2 2 0 1 0 4 0 2 2 0 1 0-4 0",
-  "share": "M8 11l8-5M8 13l8 5M3 12a2.6 2.6 0 1 0 5.2 0 2.6 2.6 0 1 0-5.2 0M16 5a2.6 2.6 0 1 0 5.2 0 2.6 2.6 0 1 0-5.2 0M16 19a2.6 2.6 0 1 0 5.2 0 2.6 2.6 0 1 0-5.2 0",
-  "more": "M4 12h.2M12 12h.2M20 12h.2",
-  "close": "M6 6l12 12M18 6 6 18",
-  "order": "M3 7l4-4 4 4M7 3v18M13 17l4 4 4-4M17 3v18",
-  "book": "M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14",
-  "language": "M2 5h12M8 2v3M4 8q2 5 7 7M12 5Q10 13 3 17M12 21l5-12 5 12M14 17h6",
-  "size": "M2 5h12M8 5v14M5 19h6M14 11h8m-4 0v8m-2 0h4",
-  "theme": "M22 12a10 10 0 1 0-10 10q3 0 2-3t3-3q5 0 5-4zM7 10h.3M11 6h.3M16 8h.3M7 15h.3",
-  "auto": "M2 4h20v13H2zM12 17v4M8 21h8",
-  "light": "M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1",
-  "sepia": "M2 17h20M6 17a6 6 0 1 1 12 0M12 3v4M4 8l2 2m12 0 2-2M5 21h14",
-  "dark": "M20.8 14.5A9 9 0 0 1 9.5 3.2a9 9 0 1 0 11.3 11.3Z",
-  "copy": "M9 9h12v12H9zM5 15H3V3h12v2",
-  "print": "M6 8V3h12v5M6 17H2V8h20v9h-4M6 14h12v7H6zM17 11h1",
-  "download": "M12 3v12m-5-5 5 5 5-5M3 16v5h18v-5",
-  "install": "M6 2h12v20H6zM11 18h2",
-  "message": "M5 18l-2 4 6-2a9 9 0 1 0-4-2Z",
-  "send": "M2 10 22 3l-6 18-5-7-9-4Zm9 4L22 3",
-  "chat": "M5 18v4l5-2a9 9 0 1 0-5-2ZM7 14l4-4 3 2 3-3"
-};
+const MENU_ICONS = ICONS_OUTLINE;
 
 function menuIsOpen() {
   return document.documentElement.hasAttribute("data-menu-open");
@@ -40,13 +18,7 @@ function initReaderMenu(getShareTarget, onOpen) {
   const root = document.documentElement;
 
   for (const slot of menu.querySelectorAll("[data-icon]")) {
-    const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
-    const path = document.createElementNS(svg.namespaceURI, "path");
-    svg.setAttribute("viewBox", "0 0 24 24");
-    svg.setAttribute("aria-hidden", "true");
-    path.setAttribute("d", MENU_ICONS[slot.dataset.icon]);
-    svg.append(path);
-    slot.replaceChildren(svg);
+    renderIconSlot(slot, Boolean(slot.closest(".menu-trigger")));
   }
 
   function closePanel(restoreFocus) {
